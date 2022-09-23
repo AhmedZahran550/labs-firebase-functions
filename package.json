@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@google-cloud/text-to-speech": "^4.0.3",
+    "axios": "^0.27.2"
+  }
+}
