@@ -48,3 +48,6 @@ exports.deleteStepListener = functions.firestore
       experimentService.deleteStepAudio(step);
     }
   });
+
+
+  exports.authEvents = require('./auth-events');
