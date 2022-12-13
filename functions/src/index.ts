@@ -51,3 +51,4 @@ exports.deleteStepListener = functions.firestore
 
 
   exports.authEvents = require('./auth-events');
+  exports.courseEvents = require('./listenters/course-listener');
