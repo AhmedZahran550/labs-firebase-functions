@@ -153,6 +153,10 @@ export interface Experiment {
       enUrl: string;
       arUrl: string;
     };
+
+    modes?: {
+      test?: Partial<Step>;
+    };
   }
   
   export interface InfoGraph {

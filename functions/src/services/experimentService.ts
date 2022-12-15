@@ -1,4 +1,3 @@
-import { logger } from "firebase-functions/v1";
 import { Experiment, Step } from "../models/experiment";
 import storageService from "./storageService";
 import TextToSpeechService from "./TextToSpeechService";
@@ -10,44 +9,71 @@ async function createStepsAudio(experiment: Experiment) {
 }
 
 async function createStepAudio(step: Step) {
-  const arResponse = await TextToSpeechService.getAudio(step.summaryAr, "ar");
-  const enResponse = await TextToSpeechService.getAudio(step.summaryEn, "en");
-  const enFilePath = `audio/steps/${step.id}-en.mp3`;
-  const arFilePath = `audio/steps/${step.id}-ar.mp3`;
+  createAudio(step.id, step.summaryAr, "ar");
+  createAudio(step.id, step.summaryEn, "en");
 
-
-  const narration: Step["narration"] = {
-    enUrl: `https://firebasestorage.googleapis.com/v0/b/siminds.appspot.com/o/audio%2Fsteps%2F${step.id}-en.mp3?alt=media`,
-    arUrl: `https://firebasestorage.googleapis.com/v0/b/siminds.appspot.com/o/audio%2Fsteps%2F${step.id}-ar.mp3?alt=media`,
+  if (step?.modes?.test?.summaryAr) {
+    createAudio(step.id, step?.modes?.test.summaryAr, "ar");
   }
-  if(!step.narration || JSON.stringify(step.narration) !== JSON.stringify(narration)) {
-    logger.warn('narrations not matching generated audio');
+  if (step?.modes?.test?.summaryEn) {
+    createAudio(step.id, step?.modes?.test.summaryEn, "en");
+  }
+}
+async function updateStepAudio(before: Step, after: Step) {
+  if(before.summaryAr !== after.summaryAr){
+    createAudio(after.id, after.summaryAr, "ar");
+  }
+  if(before.summaryEn !== after.summaryEn){
+    createAudio(after.id, after.summaryEn, "en");
+  }
+
+  if(after.modes?.test) {
+    const beforeTestMode = before.modes?.test;
+    const afterTestMode = after.modes?.test;
+
+    if(afterTestMode?.summaryAr && beforeTestMode?.summaryAr !== afterTestMode?.summaryAr){
+      createAudio(after.id, afterTestMode?.summaryAr, "ar", 'test');
+    }
+    if(afterTestMode.summaryEn && beforeTestMode?.summaryEn !== afterTestMode.summaryEn){
+      createAudio(after.id, afterTestMode?.summaryEn, "en", 'test');
+    }
   }
   
-  if (arResponse?.audioContent) {
-    logger.log('arFilePath', arFilePath)
-    storageService.uploadFromBase64(arFilePath, arResponse.audioContent);
-  }
-  if (enResponse?.audioContent) {
-    logger.log('enFilePath', enFilePath)
-    storageService.uploadFromBase64(enFilePath, enResponse.audioContent);
+}
+
+async function createAudio(
+  id: string,
+  text: string,
+  locale: "ar" | "en",
+  mode = ""
+) {
+  const response = await TextToSpeechService.getAudio(text, locale);
+  const filePath = `audio/steps/${id}${mode}-${locale}.mp3`;
+  if (response?.audioContent) {
+    storageService.uploadFromBase64(filePath, response.audioContent);
   }
 }
 
 async function deleteStepAudio(step: Step) {
-
-  const enFilePath = `audio/steps/${step.id}-en.mp3`;
-  const arFilePath = `audio/steps/${step.id}-ar.mp3`;
-  storageService.delete(enFilePath);
-  storageService.delete(arFilePath);
+  try {
+    const enFilePath = `audio/steps/${step.id}-en.mp3`;
+    const arFilePath = `audio/steps/${step.id}-ar.mp3`;
+    const enTestFilePath = `audio/steps/${step.id}test-en.mp3`;
+    const arTestFilePath = `audio/steps/${step.id}test-ar.mp3`;
+    storageService.delete(enFilePath);
+    storageService.delete(arFilePath);
+    storageService.delete(enTestFilePath);
+    storageService.delete(arTestFilePath);
+  } catch (error) {
+    
+  }
 }
 
 const experimentService = {
   createStepsAudio,
   createStepAudio,
   deleteStepAudio,
+  updateStepAudio,
 };
 
-
 export default experimentService;
-
