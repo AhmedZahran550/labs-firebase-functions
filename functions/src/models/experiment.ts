@@ -155,8 +155,14 @@ export interface Experiment {
     };
 
     modes?: {
-      test?: Partial<Step>;
+      test?: StepMode;
     };
+  }
+
+  interface StepMode {
+    summaryEn: string;
+    summaryAr: string;
+    narration: Step['narration'];
   }
   
   export interface InfoGraph {

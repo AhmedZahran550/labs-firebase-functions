@@ -1,7 +1,6 @@
-import { functions, firestore, logger } from "./firebase";
+import { functions, firestore } from "./firebase";
 
-exports.onUserCreate = functions.auth.user().onCreate(async (user) => {
-    logger.log(JSON.stringify(user));
+// exports.onUserCreate = functions.auth.user().onCreate(async (user) => {
 //   const dbUser = await firestore.collection('users').doc(user.uid).get();
 //   if(!dbUser.exists) {
 //     const newUser = {
@@ -10,7 +9,7 @@ exports.onUserCreate = functions.auth.user().onCreate(async (user) => {
 //     }
 //     await firestore.collection('users').doc(user.uid).set(newUser);
 //   }
-});
+// });
 exports.onUserDelete = functions.auth.user().onDelete((user) => {
     return firestore.collection('users').doc(user.uid).delete();
 });

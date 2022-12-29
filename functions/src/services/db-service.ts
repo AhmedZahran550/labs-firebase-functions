@@ -12,6 +12,12 @@ export class DBService<T> {
         .collection(collectionName) as DataCollection<T>;
   }
 
+  getSubCollection<S>(id: string, collectionName: string) {
+    return this.collection
+    .doc(id)
+    .collection(collectionName) as DataCollection<S>;
+  }
+
   getById(id: string) {
     return this.collection.doc(id).get();
   }
@@ -32,8 +38,10 @@ export class DBService<T> {
     return this.collection.doc().create(doc as T);
   }
 
-  add(doc: Omit<T, "id">) {
-    return this.create(doc);
+  async add(doc: Omit<T, "id">) {
+    const  newDoc = {...doc};
+    (newDoc as any).timestamp = this.getTimeStamp();
+    await this.create(newDoc);
   }
   set(id: string, doc: T) {
     return this.collection.doc(id).create(doc);
