@@ -9,7 +9,9 @@ exports.onDeleteCourse = functions.firestore
     const user = snapshot.data() as User;
     user.id = snapshot.id;
     const courseId = context.params.courseId;
-    coursesService.deleteCollection(`/courses/${courseId}/users`);
+    coursesService.deleteCourseUsers(courseId).then(() => {
+      coursesService.deleteCollection(`/courses/${courseId}/users`);
+    });
     coursesService.deleteCollection(`/courses/${courseId}/labs`);
   });
 
