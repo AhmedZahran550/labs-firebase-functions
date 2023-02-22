@@ -4,6 +4,13 @@ import { DBService } from "./db-service";
 export interface Course {
   id: string;
   name: string;
+  usersStatus?: {
+    completedCount?: number;
+    totalCount: number;
+  }
+  usersIds?: string[];
+  labsIds?: string[];
+  completedUsersIds?: string[];
 }
 
 class CoursesService extends DBService<Course> {

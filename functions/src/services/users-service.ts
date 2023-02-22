@@ -5,6 +5,9 @@ export interface User {
   id: string;
   inGroups: string[];
   courses: string[];
+  customer: {
+    id: string;
+  }
 }
 
 class UsersService extends DBService<User> {
