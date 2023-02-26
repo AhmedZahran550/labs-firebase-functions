@@ -1,5 +1,5 @@
-@media only screen and (max-width: 1340px)  {
-    body{
+@media only screen and (max-width: 1340px) {
+    body {
         font-size: 33px;
     }
 
@@ -7,153 +7,190 @@
 
 
 
-@media only screen and (max-width: 1100px)  {
-    body{
+@media only screen and (max-width: 1100px) {
+    body {
         font-size: 30px;
     }
 
 
 }
-@media only screen and (max-width: 990px)  {
-    body{
+
+@media only screen and (max-width: 990px) {
+    body {
         font-size: 27px;
     }
- 
+
 }
-@media only screen and (max-width: 900px)  {
-    body{
+
+@media only screen and (max-width: 900px) {
+    body {
         font-size: 24px;
     }
-  
+
 }
-@media only screen and (max-width: 800px)  {
-    body{
+
+@media only screen and (max-width: 800px) {
+    body {
         font-size: 22px;
     }
-    .labs-for-home{
+
+    .labs-for-home {
         height: 30px;
     }
 }
-@media only screen and (max-width: 700px)  {
-    body{
+
+@media only screen and (max-width: 700px) {
+    body {
         font-size: 20px;
     }
-    .logo{
+
+    .logo {
         width: 70px;
 
     }
-    .nav-div{
+
+    .nav-div {
         margin-top: 50px;
     }
-    .good{
+
+    .good {
         margin-top: -33%;
     }
 
 
 
 }
-@media only screen and (max-width: 600px)  {
-    body{
+
+@media only screen and (max-width: 600px) {
+    body {
         font-size: 18px;
     }
-      .logo{
+
+    .logo {
         width: 50px;
 
     }
-    .nav-div{
+
+    .nav-div {
         margin-top: 80px;
     }
-    .contact-div{
+
+    .contact-div {
         height: 150px;
     }
-        
-    .contact-head{
+
+    .contact-head {
         top: 20px;
     }
-    .dubai{
-  top: 70px;
-  left: 33%;
 
-  }
-   .address{
-    top: 100px;
-    left: 25%;
-       }
+    .dubai {
+        top: 70px;
+        left: 33%;
+
+    }
+
+    .address {
+        top: 100px;
+        left: 25%;
+    }
 }
 
-@media only screen and (max-width: 500px)  {
- 
-    body{
+@media only screen and (max-width: 500px) {
+
+    body {
         font-size: 15.5px;
     }
-    .goog{
-        
+
+    .goog {
+
         margin-top: -39%;
     }
-       .oursolutions{
+
+    .oursolutions {
         margin-top: -22%;
     }
-     .labs-for-home{
+
+    .labs-for-home {
         width: 110px;
     }
-      .contact-div{
+
+    .contact-div {
         height: 150px;
     }
-        
-    .contact-head{
+
+    .contact-head {
         top: 20px;
     }
-    .dubai{
-  top: 70px;
-  left: 33%;
 
-  }
-   .address{
-    top: 100px;
-    left: 25%;
-       }
+    .dubai {
+        top: 70px;
+        left: 33%;
+
+    }
+
+    .address {
+        top: 100px;
+        left: 25%;
+    }
+
+    .nav-div {
+        width: 60%;
+        margin-top: 100px;
+        padding-left: 0px;
+
+    }
+
+    .spec {
+        width: 25%;
+
+    }
+
+    .logo {
+        width: 40%;
+
+    }
 
 
 }
-@media only screen and (max-width: 400px)  {
-    body{
+
+@media only screen and (max-width: 400px) {
+    body {
         font-size: 15px;
 
     }
-     .contact-div{
+
+    .contact-div {
         height: 150px;
     }
-    .good{
+
+    .good {
         font-size: 1em;
     }
-    .oursolutions{
+
+    .oursolutions {
         font-size: 0.4em;
     }
-      .contact-div{
+
+    .contact-div {
         height: 150px;
     }
-        
-    .contact-head{
+
+    .contact-head {
         top: 20px;
     }
-    .dubai{
-  top: 70px;
-  left: 27%;
 
-  }
-   .address{
-    top: 100px;
-    left: 25%;
-       }
+    .dubai {
+        top: 70px;
+        left: 27%;
+
+    }
+
+    .address {
+        top: 100px;
+        left: 25%;
+    }
 }
-@media only screen and (max-width: 1050px)  {
 
+@media only screen and (max-width: 1050px) {}
 
-
-   
-}
-@media only screen and (max-width: 850px)  {
-
-
-   
-}
+@media only screen and (max-width: 850px) {}

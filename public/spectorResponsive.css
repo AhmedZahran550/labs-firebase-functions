@@ -6,32 +6,32 @@
 }
 
 @media only screen and (max-width: 1100px)  {
-    .content{
+    body{
         font-size: 30px;
     }
 
 }
 @media only screen and (max-width: 990px)  {
-    .content{
+    body{
         font-size: 27px;
     }
 }
 @media only screen and (max-width: 900px)  {
-    .content{
-        font-size: 24px;
+    body{
+        font-size: 26px;
     }
 }
 @media only screen and (max-width: 800px)  {
-    .content{
-        font-size: 22px;
+    body{
+        font-size: 25px;
     }
 }
 @media only screen and (max-width: 700px)  {
-    .content{
-        font-size: 20px;
+    body{
+        font-size: 22px;
     }
     .logo{
-        width: 60%;
+        width: 50%;
 
     }
     .nav-div {
@@ -40,10 +40,31 @@
     width: 45%;
 }
 
+
 }
 @media only screen and (max-width: 600px)  {
-    .content{
-        font-size: 18px;
+    body{
+        font-size: 20px;
+    }
+         .contact-div{
+        height: 150px;
+    }
+        
+    .contact-head{
+        top: 20px;
+    }
+    .dubai{
+  top: 70px;
+  left: 33%;
+
+  }
+   .address{
+    top: 100px;
+    left: 25%;
+       }
+       .nav-div{
+        margin-top: 100px;
+        padding-left: 0;
     }
     .in-element{
     display: flex;
@@ -63,33 +84,82 @@
 @media only screen and (max-width: 1050px)  {
 
 
-.dubai{
-  margin-top: -95px;
-  margin-left: 36%;
-  font-size: 0.3em;
-}
-.address{
-    margin: -10px 26% 0;
-    font-size: 0.3em;
 
-}
    
 }
 @media only screen and (max-width: 850px)  {
 
-.contact-head{
-    font-size: 0.8em;
-    margin-top: -100px;
-    margin-left: 23%;
-}
-.dubai{
-  margin-top: -75px;
-  margin-left: 36%;
-  font-size: 0.3em;
-}
-.address{
-    font-size: 0.3em;
 
-}
    
+}
+
+@media only screen and (max-width: 400px)  {
+   body{
+        font-size: 15px;
+
+    }
+     .contact-div{
+        height: 150px;
+    }
+         .nav-div{
+            width: 50%;
+            margin-top: 120px;
+    }
+     .spec{
+            width: 45%;
+            
+    }
+  .logo{
+        width: 50%;
+
+    }
+ 
+    .contact-head{
+        top: 20px;
+    }
+    .dubai{
+  top: 70px;
+  left: 27%;
+
+  }
+   .address{
+    top: 100px;
+    left: 25%;
+       }
+}
+
+@media only screen and (max-width: 500px)  {
+  body{
+        font-size: 15.5px;
+    }
+      .contact-div{
+        height: 150px;
+    }
+        
+    .contact-head{
+        top: 20px;
+    }
+    .dubai{
+  top: 70px;
+  left: 25%;
+
+  }
+   .address{
+    top: 100px;
+    left: 25%;
+       }
+               .nav-div{
+            width: 50%;
+            margin-top: 120px;
+    }
+     .spec{
+            width: 45%;
+            
+    }
+  .logo{
+        width: 50%;
+
+    }
+
+
 }
