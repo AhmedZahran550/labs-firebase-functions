@@ -1,0 +1,159 @@
+@media only screen and (max-width: 1340px)  {
+    body{
+        font-size: 33px;
+    }
+
+}
+
+
+
+@media only screen and (max-width: 1100px)  {
+    body{
+        font-size: 30px;
+    }
+
+
+}
+@media only screen and (max-width: 990px)  {
+    body{
+        font-size: 27px;
+    }
+ 
+}
+@media only screen and (max-width: 900px)  {
+    body{
+        font-size: 24px;
+    }
+  
+}
+@media only screen and (max-width: 800px)  {
+    body{
+        font-size: 22px;
+    }
+    .labs-for-home{
+        height: 30px;
+    }
+}
+@media only screen and (max-width: 700px)  {
+    body{
+        font-size: 20px;
+    }
+    .logo{
+        width: 70px;
+
+    }
+    .nav-div{
+        margin-top: 50px;
+    }
+    .good{
+        margin-top: -33%;
+    }
+
+
+
+}
+@media only screen and (max-width: 600px)  {
+    body{
+        font-size: 18px;
+    }
+      .logo{
+        width: 50px;
+
+    }
+    .nav-div{
+        margin-top: 80px;
+    }
+    .contact-div{
+        height: 150px;
+    }
+        
+    .contact-head{
+        top: 20px;
+    }
+    .dubai{
+  top: 70px;
+  left: 33%;
+
+  }
+   .address{
+    top: 100px;
+    left: 25%;
+       }
+}
+
+@media only screen and (max-width: 500px)  {
+ 
+    body{
+        font-size: 15.5px;
+    }
+    .goog{
+        
+        margin-top: -39%;
+    }
+       .oursolutions{
+        margin-top: -22%;
+    }
+     .labs-for-home{
+        width: 110px;
+    }
+      .contact-div{
+        height: 150px;
+    }
+        
+    .contact-head{
+        top: 20px;
+    }
+    .dubai{
+  top: 70px;
+  left: 33%;
+
+  }
+   .address{
+    top: 100px;
+    left: 25%;
+       }
+
+
+}
+@media only screen and (max-width: 400px)  {
+    body{
+        font-size: 15px;
+
+    }
+     .contact-div{
+        height: 150px;
+    }
+    .good{
+        font-size: 1em;
+    }
+    .oursolutions{
+        font-size: 0.4em;
+    }
+      .contact-div{
+        height: 150px;
+    }
+        
+    .contact-head{
+        top: 20px;
+    }
+    .dubai{
+  top: 70px;
+  left: 27%;
+
+  }
+   .address{
+    top: 100px;
+    left: 25%;
+       }
+}
+@media only screen and (max-width: 1050px)  {
+
+
+
+   
+}
+@media only screen and (max-width: 850px)  {
+
+
+   
+}

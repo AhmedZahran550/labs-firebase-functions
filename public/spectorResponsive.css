@@ -1,0 +1,95 @@
+@media only screen and (max-width: 1340px)  {
+    body{
+        font-size: 33px;
+    }
+
+}
+
+@media only screen and (max-width: 1100px)  {
+    .content{
+        font-size: 30px;
+    }
+
+}
+@media only screen and (max-width: 990px)  {
+    .content{
+        font-size: 27px;
+    }
+}
+@media only screen and (max-width: 900px)  {
+    .content{
+        font-size: 24px;
+    }
+}
+@media only screen and (max-width: 800px)  {
+    .content{
+        font-size: 22px;
+    }
+}
+@media only screen and (max-width: 700px)  {
+    .content{
+        font-size: 20px;
+    }
+    .logo{
+        width: 60%;
+
+    }
+    .nav-div {
+    margin-top: 86px;
+    padding-left: 30px;
+    width: 45%;
+}
+
+}
+@media only screen and (max-width: 600px)  {
+    .content{
+        font-size: 18px;
+    }
+    .in-element{
+    display: flex;
+    flex-direction:column-reverse;
+    justify-content: space-evenly;
+    justify-self: center;
+}
+.img-div{
+    width: 50%;
+}
+.all-text{
+
+  width: 100%;
+
+}
+}
+@media only screen and (max-width: 1050px)  {
+
+
+.dubai{
+  margin-top: -95px;
+  margin-left: 36%;
+  font-size: 0.3em;
+}
+.address{
+    margin: -10px 26% 0;
+    font-size: 0.3em;
+
+}
+   
+}
+@media only screen and (max-width: 850px)  {
+
+.contact-head{
+    font-size: 0.8em;
+    margin-top: -100px;
+    margin-left: 23%;
+}
+.dubai{
+  margin-top: -75px;
+  margin-left: 36%;
+  font-size: 0.3em;
+}
+.address{
+    font-size: 0.3em;
+
+}
+   
+}

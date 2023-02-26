@@ -1,0 +1,2 @@
+https://firebase.google.com/docs/hosting/test-preview-deploy?authuser=0&hl=en#preview-channels
+https://firebase.google.com/docs/hosting/github-integration
