@@ -44,13 +44,35 @@
         font-size: 20px;
     }
 
-    .logo {
-        width: 70px;
+    .logo-div {
+        height: 22%;
+        width: 22%;
+        top: 39px;
+        justify-content: center;
+        left: 11%;
+    }
+ .contact-div {
+        height: 150px;
+    }
+
+    .contact-head {
+        top: 20px;
+        left: 38%;
+    }
+
+    .dubai {
+        top: 70px;
+        left: 34.5%;
 
     }
 
-    .nav-div {
-        margin-top: 50px;
+    .address {
+        top: 100px;
+        left: 23%;
+    }
+
+    .logo {
+        width: 70%;
     }
 
     .good {
@@ -66,15 +88,12 @@
         font-size: 18px;
     }
 
-    .logo {
-        width: 50px;
 
+ .logo-div {
+       
+        top: 54px;
+     
     }
-
-    .nav-div {
-        margin-top: 80px;
-    }
-
     .contact-div {
         height: 150px;
     }
@@ -100,7 +119,15 @@
     body {
         font-size: 15.5px;
     }
-
+ .logo-div {
+       
+        top: 64px;
+     
+    }
+      .nav-div{
+        width:25%;
+        left:25%
+    }
     .goog {
 
         margin-top: -39%;
@@ -133,22 +160,8 @@
         left: 25%;
     }
 
-    .nav-div {
-        width: 60%;
-        margin-top: 100px;
-        padding-left: 0px;
 
-    }
 
-    .spec {
-        width: 25%;
-
-    }
-
-    .logo {
-        width: 40%;
-
-    }
 
 
 }
@@ -158,10 +171,13 @@
         font-size: 15px;
 
     }
-
-    .contact-div {
-        height: 150px;
+ .logo-div {
+       
+        top: 74px;
+     
     }
+  
+  
 
     .good {
         font-size: 1em;
@@ -172,16 +188,17 @@
     }
 
     .contact-div {
-        height: 150px;
+        height: 130px;
     }
 
     .contact-head {
         top: 20px;
+        left:37%;
     }
 
     .dubai {
         top: 70px;
-        left: 27%;
+        left: 33%;
 
     }
 
@@ -191,6 +208,25 @@
     }
 }
 
-@media only screen and (max-width: 1050px) {}
+@media only screen and (max-width: 376px) {
+     .logo-div {
+       
+        top: 80px;
+     
+    }
+}
 
-@media only screen and (max-width: 850px) {}
+@media only screen and (max-width:415px) {
+        .logo-div {
+       
+        top: 77px;
+     
+    }
+}
+@media only screen and (max-width:361px) {
+        .logo-div {
+       
+        top: 82px;
+     
+    }
+}

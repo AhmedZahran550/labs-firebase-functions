@@ -39,6 +39,25 @@
     padding-left: 30px;
     width: 45%;
 }
+ .contact-div {
+        height: 150px;
+    }
+
+    .contact-head {
+        top: 20px;
+        left: 38%;
+    }
+
+    .dubai {
+        top: 70px;
+        left: 34.5%;
+
+    }
+
+    .address {
+        top: 100px;
+        left: 23%;
+    }
 
 
 }
@@ -50,18 +69,24 @@
         height: 150px;
     }
         
-    .contact-head{
+       .contact-div {
+        height: 150px;
+    }
+
+    .contact-head {
         top: 20px;
     }
-    .dubai{
-  top: 70px;
-  left: 33%;
 
-  }
-   .address{
-    top: 100px;
-    left: 25%;
-       }
+    .dubai {
+        top: 70px;
+        left: 33%;
+
+    }
+
+    .address {
+        top: 100px;
+        left: 25%;
+    }
        .nav-div{
         margin-top: 100px;
         padding-left: 0;
@@ -114,18 +139,25 @@
 
     }
  
-    .contact-head{
-        top: 20px;
+       .contact-div {
+        height: 130px;
     }
-    .dubai{
-  top: 70px;
-  left: 27%;
 
-  }
-   .address{
-    top: 100px;
-    left: 25%;
-       }
+    .contact-head {
+        top: 20px;
+        left:37%;
+    }
+
+    .dubai {
+        top: 70px;
+        left: 33%;
+
+    }
+
+    .address {
+        top: 100px;
+        left: 25%;
+    }
 }
 
 @media only screen and (max-width: 500px)  {
@@ -136,21 +168,23 @@
         height: 150px;
     }
         
-    .contact-head{
+    .contact-div {
+        height: 150px;
+    }
+
+    .contact-head {
         top: 20px;
     }
-    .dubai{
-  top: 70px;
-  left: 25%;
 
-  }
-   .address{
-    top: 100px;
-    left: 25%;
-       }
-               .nav-div{
-            width: 50%;
-            margin-top: 120px;
+    .dubai {
+        top: 70px;
+        left: 33%;
+
+    }
+
+    .address {
+        top: 100px;
+        left: 25%;
     }
      .spec{
             width: 45%;

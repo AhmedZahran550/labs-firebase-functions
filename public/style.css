@@ -5,7 +5,6 @@ html{
 
 body{
     margin: 0px;
-    margin-bottom: 0;
     text-align: center;
     font-size: 40px;
 }
@@ -19,6 +18,17 @@ body{
     background-size: cover;
     background-size: 100% 80%;
 }
+.logo-div{
+    position: absolute;
+    background-image: url(img/oval.png);
+    background-repeat: no-repeat;
+    background-position: center;
+    width: 22%;
+    top: 14px;
+    left: 8%;
+    background-size: 100% 116%;
+    height: 236px;
+}
 
 .container {
     width: 80%;
@@ -30,9 +40,9 @@ body{
 .nav-div {
     text-decoration: none;
     font-family: 'Neuropolitical', sans-serif;
-    width: 35%;
-    margin-top: 16px;
-    padding-left: 55px;
+    width: 20%;
+    top: 131px;
+    left: 22%;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -348,23 +358,22 @@ body{
     position: relative;
     margin-top: 100px;
     width: 100%;
-    height: 280px;
+    height: 245px;
 }
 .contact-head{
     position: absolute;
     font-family: 'Neuropolitical', sans-serif;
     font-size: 0.9em;
     top: 40px;
-    left: 43%;
+    left: 39%;
     color: #fff;
 }
 .dubai{
  position: absolute;
   font-family: 'Roboto', sans-serif;
   font-size: 0.4em;
-  letter-spacing: 5.9px;
    top: 115px;
-    left: 41%;
+    left: 37%;
   color: #fff;
 }
 .address{
@@ -375,9 +384,9 @@ body{
     font-family: 'Roboto', sans-serif;
     font-size: 0.3em;
     font-weight: 900;
-    top: 190px;
-    left: 25%;
-    width: 50%;
+    top: 170px;
+    left: 35%;
+    width: 30%;
     color: #fff;
 }
 .address a{
@@ -388,7 +397,6 @@ body{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    width: 40%;
- 
+
 }
 
