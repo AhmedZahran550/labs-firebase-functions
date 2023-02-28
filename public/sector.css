@@ -1,13 +1,13 @@
-html{
+html {
     scroll-behavior: smooth;
 }
 
-
-body{
+body {
     margin: 0px;
     text-align: center;
     font-size: 40px;
 }
+
 .home-div {
     width: 100%;
     height: 500px;
@@ -28,7 +28,7 @@ body{
 .nav-div {
     text-decoration: none;
     font-family: 'Neuropolitical', sans-serif;
-    width: 35%;
+    width: 55%;
     margin-top: 25px;
     padding-left: 55px;
     display: flex;
@@ -37,30 +37,30 @@ body{
     align-items: baseline;
     position: absolute;
 }
-.spec{
+
+.spec {
     color: #01e461 !important;
 }
+
 .nav-div a {
     color: #fff;
     font-size: 0.4em;
     text-decoration: none;
 }
 
-
-
 .spector {
- width: 55%;
-  height: 206px;
-  position: absolute;
-  margin-top: 277px;
-  margin-left: 10%;
-  font-family: 'Neuropolitical', sans-serif;
-  font-size: 1.3em;
-  line-height: 0.85;
-  color: #fff;
+    width: 55%;
+    height: 206px;
+    position: absolute;
+    margin-top: 277px;
+    margin-left: 10%;
+    font-family: 'Neuropolitical', sans-serif;
+    font-size: 1.3em;
+    line-height: 0.85;
+    color: #fff;
 }
 
-.data{
+.data {
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -68,58 +68,64 @@ body{
     font-size: 1em;
 }
 
-.element{
+.element {
     text-align: center;
     margin-bottom: 100PX;
 }
-.element-header{
-  width: 179px;
-  height: 42px;
-  font-family: 'Roboto', sans-serif;
-  font-size: 1em;
-  font-weight: 900;
-  line-height: 1.05;
-  color: #121e10;
+
+.element-header {
+    width: 179px;
+    height: 42px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    font-weight: 900;
+    line-height: 1.05;
+    color: #121e10;
 }
-.in-element{
+
+.in-element {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     justify-self: center;
 }
-.img-div{
+
+.img-div {
     align-self: center;
     width: 30%;
 }
-.all-text{
-  text-align: left;
-  padding-top: 50px;
-  width: 60%;
-  height: 60%;
-  font-family: 'Roboto', sans-serif;
-  font-size: 0.4em;
-  color: #121e10;
+
+.all-text {
+    text-align: left;
+    padding-top: 50px;
+    width: 60%;
+    height: 60%;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.4em;
+    color: #121e10;
 }
-.breack-line{
-    border: #000000 3px solid ;
+
+.breack-line {
+    border: #000000 3px solid;
     width: 40%;
     margin: 40px 0 20px 20%;
     position: absolute;
+}
 
+.head-inside {
+    font-family: 'Neuropolitical', sans-serif;
+    font-size: 1.5em;
+    color: #121e10;
 }
-.head-inside{
-  font-family: 'Neuropolitical', sans-serif;
-  font-size: 1.5em;
-  color: #121e10;
-}
-.contact-div{
-   
+
+.contact-div {
     position: relative;
     margin-top: 100px;
     width: 100%;
     height: 245px;
 }
-.contact-head{
+
+.contact-head {
     position: absolute;
     font-family: 'Neuropolitical', sans-serif;
     font-size: 0.9em;
@@ -127,15 +133,17 @@ body{
     left: 39%;
     color: #fff;
 }
-.dubai{
- position: absolute;
-  font-family: 'Roboto', sans-serif;
-  font-size: 0.4em;
-   top: 115px;
+
+.dubai {
+    position: absolute;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.4em;
+    top: 115px;
     left: 37%;
-  color: #fff;
+    color: #fff;
 }
-.address{
+
+.address {
     position: absolute;
     display: flex;
     flex-direction: row;
@@ -148,14 +156,15 @@ body{
     width: 50%;
     color: #fff;
 }
-.address a{
+
+.address a {
     text-decoration: none;
     color: #fff;
 }
-.address div{
+
+.address div {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-   width: 40%;
- 
+    width: 40%;
 }

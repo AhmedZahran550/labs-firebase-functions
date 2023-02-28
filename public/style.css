@@ -1,9 +1,8 @@
-html{
+html {
     scroll-behavior: smooth;
 }
 
-
-body{
+body {
     margin: 0px;
     text-align: center;
     font-size: 40px;
@@ -18,7 +17,8 @@ body{
     background-size: cover;
     background-size: 100% 80%;
 }
-.logo-div{
+
+.logo-div {
     position: absolute;
     background-image: url(img/oval.png);
     background-repeat: no-repeat;
@@ -40,9 +40,9 @@ body{
 .nav-div {
     text-decoration: none;
     font-family: 'Neuropolitical', sans-serif;
-    width: 20%;
+    width: 40%;
     top: 131px;
-    left: 22%;
+    left: 17%;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -56,19 +56,21 @@ body{
     font-size: 1em;
     text-decoration: none;
 }
-.nav-div a:hover{
-  color: #01e461
+
+.selected {
+    color: #01e461 !important;
 }
 
-
-
+.nav-div a:hover {
+    color: #01e461
+}
 
 .paragraph-div {
     position: absolute;
     text-align: left;
     height: 100px;
     margin-top: 256px;
-    width:45%;
+    width: 45%;
     margin-left: 15%;
 }
 
@@ -86,21 +88,20 @@ body{
     line-height: 0.85;
     color: #fff;
 }
-.robot{
+
+.robot {
     width: 44%;
     height: 63%;
     margin-top: 21px;
     margin-left: 52%;
 }
+
 .line {
     border-bottom: #000000 6px solid;
     width: 26%;
     margin-left: 59%;
     margin-top: -312px;
 }
-
-
-
 
 .readmore {
     position: absolute;
@@ -110,14 +111,15 @@ body{
     margin-top: 537px;
     margin-left: 41.6%;
 }
+
 .readmore a {
     text-decoration: none;
     color: #fff;
 }
-.readmore a:hover{
+
+.readmore a:hover {
     font-size: 1.1em;
 }
-    
 
 .info {
     margin-top: 100px;
@@ -156,40 +158,40 @@ body{
     color: #121e10;
 }
 
-.vr-div{
+.vr-div {
     text-align: center;
     width: 90%;
-    margin: 80px 5% 80px 5% ;
+    margin: 80px 5% 80px 5%;
     background-image: url(img/bitmap-min.png);
     background-repeat: no-repeat;
     background-size: 100% 100%;
     height: 420px;
     position: relative;
-    
 }
 
-
-.labs-for-home{
-
+.labs-for-home {
     width: 28%;
     height: 13%;
     border-radius: 13.3px;
-    background: rgba(0, 0, 0, 0.28) ;
+    background: rgba(0, 0, 0, 0.28);
     position: absolute;
     margin-top: 50px;
     margin-left: 39%;
 }
-.labs-home{
+
+.labs-home {
     font-size: 0.8em;
     font-family: 'Neuropolitical', sans-serif;
     opacity: 1;
-    color: #fff; 
+    color: #fff;
 }
-.for{
+
+.for {
     font-size: 0.8em;
     font-family: 'Savoye LET', sans-serif;
 }
-.notjust{
+
+.notjust {
     position: absolute;
     font-family: 'Neuropolitical', sans-serif;
     margin-left: -30%;
@@ -197,16 +199,17 @@ body{
     color: #fff;
     font-size: 1.3em;
 }
-.bringlab{
+
+.bringlab {
     position: absolute;
     font-family: 'Neuropolitical', sans-serif;
-     color: #fff; 
+    color: #fff;
     margin-top: 140px;
     font-size: 0.8em;
     margin-left: -6%;
 }
 
-.wedont{
+.wedont {
     position: absolute;
     font-family: 'Roboto', sans-serif;
     font-size: 0.5em;
@@ -215,59 +218,65 @@ body{
     margin-top: 190px;
     margin-left: 19%;
 }
-.readmore-two{
+
+.readmore-two {
     position: absolute;
     font-family: 'Neuropolitical', sans-serif;
     font-size: 0.6em;
     line-height: 0.85;
     margin-top: 290px;
-    margin-left: 46%; 
+    margin-left: 46%;
 }
-.readmore-two a:hover{
+
+.readmore-two a:hover {
     font-size: 1.1em;
 }
+
 .readmore-two a {
     text-decoration: none;
     color: #fff;
 }
 
-.sector-div{
+.sector-div {
     text-align: center;
 }
-.sector-head{
-  width: 612px;
-  height: 84px;
-  font-family: 'Neuropolitical', sans-serif;
-  font-size: 1.5em;
-  line-height: 0.7;
-  color: #121e10;
+
+.sector-head {
+    width: 612px;
+    height: 84px;
+    font-family: 'Neuropolitical', sans-serif;
+    font-size: 1.5em;
+    line-height: 0.7;
+    color: #121e10;
 }
 
-.siminds-provides{
-  font-weight: 600;
-  width: 100%;
-  padding-top: 40px;
-  font-family: 'Roboto', sans-serif;
-  font-size: 0.6em;
-  color: #121e10;
+.siminds-provides {
+    font-weight: 600;
+    width: 100%;
+    padding-top: 40px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.6em;
+    color: #121e10;
 }
-.slider{
+
+.slider {
     margin-top: 90px;
     margin-left: 5%;
 }
-.owl-carousel .owl-nav button.owl-next
-{
+
+.owl-carousel .owl-nav button.owl-next {
     right: 0;
     top: 50%;
     position: absolute;
 }
-.owl-carousel .owl-nav button.owl-prev
-{
+
+.owl-carousel .owl-nav button.owl-prev {
     left: -7%;
-    top:50%;
+    top: 50%;
     position: absolute;
 }
-.card{
+
+.card {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -275,27 +284,27 @@ body{
     width: 80%;
     height: 100%;
 }
-.card-label{
 
-  font-family: 'Roboto', sans-serif;
-  font-size: 0.7em;
-  font-weight: 900;
-  line-height: 1.75;
-  color: #121e10;
+.card-label {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.7em;
+    font-weight: 900;
+    line-height: 1.75;
+    color: #121e10;
 }
-.card img{
+
+.card img {
     max-width: 200px;
-    
 }
 
-.card-text{
-
-  font-size: 0.5em;
-  height: 40%;
-  color: #121e10;
-  font-family: 'Roboto', sans-serif;
+.card-text {
+    font-size: 0.5em;
+    height: 40%;
+    color: #121e10;
+    font-family: 'Roboto', sans-serif;
 }
-.card-readmore{
+
+.card-readmore {
     font-family: 'Neuropolitical', sans-serif;
     font-size: 0.4em;
     line-height: 0.85;
@@ -303,7 +312,8 @@ body{
     margin-top: 10px;
     justify-content: baseline;
 }
-.card-readmore a:hover{
+
+.card-readmore a:hover {
     font-size: 1.1em;
 }
 
@@ -311,12 +321,14 @@ body{
     text-decoration: none;
     color: #121e10;
 }
+
 .green-div {
     text-align: center;
     position: relative;
-    width:100%;
+    width: 100%;
 }
-.good{
+
+.good {
     position: absolute;
     width: 50%;
     height: 20%;
@@ -328,7 +340,8 @@ body{
     margin-top: -30%;
     margin-left: 13%;
 }
-.oursolutions{
+
+.oursolutions {
     position: absolute;
     width: 50%;
     height: 20%;
@@ -340,27 +353,30 @@ body{
     margin-top: -20%;
     margin-left: 13%;
 }
-.forward-thinking{
-     text-align: center;
-}
-.mt{
-    margin-top: 60px;
-}
-.forward-thinking p{
-  font-family: 'Roboto', sans-serif;
-  font-weight: 400;
-  font-size: 0.6em;
-  color: #121e10;
+
+.forward-thinking {
+    text-align: center;
 }
 
-.contact-div{
-   
+.mt {
+    margin-top: 60px;
+}
+
+.forward-thinking p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 400;
+    font-size: 0.6em;
+    color: #121e10;
+}
+
+.contact-div {
     position: relative;
     margin-top: 100px;
     width: 100%;
     height: 245px;
 }
-.contact-head{
+
+.contact-head {
     position: absolute;
     font-family: 'Neuropolitical', sans-serif;
     font-size: 0.9em;
@@ -368,15 +384,17 @@ body{
     left: 39%;
     color: #fff;
 }
-.dubai{
- position: absolute;
-  font-family: 'Roboto', sans-serif;
-  font-size: 0.4em;
-   top: 115px;
+
+.dubai {
+    position: absolute;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.4em;
+    top: 115px;
     left: 37%;
-  color: #fff;
+    color: #fff;
 }
-.address{
+
+.address {
     position: absolute;
     display: flex;
     flex-direction: row;
@@ -389,14 +407,15 @@ body{
     width: 50%;
     color: #fff;
 }
-.address a{
+
+.address a {
     text-decoration: none;
     color: #fff;
 }
-.address div{
+
+.address div {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-     width: 40%;
+    width: 40%;
 }
-
