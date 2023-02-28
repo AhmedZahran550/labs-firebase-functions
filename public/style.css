@@ -385,8 +385,8 @@ body{
     font-size: 0.3em;
     font-weight: 900;
     top: 170px;
-    left: 35%;
-    width: 30%;
+    left: 25%;
+    width: 50%;
     color: #fff;
 }
 .address a{
@@ -397,6 +397,6 @@ body{
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-
+     width: 40%;
 }
 
