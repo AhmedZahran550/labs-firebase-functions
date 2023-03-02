@@ -8,11 +8,22 @@
     body {
         font-size: 30px;
     }
+            .nav-div {
+        padding-left: 0px;
+
+
+    }
 }
 
 @media only screen and (max-width: 990px) {
     body {
         font-size: 27px;
+    }
+            .nav-div {
+        margin-top: 84px;
+        padding-left: 0px;
+        width: 55%;
+
     }
 }
 
@@ -20,26 +31,39 @@
     body {
         font-size: 26px;
     }
+        .nav-div {
+        margin-top: 84px;
+        padding-left: 0px;
+        width: 55%;
+
+    }
 }
 
 @media only screen and (max-width: 800px) {
     body {
         font-size: 25px;
     }
+
+        .nav-div {
+        margin-top: 84px;
+        padding-left: 0px;
+        width: 55%;
+
+    }
 }
 
-@media only screen and (max-width: 700px) {
+@media only screen and (max-width: 730px) {
     body {
         font-size: 22px;
     }
-    .logo {
-
-        width: 50%;
-    }
+   .logo
+   {
+    width: 70%;
+   }
     .nav-div {
-        margin-top: 86px;
-        padding-left: 30px;
-        width: 45%;
+        margin-top: 64px;
+        padding-left: 0px;
+        width: 61%;
 
     }
 }
@@ -48,10 +72,18 @@
     body {
         font-size: 20px;
     }
-    .nav-div {
-        margin-top: 100px;
-        padding-left: 0;
+   .logo
+   {
+    width: 50%;
+   }
+   .nav-div a {
+    font-size: 0.3em;
 
+}
+        .nav-div {
+        margin-top: 114px;
+        padding-left: 0px;
+        width: 55%;
 
     }
     .in-element {
@@ -79,13 +111,14 @@
     .nav-div {
         width: 50%;
         margin-top: 120px;
+        padding-left: 10px;
     }
-    .spec {
-        width: 45%;
-    }
-    .logo {
-        width: 50%;
-    }
+       .logo
+   {
+    width: 90%;
+   }
+
+ 
     .contact-div {
         height: 130px;
     }
@@ -95,12 +128,16 @@
     body {
         font-size: 15.5px;
     }
-    .spec {
-        width: 45%;
-    }
-    .logo {
+    .nav-div {
         width: 50%;
+        margin-top: 110px;
+        padding-left: 10px;
     }
+       .logo
+   {
+    width: 100%;
+   }
+
 
 
 }

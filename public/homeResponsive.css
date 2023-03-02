@@ -27,13 +27,21 @@
         font-size: 22px;
     }
 
+    .labs-for-home {
+        height: 30px;
+    }
 
+    .nav-div {
+        width: 35%;
+        left: 20%;
+    }
 }
 
 @media only screen and (max-width: 700px) {
     body {
         font-size: 20px;
     }
+
     .logo-div {
         height: 22%;
         width: 22%;
@@ -46,26 +54,30 @@
         width: 70%;
     }
 
+}
 
 @media only screen and (max-width: 600px) {
     body {
         font-size: 18px;
     }
+
     .logo-div {
         top: 54px;
     }
+
     .contact-div {
         height: 150px;
     }
 
     .labs-for-home {
         width: 34%;
-
     }
+
     .nav-div {
         width: 35%;
         left: 22%;
     }
+
     .nav-div a {
         font-size: 0.8em;
     }
@@ -75,46 +87,74 @@
     body {
         font-size: 15.5px;
     }
+
     .logo-div {
         top: 64px;
     }
-    .nav-div {
 
-        width: 25%;
+    .nav-div {
+        width: 33%;
         left: 25%
     }
+
     .contact-div {
         height: 150px;
     }
 
+    .green-div {
+        height: 400px;
+    }
+
+}
 
 @media only screen and (max-width: 400px) {
     body {
         font-size: 15px;
     }
+
     .logo-div {
-        top: 74px;
+        top: 98px;
+        left: 34px;
     }
 
     .contact-div {
         height: 130px;
     }
 
+    .nav-div {
+        width: 39%;
+        left: 20%;
+        top: 152px;
 
-@media only screen and (max-width: 376px) {
-    .logo-div {
-        top: 80px;
     }
+      .green-div {
+        height: 300px;
+    }
+
 }
+
+
 
 @media only screen and (max-width:415px) {
     .logo-div {
-        top: 77px;
+        top: 98px;
+        left: 34px;
+    }
+
+    .contact-div {
+        height: 130px;
+    }
+
+    .nav-div {
+        width: 39%;
+        left: 20%;
+        top: 152px;
+
     }
 }
 
 @media only screen and (max-width:361px) {
     .logo-div {
-        top: 82px;
+        top: 101px;
     }
 }

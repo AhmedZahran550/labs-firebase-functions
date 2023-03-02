@@ -7,6 +7,9 @@ body {
     text-align: center;
     font-size: 40px;
 }
+.logo{
+    width: 50%;
+}
 
 .home-div {
     width: 100%;
@@ -29,8 +32,8 @@ body {
     text-decoration: none;
     font-family: 'Neuropolitical', sans-serif;
     width: 55%;
-    margin-top: 25px;
-    padding-left: 55px;
+    margin-top: 3%;
+    padding-left: 15px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
@@ -41,7 +44,9 @@ body {
 .spec {
     color: #01e461 !important;
 }
-
+.logo-div{
+    width: 30%;
+}
 .nav-div a {
     color: #fff;
     font-size: 0.4em;
