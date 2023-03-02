@@ -66,3 +66,6 @@ node_modules/
 .env
 
 # public
+
+
+.DS_Store
