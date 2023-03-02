@@ -33,27 +33,14 @@
         font-size: 22px;
     }
     .logo {
-        width: 70%;
+
+        width: 50%;
     }
     .nav-div {
-        margin-top: 75px;
-        padding-left: 20px;
-        width: 58%;
-    }
-    .contact-div {
-        height: 150px;
-    }
-    .contact-head {
-        top: 20px;
-        left: 38%;
-    }
-    .dubai {
-        top: 70px;
-        left: 34.5%;
-    }
-    .address {
-        top: 100px;
-        left: 23%;
+        margin-top: 86px;
+        padding-left: 30px;
+        width: 45%;
+
     }
 }
 
@@ -61,33 +48,11 @@
     body {
         font-size: 20px;
     }
-    .contact-div {
-        height: 150px;
-    }
-    .contact-div {
-        height: 150px;
-    }
-    .contact-head {
-        top: 20px;
-    }
-    .dubai {
-        top: 70px;
-        left: 33%;
-    }
-    .address {
-        top: 100px;
-        left: 25%;
-    }
-    .logo {
-        width: 60%;
-    }
     .nav-div {
-        margin-top: 75px;
-        padding-left: 0px;
-        width: 55%;
-    }
-    .nav-div a {
-        font-size: 0.3em;
+        margin-top: 100px;
+        padding-left: 0;
+
+
     }
     .in-element {
         display: flex;
@@ -111,34 +76,18 @@
     body {
         font-size: 15px;
     }
-    .contact-div {
-        height: 150px;
+    .nav-div {
+        width: 50%;
+        margin-top: 120px;
+    }
+    .spec {
+        width: 45%;
     }
     .logo {
-        width: 35%;
-    }
-    .nav-div {
-        margin-top: 120px;
-        padding-left: 0px;
-        width: 100%;
-    }
-    .nav-div a {
-        font-size: 0.3em;
+        width: 50%;
     }
     .contact-div {
         height: 130px;
-    }
-    .contact-head {
-        top: 20px;
-        left: 37%;
-    }
-    .dubai {
-        top: 70px;
-        left: 33%;
-    }
-    .address {
-        top: 100px;
-        left: 25%;
     }
 }
 
@@ -146,33 +95,12 @@
     body {
         font-size: 15.5px;
     }
-    .contact-div {
-        height: 150px;
-    }
-    .contact-div {
-        height: 150px;
-    }
-    .contact-head {
-        top: 20px;
-    }
-    .dubai {
-        top: 70px;
-        left: 33%;
-    }
-    .address {
-        top: 100px;
-        left: 25%;
+    .spec {
+        width: 45%;
     }
     .logo {
         width: 50%;
     }
-    .nav-div {
-        margin-top: 120px;
-        padding-left: -20px;
-        width: 60%;
-    }
-    .nav-div a {
-        font-size: 0.3em;
-        width: 20%;
-    }
+
+
 }
