@@ -1,12 +1,6 @@
-* {
-    box-sizing: border-box;
-    -moz-box-sizing: border-box;
-}
-
 body {
     margin: 20px;
-    font-size: 14px;
-    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: 'Roboto', sans-serif;
     color: #555;
 }
 
@@ -50,31 +44,26 @@ select {
     width: 250px;
 }
 
-::-webkit-input-placeholder {
+select {
+    color: #555;
+}
+
+
+/* ::-webkit-input-placeholder {
     color: #BBB;
 }
 
 ::-moz-placeholder {
     /* Firefox 19+ */
-    color: #BBB;
+
+
+/* color: #BBB;
     opacity: 1;
 }
 
 :-ms-input-placeholder {
     color: #BBB;
-}
-
-button {
-    color: #FFF;
-    background-color: #428BCA;
-    border: 1px solid #357EBD;
-}
-
-button:hover {
-    background-color: #3276B1;
-    border-color: #285E8E;
-    cursor: pointer;
-}
+}  */
 
 #result {
     margin-bottom: 100px;

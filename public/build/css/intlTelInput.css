@@ -21,8 +21,6 @@
 .iti input[type=tel] {
     position: relative;
     z-index: 0;
-    margin-top: 0 !important;
-    margin-bottom: 0 !important;
     padding-right: 36px;
     margin-right: 0;
 }
@@ -40,8 +38,14 @@
     position: relative;
     display: flex;
     align-items: center;
-    height: 100%;
+    height: 53%;
     padding: 0 6px 0 8px;
+    /* background-color: black; */
+    top: 14px;
+    left: 2px;
+    right: 2px;
+    bottom: 2px;
+    width: 140%;
 }
 
 .iti__arrow {

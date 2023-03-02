@@ -2,40 +2,36 @@
     body {
         font-size: 33px;
     }
-
 }
-
-
 
 @media only screen and (max-width: 1100px) {
     body {
         font-size: 30px;
     }
-
-
 }
 
 @media only screen and (max-width: 990px) {
     body {
         font-size: 27px;
     }
-
 }
 
 @media only screen and (max-width: 900px) {
     body {
         font-size: 24px;
     }
-
 }
 
 @media only screen and (max-width: 800px) {
     body {
         font-size: 22px;
     }
-
     .labs-for-home {
         height: 30px;
+    }
+    .nav-div {
+        width: 35%;
+        left: 20%;
     }
 }
 
@@ -43,7 +39,6 @@
     body {
         font-size: 20px;
     }
-
     .logo-div {
         height: 22%;
         width: 22%;
@@ -51,157 +46,119 @@
         justify-content: center;
         left: 11%;
     }
- .contact-div {
+    .contact-div {
         height: 150px;
     }
-
     .contact-head {
         top: 20px;
         left: 38%;
     }
-
     .dubai {
         top: 70px;
         left: 34.5%;
-
     }
-
     .address {
         top: 100px;
         left: 23%;
     }
-
     .logo {
         width: 70%;
     }
-
     .good {
         margin-top: -33%;
     }
-
-
-
 }
 
 @media only screen and (max-width: 600px) {
     body {
         font-size: 18px;
     }
-
-
- .logo-div {
-       
+    .logo-div {
         top: 54px;
-     
     }
     .contact-div {
         height: 150px;
     }
-
     .contact-head {
         top: 20px;
     }
-
     .dubai {
         top: 70px;
         left: 33%;
-
     }
-
     .address {
         top: 100px;
         left: 25%;
+    }
+    .nav-div {
+        width: 35%;
+        left: 22%;
+    }
+    .nav-div a {
+        font-size: 0.8em;
     }
 }
 
 @media only screen and (max-width: 500px) {
-
     body {
         font-size: 15.5px;
     }
- .logo-div {
-       
+    .logo-div {
         top: 64px;
-     
     }
-      .nav-div{
-        width:25%;
-        left:25%
+    .nav-div {
+        width: 35%;
+        left: 25%
     }
     .goog {
-
         margin-top: -39%;
     }
-
     .oursolutions {
         margin-top: -22%;
     }
-
     .labs-for-home {
         width: 110px;
     }
-
     .contact-div {
         height: 150px;
     }
-
     .contact-head {
         top: 20px;
     }
-
     .dubai {
         top: 70px;
         left: 33%;
-
     }
-
     .address {
         top: 100px;
         left: 25%;
     }
-
-
-
-
-
 }
 
 @media only screen and (max-width: 400px) {
     body {
         font-size: 15px;
-
     }
- .logo-div {
-       
+    .logo-div {
         top: 74px;
-     
     }
-  
-  
-
     .good {
         font-size: 1em;
     }
-
     .oursolutions {
         font-size: 0.4em;
     }
-
     .contact-div {
         height: 130px;
     }
-
     .contact-head {
         top: 20px;
-        left:37%;
+        left: 37%;
     }
-
     .dubai {
         top: 70px;
         left: 33%;
-
     }
-
     .address {
         top: 100px;
         left: 25%;
@@ -209,24 +166,19 @@
 }
 
 @media only screen and (max-width: 376px) {
-     .logo-div {
-       
+    .logo-div {
         top: 80px;
-     
     }
 }
 
 @media only screen and (max-width:415px) {
-        .logo-div {
-       
+    .logo-div {
         top: 77px;
-     
     }
 }
+
 @media only screen and (max-width:361px) {
-        .logo-div {
-       
+    .logo-div {
         top: 82px;
-     
     }
 }

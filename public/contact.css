@@ -123,7 +123,6 @@ body {
     resize: none;
     border-radius: 2px;
     font-size: 50%;
-    color: inherit;
 }
 
 .send {
@@ -150,41 +149,36 @@ body {
 }
 
 .contact-div {
-    position: relative;
     margin-top: 100px;
     width: 100%;
-    height: 245px;
+    background-image: url(img/contact.png);
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
 }
 
 .contact-head {
-    position: absolute;
     font-family: 'Neuropolitical', sans-serif;
     font-size: 0.9em;
-    top: 40px;
-    left: 39%;
     color: #fff;
 }
 
-.dubai {
-    position: absolute;
+.london {
     font-family: 'Roboto', sans-serif;
-    font-size: 0.4em;
-    top: 115px;
-    left: 37%;
+    font-size: 0.5em;
     color: #fff;
 }
 
 .address {
-    position: absolute;
     display: flex;
     flex-direction: row;
-    justify-content: space-between;
+    justify-content: space-around;
     font-family: 'Roboto', sans-serif;
-    font-size: 0.3em;
+    font-size: 0.4em;
     font-weight: 900;
-    top: 170px;
-    left: 25%;
-    width: 50%;
+    width: 80%;
     color: #fff;
 }
 
@@ -193,11 +187,8 @@ body {
     color: #fff;
 }
 
-.address div {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    width: 40%;
+.address p {
+    width: 30%;
 }
 
 .high {
@@ -216,4 +207,140 @@ body {
     left: 0;
     height: 22%;
     bottom: 0;
+}
+
+@media only screen and (max-width: 1340px) {
+    body {
+        font-size: 33px;
+    }
+    .reach {
+        left: 6%;
+    }
+}
+
+@media only screen and (max-width: 1100px) {
+    body {
+        font-size: 30px;
+    }
+}
+
+@media only screen and (max-width: 1000px) {
+    body {
+        font-size: 27px;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    body {
+        font-size: 26px;
+    }
+    .logo-div {
+        height: 100px;
+        margin-top: 50px;
+    }
+    .logo {
+        height: 100%;
+    }
+    .reach {
+        left: 8%;
+    }
+}
+
+@media only screen and (max-width: 800px) {
+    body {
+        font-size: 25px;
+    }
+    .send {
+        bottom: -50px px;
+        right: 0px;
+        width: 120px;
+    }
+}
+
+@media only screen and (max-width: 700px) {
+    body {
+        font-size: 22px;
+    }
+    .logo-div {
+        height: 100px;
+        margin-top: 80px;
+    }
+    .logo {
+        height: 80%;
+    }
+    .reach {
+        left: 9%;
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    body {
+        font-size: 18px;
+    }
+    .logo-div {
+        height: 100px;
+        margin-top: 80px;
+    }
+    .logo {
+        height: 80%;
+    }
+    .reach {
+        left: 10%;
+        font-size: 1.2em;
+    }
+    .nav-div {
+        padding-left: 20px;
+    }
+    .send {
+        font-size: 0.8em;
+        width: 100px;
+        height: 40px;
+    }
+}
+
+@media only screen and (max-width: 400px) {
+    body {
+        font-size: 15px;
+    }
+    .nav-div {
+        width: 100%;
+        padding-left: 0;
+    }
+    .logo {
+        width: 70%;
+    }
+    .input {
+        height: 30px;
+        margin-top: 0px;
+    }
+    .text-area {
+        margin-top: 0;
+    }
+    .iti__selected-flag {
+        height: 44%;
+        top: 2px;
+    }
+    .reach {
+        left: 11%;
+        font-size: 1.1em;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    body {
+        font-size: 15px;
+    }
+    .logo-div {
+        height: 100px;
+        margin-top: 80px;
+    }
+    .logo {
+        height: 80%;
+    }
+    .reach {
+        left: 10%;
+    }
+    .nav-div {
+        width: 70%;
+    }
 }
