@@ -1,0 +1,217 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0px;
+    text-align: center;
+    font-size: 40px;
+    position: relative;
+}
+
+.logo-div {
+    width: 15%;
+}
+
+.logo {
+    width: 100%;
+}
+
+.home-div {
+    width: 100%;
+    height: 475px;
+    position: relative;
+    background-image: url('img/backk.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-size: 100% 100%;
+    font-size: 1em;
+}
+
+.container {
+    width: 80%;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.nav-div {
+    text-decoration: none;
+    font-family: 'Neuropolitical', sans-serif;
+    width: 53%;
+    margin-top: 25px;
+    padding-left: 35px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: baseline;
+    position: absolute;
+}
+
+.select {
+    color: #01e461 !important;
+}
+
+.nav-div a {
+    color: #fff;
+    font-size: 0.3em;
+    text-decoration: none;
+}
+
+.nav-div a:hover {
+    color: #01e461
+}
+
+.cut {
+    border-right: #fff 1px solid;
+    padding-right: 3%;
+}
+
+.reach {
+    width: 40%;
+    height: 206px;
+    position: absolute;
+    top: 280px;
+    left: 13%;
+    font-family: 'Neuropolitical', sans-serif;
+    font-size: 1.1em;
+    color: #fff;
+}
+
+.contact-div {
+    margin-top: 100px;
+    width: 100%;
+    background-image: url(img/contact.png);
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.contact-head {
+    font-family: 'Neuropolitical', sans-serif;
+    font-size: 0.9em;
+    color: #fff;
+    padding-top: 3%;
+}
+
+.london {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.5em;
+    color: #fff;
+}
+
+.address {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.4em;
+    font-weight: 900;
+    width: 80%;
+    color: #fff;
+}
+
+.address a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.address p {
+    width: 30%;
+}
+
+.high {
+    border-right: solid 6px #000;
+    width: 1px;
+    height: 13%;
+    right: 0;
+    position: absolute;
+    bottom: 0px;
+}
+
+.low {
+    position: absolute;
+    border-right: solid 6px #000;
+    width: 1px;
+    left: 0;
+    height: 7%;
+    bottom: 0;
+}
+
+.data {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100%;
+    font-size: 1em;
+    border-bottom: 5px solid #000;
+    position: relative;
+}
+
+.element {
+    text-align: center;
+    margin-bottom: 100PX;
+}
+
+.element-header {
+    width: 179px;
+    height: 42px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 1em;
+    font-weight: 900;
+    line-height: 1.05;
+    color: #121e10;
+}
+
+.in-element {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    justify-self: center;
+}
+
+.img-div {
+    align-self: center;
+    width: 30%;
+}
+
+.all-text {
+    text-align: left;
+    padding-top: 50px;
+    width: 60%;
+    height: 60%;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.4em;
+    color: #121e10;
+}
+
+.breack-line {
+    border: #000000 3px solid;
+    width: 40%;
+    margin: 40px 0 20px 20%;
+    position: absolute;
+}
+
+.head-inside {
+    font-family: 'Neuropolitical', sans-serif;
+    font-size: 1.5em;
+    color: #121e10;
+}
+
+.sticky {
+    position: fixed;
+    margin-top: 0;
+    height: 42px;
+    padding-top: 15px;
+    /* padding: 0 176px; */
+    padding-left: 174px;
+    width: 55%;
+    align-items: center;
+    background-color: #000;
+    margin-left: 0%;
+    padding-right: 510px;
+    overflow: hidden;
+    z-index: 4;
+
+}

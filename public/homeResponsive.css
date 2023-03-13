@@ -2,11 +2,43 @@
     body {
         font-size: 33px;
     }
+    .nav-div{
+        margin-top: 55px;
+    }
+        .sticky{
+       padding-right: 440px;
+       margin-top: 0;
+    }
 }
-
-@media only screen and (max-width: 1100px) {
+@media only screen and (max-width: 1280px) {
     body {
         font-size: 30px;
+    }
+            .nav-div{
+        width: 60%;
+    }
+            .sticky{
+        margin-top: 0px;
+        padding-right: 350px;
+        width: 100%;
+        
+    }
+}
+
+@media only screen and (max-width: 1050px) {
+    body {
+        font-size: 30px;
+    }
+        .nav-div{
+        margin-top: 65px;
+        padding-left: 0;
+    }
+            .sticky{
+        margin-top: 0px;
+        padding-right: 250px;
+        padding-left: 120px;
+        width: 100%;
+        
     }
 }
 
@@ -14,11 +46,26 @@
     body {
         font-size: 27px;
     }
+
+            .sticky{
+        margin-top: 0px;
+        padding-right: 250px;
+        padding-left: 120px;
+        width: 100%;
+        
+    }
 }
 
 @media only screen and (max-width: 900px) {
     body {
         font-size: 24px;
+    }
+            .sticky{
+        margin-top: 0px;
+        padding-right: 250px;
+        padding-left: 120px;
+        width: 100%;
+        
     }
 }
 

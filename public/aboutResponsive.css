@@ -1,0 +1,186 @@
+@media only screen and (max-width: 1340px) {
+    body {
+        font-size: 33px;
+    }
+        .nav-div{
+        margin-top: 55px;
+    }
+                .sticky{
+    margin-top: 0px;
+
+    }
+
+}
+@media only screen and (max-width: 1280px) {
+    body {
+        font-size: 30px;
+    }
+        .nav-div{
+       width: 60%;
+    }
+                .sticky{
+    margin-top: 0px;
+
+    }
+}
+@media only screen and (max-width: 1100px) {
+.logo-div {
+    width: 12%;
+}
+.nav-div{
+   padding-bottom: 0;
+}
+                .sticky{
+    margin-top: 0px;
+
+    }
+}
+
+@media only screen and (max-width: 1050px) {
+    body {
+        font-size: 30px;
+    }
+        .nav-div{
+        margin-top: 65px;
+        padding-left: 30px;
+    }
+                 .sticky{
+    margin-top: 0px;
+padding-left: 120px;
+    }
+}
+
+@media only screen and (max-width: 990px) {
+    body {
+        font-size: 27px;
+    }
+            .nav-div {
+        margin-top: 84px;
+        padding-left: 30px;
+        width: 55%;
+
+    }
+                 .sticky{
+    margin-top: 0px;
+padding-left: 120px;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    body {
+        font-size: 26px;
+    }
+        .nav-div {
+        margin-top: 84px;
+        padding-left: 30px;
+        width: 55%;
+
+    }
+                 .sticky{
+    margin-top: 0px;
+padding-left: 120px;
+    }
+}
+
+@media only screen and (max-width: 800px) {
+    body {
+        font-size: 25px;
+    }
+
+        .nav-div {
+        margin-top: 84px;
+        padding-left: 0px;
+        width: 55%;
+
+    }
+}
+
+@media only screen and (max-width: 730px) {
+    body {
+        font-size: 22px;
+    }
+   .logo
+   {
+    width: 70%;
+   }
+    .nav-div {
+        margin-top: 64px;
+        padding-left: 0px;
+        width: 61%;
+
+    }
+}
+
+@media only screen and (max-width: 600px) {
+    body {
+        font-size: 20px;
+    }
+   .logo
+   {
+    width: 50%;
+   }
+   .nav-div a {
+    font-size: 0.3em;
+
+}
+        .nav-div {
+        margin-top: 114px;
+        padding-left: 0px;
+        width: 55%;
+
+    }
+    .in-element {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: space-evenly;
+        justify-self: center;
+    }
+    .img-div {
+        width: 50%;
+    }
+    .all-text {
+        width: 100%;
+    }
+}
+
+@media only screen and (max-width: 1050px) {}
+
+@media only screen and (max-width: 850px) {}
+
+@media only screen and (max-width: 400px) {
+    body {
+        font-size: 15px;
+    }
+    .nav-div {
+        width: 50%;
+        margin-top: 120px;
+        padding-left: 10px;
+    }
+       .logo
+   {
+    width: 90%;
+   }
+
+ 
+    .contact-div {
+        height: 130px;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    body {
+        font-size: 15.5px;
+    }
+    .nav-div {
+        width: 50%;
+        margin-top: 110px;
+        padding-left: 10px;
+    }
+       .logo
+   {
+    width: 100%;
+   }
+
+
+
+}

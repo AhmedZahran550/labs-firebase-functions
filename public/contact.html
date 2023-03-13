@@ -13,19 +13,23 @@
     <link href="https://fonts.cdnfonts.com/css/savoye-let" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,900;1,100;1,300;1,400&display=swap" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,900;1,100;1,300;1,400&display=swap"
+        rel="stylesheet">
     <title>SIMINDS</title>
 </head>
 
 <body>
     <div class="home-div">
-        <div class="nav-div container">
+        <div id="navbar" class="nav-div container">
             <div class="logo-div">
-                <a href="index.html"><img class="logo" src="img/logo.png"></a>
+                <a href="index.html"><img id="logo" class="logo" src="img/logo.png"></a>
             </div>
-            <a href="index.html">Home</a>
-            <a href="sector.html">Sectors</a>
-            <a href="index.html#product">Products</a>
+            <a class="cut" href="index.html">Home</a>
+            <a class="cut" href="about.html">About Us</a>
+            <a class="cut" href="sector.html">Sectors</a>
+            <a class="cut" href="index.html#product">Products</a>
+            <a class="cut" href="news.html">News</a>
             <a class="select" href="#">Contact Us</a>
         </div>
 
@@ -43,15 +47,17 @@
     <div class="theform container">
         <div class="form-container">
             <form class="forma" onsubmit="sendMail()">
-                <label class="label" for="">Enter your name</label>
+                <label class="label" for="">Name</label>
                 <input class="input" id="name" required type="text">
-                <label class="label" for="">Enter your Mail Address</label>
+                <label class="label" for="">Email Address</label>
                 <input class="input" id="mail" required type="email">
-                <label class="label" for="">Enter your Phone Number</label>
+                <label class="label" for="">Phone Number</label>
                 <input class="input" required type="tel" id="phone">
-                <label class="label" for="">Enter Message</label>
-                <textarea class="text-area" required rows="4" id="message" placeholder="Say something please."> </textarea>
-                <button type="submit" class="send">send</button>
+                <label class="label" for="">Message</label>
+                <textarea class="text-area" required rows="4" id="message"
+                    placeholder="Say something please."> </textarea>
+                <div class="send-div"><button type="submit" class="send">Send</button></div>
+
             </form>
         </div>
         <div class="high"></div>
@@ -61,16 +67,51 @@
         <div class="contact-head">
             <p>Contact Us</p>
         </div>
-        <p class="london">18th floor 100 BishopsGate London EC2 4AG</p>
+        <p class="london">100 BishopsGate London EC2 4AG - UK</p>
         <div class="address">
             <p>Tel : + 44-20-7864-1655 </p>
             <p><a href="mailto:info@siminds.com">E-mail : info@siminds.com</a> </p>
             <p><a href="mailto:sales@siminds.com">E-mail : sales@siminds.com</a> </p>
         </div>
     </div>
+
     <script src="build/js/intlTelInput.js">
     </script>
+    <script src="js/jquery.min.js"></script>
     <script>
+
+
+        // When the user scrolls the page, execute myFunction
+        window.onscroll = function () { myFunction() };
+
+        // Get the navbar
+        var navbar = document.getElementById("navbar");
+        var logo = document.getElementById("logo");
+        // Get the offset position of the navbar
+        var sticky = navbar.offsetTop;
+
+
+        // Add the sticky class to the navbar when you reach its scroll position. Remove "sticky" when you leave the scroll position
+        function myFunction() {
+            if (window.pageYOffset >= sticky) {
+                navbar.classList.add("sticky")
+                navbar.classList.remove("container")
+                logo.style.height = '80px'
+                logo.style.width = '80px'
+            } else {
+                navbar.classList.remove("sticky");
+                navbar.classList.add("container")
+                logo.style.height = '100%'
+                logo.style.width = '100%'
+            }
+        }
+        // $(window).scroll(function () {
+        //     if ($(window).scrollTop()) {
+        //         $('.nav-div').addClass('sticky')
+        //     } else {
+        //         $('.nav-div').removeClass('sticky')
+        //     }
+        // })
         var input = document.querySelector('#phone');
         window.intlTelInput(input, {});
 

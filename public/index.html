@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <link href="bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="homeResponsive.css">
     <link rel="stylesheet" href="owl.carousel.min.css">
@@ -21,61 +21,41 @@
     <title>SIMINDS</title>
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css">
+    <script src="https://kit.fontawesome.com/ff2e0e34ed.js" crossorigin="anonymous"></script>
 </head>
 
 <body>
-
     <div class="home-div">
-        <div class="logo-div">
-            <a href=""><img class="logo" src="img/logo.png"></a>
+        <div id="navbar" class="nav-div container ">
+            <div class="logo-div">
+                <a href=""><img id="logo" class="logoo" src="img/logo.png"></a>
+            </div>
+            <a class="selected cut h" href="#">Home</a>
+            <a class="cut" href="about.html">About Us</a>
+            <a class="cut" href="sector.html">Sectors</a>
+            <a class="cut" href="#product">Products</a>
+            <a class="cut" href="news.html">News</a>
+            <a href="contact.html" class="c">Contact Us</a>
         </div>
-        <div class="nav-div container">
-            <a class="selected" href="#">Home</a>
-            <a href="sector.html">Sectors</a>
-            <a href="#product">Products</a>
-            <a href="contact.html">Contact Us</a>
-        </div>
-
         <div class="paragraph-div">
             <p class="sub-paragraph">Welcome to Siminds Company</p>
             <span class="head-paragraph">Simulation that meets the minds.</span>
         </div>
 
-        <div class="readmore"><a href="#info">Read More</a> </div>
+        <!-- <div class="readmore"><a href="#info">Read More</a> </div> -->
         <img class="robot" src="img/Asset 1@4x-min.png">
     </div>
     <div class="line"></div>
     <div id="info" class="info container">
         <div>
-            <span class="head">Simulate differently</span>
-            <p class="text">SiMinds is a company known for developing the highest end virtual reality and simulation
-                solutions in various fields such as Oil & Gas, Medicine and Science. Based in the UK, SiMinds has
-                continued to deliver outstanding state-of-the-art solutions
-                which have completely changed the simulation game. </p>
-            <p class="text">Simulation Minds, or SiMinds for short, is a manifestation of the future of training. Our
-                diverse team of professional masters and young blood have compiled decades of experience, training and
-                new ideas in order to nurture a platform that
-                connects intellectuals from all around the globe.</p>
+            <span class="head">The future is in our own hands</span>
         </div>
-        <div>
-            <span class="head">Revolutionaries</span>
-            <p class="subhead">Here at SiMinds, we aim to take the future into our own hands. </p>
-            <p class="text">Our revolutionary technologies and methods combined with a clear vision ensures that our
-                solutions are not only ahead of the game, but are playing a different game entirely.
-            </p>
-        </div>
-        <div>
-            <span class="head">Effective</span>
-            <p class="text">It is our belief that training must be exciting and challenging in order to capture the
-                minds of the trainee and fully get across the concepts described. We follow this philosophy in all of
-                our products by exhibiting intriguing tasks and hybrid
-                exercises, purpose built to to keep training fun yet delivering actionable feedback and results in a
-                smooth way.
-            </p>
-            <p class="text">This is the methodology that will create a new capable workforce ready to take the modern
-                world head-on.
-            </p>
-        </div>
+
+        <p class="text">SiMinds is a company known for developing the highest end virtual reality and simulation
+            solutions in various fields such as Oil & Gas, Medicine and Science. Based in the UK, SiMinds has
+            continued to deliver outstanding state-of-the-art solutions
+            which have completely changed the simulation game. </p>
+        <!-- <div class="readmore selected"><a href="">Read More</a> </div> -->
 
     </div>
 
@@ -118,7 +98,7 @@
     </div>
 
 
-    <div class="sector-div">
+    <div class="sector-div" id="slide">
         <span class="sector-head">Sector Solutions</span>
         <p class="siminds-provides">SiMinds provides services in a variety of sectors through the use of modern and
             advanced simulation software.</p>
@@ -130,14 +110,14 @@
                     <img src="img/education.png">
                     <span class="card-label">Education</span>
                     <p class="card-text">The current learning process in schools could be much improved. It is neither
-                        fun nor interesting for students and often does not properly teach the concepts at hand...</p>
+                        fun nor interesting for students and often does not properly teach the concepts at...</p>
                     <div class="card-readmore"><a href="sector.html#edu">Read More</a> </div>
                 </div>
                 <div class="card">
                     <img src="img/midical.png">
                     <span class="card-label">Medical</span>
                     <p class="card-text">Medicine has come a long way since the days of medieval “cures” and modern
-                        research has revolutionized the field. As medicine continues to become more and more...</p>
+                        research has revolutionized the field. As medicine continues to become...</p>
                     <div class="card-readmore"><a href="sector.html#mid">Read More</a> </div>
                 </div>
                 <div class="card">
@@ -151,14 +131,14 @@
                     <img src="img/safety.png">
                     <span class="card-label">Safety</span>
                     <p class="card-text">Safety is without a doubt absolutely paramount in the working environment. The
-                        problem arises, however, how does one train for safety without putting their employees...</p>
+                        problem arises, however, how does one train for safety without putting...</p>
                     <div class="card-readmore"><a href="sector.html#safety">Read More</a> </div>
                 </div>
                 <div class="card">
                     <img src="img/human.png">
                     <span class="card-label">Human Resources</span>
                     <p class="card-text">The human resources sector is one which has slowly been moving towards more and
-                        more novel solutions in order to garner the attention of and inspire employees...</p>
+                        more novel solutions in order to garner the attention of and inspire...</p>
                     <div class="card-readmore"><a href="sector.html#human">Read More</a> </div>
                 </div>
 
@@ -169,31 +149,156 @@
 
     </div>
 
+    <!-- <div class="news-div container">
+        <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <div class="news-container">
+                        <div class="news-text">
+                            <div class="news-date"> <span>12 Dec 2022</span></div>
+                            <div class="news-title"> <span>News Title here</span></div>
+                            <div class="news-subtitle"> <span>Healthcare is a complex and high-risk industry, healthcare
+                                    education
+                                    professionals have adopted more and more elements</span></div>
+                        </div>
+                        <div class="news-imgdiv">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-item ">
+                    <div class="news-container">
+                        <div class="news-text">
+                            <div class="news-date"> <span>12 Dec 2022</span></div>
+                            <div class="news-title"> <span>News Title here</span></div>
+                            <div class="news-subtitle"> <span>Healthcare is a complex and high-risk industry, healthcare
+                                    education
+                                    professionals have adopted more and more elements</span></div>
+                        </div>
+                        <div class="news-imgdiv">
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#carouselExampleControls" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Previous</span>
+            </a>
+            <a class="carousel-control-next" href="#carouselExampleControls" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Next</span>
+            </a>
+        </div> -->
+
+    </div>
+
 
     <div class="contact-div">
         <div class="contact-head">
             <p>Contact Us</p>
         </div>
-        <p class="london">18th floor 100 BishopsGate London EC2 4AG</p>
+        <p class="london">100 BishopsGate London EC2 4AG - UK</p>
         <div class="address">
             <p>Tel : + 44-20-7864-1655 </p>
             <p><a href="mailto:info@siminds.com">E-mail : info@siminds.com</a> </p>
             <p><a href="mailto:sales@siminds.com">E-mail : sales@siminds.com</a> </p>
         </div>
     </div>
-
+    <!-- <div class="totop">
+        <a href="#" width="100%"><i class="fa-solid fa-circle-chevron-up"></i></a>
+    </div> -->
+    <script src="js/jquery-slim.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
     <script src="js/jquery.min.js"></script>
     <script src="js/owl.carousel.min.js"></script>
 
     <script>
+        // When the user scrolls the page, execute myFunction
+        window.onscroll = function () { myFunction() };
+
+        // Get the navbar
+        var navbar = document.getElementById("navbar");
+        var logo = document.getElementById("logo");
+        // Get the offset position of the navbar
+        var sticky = navbar.offsetTop;
+
+
+        // Add the sticky class to the navbar when you reach its scroll position. Remove "sticky" when you leave the scroll position
+        function myFunction() {
+            if (window.pageYOffset >= sticky) {
+                navbar.classList.add("sticky")
+                navbar.classList.remove("container")
+                logo.style.height = '80px'
+                logo.style.width = '80px'
+            } else {
+                navbar.classList.remove("sticky");
+                navbar.classList.add("container")
+                logo.style.height = '100%'
+                logo.style.width = '100%'
+            }
+        }
+
+
+
+
+
+        // $(window).scroll(function () {
+        //     if ($(window).scrollTop()) {
+        //         $('.nav-div').addClass('sticky')
+        //     } else {
+        //         $('.nav-div').removeClass('sticky')
+        //     }
+        // })
+
+
         $(".slider").owlCarousel({
-            loop: true,
+            loop: false,
             autoplay: true,
-            dots: true,
             nav: true,
+            dots: true,
+            WheelEvent: true,
             autoplayTimeout: 2500, //2000ms = 2s;
             autoplayHoverPause: true,
+
+
+        }).on("translated.owl.carousel", function (event) {
+            document.body.classList.remove("disable-scrolling");
         });
+
+
+
+
+
+        var owl = $('.owl-carousel');
+        owl.owlCarousel({
+            loop: false,
+            nav: true,
+            margin: 10,
+            responsive: {
+                0: {
+                    items: 1
+                },
+                600: {
+                    items: 3
+                },
+                960: {
+                    items: 5
+                },
+                1200: {
+                    items: 6
+                }
+            }
+        });
+        owl.on('mousewheel', '.owl-stage', function (e) {
+            if (e.deltaY > 0) {
+                owl.trigger('next.owl');
+            } else {
+                owl.trigger('prev.owl');
+            }
+            e.preventDefault();
+        });
+
     </script>
 </body>
 

@@ -2,16 +2,51 @@
     body {
         font-size: 33px;
     }
-}
+        .nav-div{
+        margin-top: 55px;
+    }
+                .sticky{
+    margin-top: 0px;
 
-@media only screen and (max-width: 1100px) {
+    }
+
+}
+@media only screen and (max-width: 1280px) {
     body {
         font-size: 30px;
     }
-            .nav-div {
-        padding-left: 0px;
+        .nav-div{
+       width: 60%;
+    }
+                .sticky{
+    margin-top: 0px;
 
+    }
+}
+@media only screen and (max-width: 1100px) {
+.logo-div {
+    width: 12%;
+}
+.nav-div{
+   padding-bottom: 0;
+}
+                .sticky{
+    margin-top: 0px;
 
+    }
+}
+
+@media only screen and (max-width: 1050px) {
+    body {
+        font-size: 30px;
+    }
+        .nav-div{
+        margin-top: 65px;
+        padding-left: 30px;
+    }
+                 .sticky{
+    margin-top: 0px;
+padding-left: 120px;
     }
 }
 
@@ -21,9 +56,13 @@
     }
             .nav-div {
         margin-top: 84px;
-        padding-left: 0px;
+        padding-left: 30px;
         width: 55%;
 
+    }
+                 .sticky{
+    margin-top: 0px;
+padding-left: 120px;
     }
 }
 
@@ -33,9 +72,13 @@
     }
         .nav-div {
         margin-top: 84px;
-        padding-left: 0px;
+        padding-left: 30px;
         width: 55%;
 
+    }
+                 .sticky{
+    margin-top: 0px;
+padding-left: 120px;
     }
 }
 

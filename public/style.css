@@ -6,30 +6,25 @@ body {
     margin: 0px;
     text-align: center;
     font-size: 40px;
+    position: relative;
 }
 
 .home-div {
     width: 100%;
     height: 900px;
     position: relative;
-    background-image: url('img/siminds-back-image-min.png');
+    background-image: url('img/back.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-size: 100% 80%;
 }
 
-.logo-div {
-    position: absolute;
-    background-image: url(img/oval.png);
-    background-repeat: no-repeat;
-    background-position: center;
-    width: 22%;
-    top: 14px;
-    left: 8%;
-    background-size: 100% 116%;
-    height: 236px;
+.logo-div{
+    width: 15%;
 }
-
+.logoo{
+    width: 100%;
+}
 .container {
     width: 80%;
     margin-left: 10%;
@@ -37,24 +32,37 @@ body {
     text-align: center;
 }
 
+
+
+
 .nav-div {
+    
     text-decoration: none;
     font-family: 'Neuropolitical', sans-serif;
-    width: 40%;
-    top: 131px;
-    left: 17%;
+    width: 53%;
+    margin-top: 30px;
+    padding-top: 5px;
+    padding-left: 40px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    align-items: baseline;
+    align-items: flex-end;
     position: absolute;
-    font-size: 0.4em;
+    overflow: hidden;
+    z-index: 4;
 }
 
 .nav-div a {
     color: #fff;
-    font-size: 1em;
+    font-size: 0.3em;
     text-decoration: none;
+}
+.c{
+    padding-left: 1%;
+}
+.cut{
+    border-right: #fff 1px solid;
+    padding: 0 3% ;
 }
 
 .selected {
@@ -92,7 +100,7 @@ body {
 .robot {
     width: 44%;
     height: 63%;
-    margin-top: 21px;
+    margin-top: 31px;
     margin-left: 52%;
 }
 
@@ -109,7 +117,7 @@ body {
     font-size: 0.5em;
     line-height: 0.8;
     margin-top: 537px;
-    margin-left: 41.6%;
+    margin-left: 42.4%;
 }
 
 .readmore a {
@@ -118,7 +126,7 @@ body {
 }
 
 .readmore a:hover {
-    font-size: 1.1em;
+    color: #01e461
 }
 
 .info {
@@ -131,12 +139,15 @@ body {
 
 .info div {
     margin-top: 100px;
+    display: flex;
+    justify-content: space-around;
+    
 }
 
 .head {
-    width: 356px;
-    height: 42px;
-    font-family: 'Roboto', sans-serif;
+
+    font-family: 'Neuropolitical', sans-serif;
+    width: 630px;
     font-size: 1em;
     font-weight: 900;
     line-height: 1.05;
@@ -149,6 +160,7 @@ body {
     font-weight: 900;
     font-size: 0.5em;
     color: #121e10;
+ 
 }
 
 .text {
@@ -156,6 +168,7 @@ body {
     font-family: 'Roboto', sans-serif;
     font-size: 0.5em;
     color: #121e10;
+       margin-top: 40px;
 }
 
 .vr-div {
@@ -165,7 +178,7 @@ body {
     background-image: url(img/bitmap-min.png);
     background-repeat: no-repeat;
     background-size: 100% 100%;
-    height: 420px;
+    height: 500px;
     position: relative;
     display: flex;
     flex-direction: column;
@@ -209,7 +222,7 @@ body {
     position: absolute;
     font-family: 'Neuropolitical', sans-serif;
     color: #fff;
-    margin-top: 8%;
+    margin-top: 3%;
     font-size: 0.8em;
     margin-left: 18%;
 }
@@ -220,6 +233,7 @@ body {
     font-size: 0.5em;
     color: #fff;
     width: 68%;
+    
     /* margin-top: 190px; */
     /* margin-left: 19%; */
 }
@@ -234,7 +248,7 @@ body {
 }
 
 .readmore-two a:hover {
-    font-size: 1.1em;
+    color: #01e461
 }
 
 .readmore-two a {
@@ -288,6 +302,7 @@ body {
     align-items: center;
     width: 80%;
     height: 100%;
+    border: none;
 }
 
 .card-label {
@@ -319,7 +334,7 @@ body {
 }
 
 .card-readmore a:hover {
-    font-size: 1.1em;
+    color: #01e461
 }
 
 .card-readmore a {
@@ -382,6 +397,59 @@ body {
     color: #121e10;
 }
 
+
+.news-div{
+    background-image: url('img/news.png');
+    background-size: 100% 100%;
+    height: 250px;
+    margin-top: 100px;
+}
+.news-container{
+    display: flex;
+    flex-direction: row;
+    padding: 14px;
+    height: 80%;
+
+
+}
+.news-text {
+    width: 60%;
+    padding: 0 31px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    height: 85%;
+    border-right: solid 1px #373737;
+    margin-top: 10px;
+}
+
+.news-date{
+    width: 100%;
+    text-align: right;
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.5em;
+  font-weight: bold;
+  color: #121e10;
+}
+.news-title{
+    width: 100%;
+    text-align: left;
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.8em;
+  font-weight: 900;
+  color: #000;
+}
+.news-subtitle{
+    width: 100%;
+    text-align: left;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.5em;
+    color: #184a21;
+}
+.carousel-control-next,
+.carousel-control-prev /*, .carousel-indicators */ {
+    filter: invert(100%);
+}
 .contact-div {
     margin-top: 100px;
     width: 100%;
@@ -392,11 +460,22 @@ body {
     justify-content: center;
     flex-direction: column;
 }
+.carousel-control-prev {
+    left: 10%;
+    top: 190PX;
+}
+
+.carousel-control-next {
+    left: 40%;
+    top: 190PX;
+}
+
 
 .contact-head {
     font-family: 'Neuropolitical', sans-serif;
     font-size: 0.9em;
     color: #fff;
+    padding-top: 3%;
 }
 
 .london {
@@ -416,6 +495,7 @@ body {
     color: #fff;
 }
 
+
 .address a {
     text-decoration: none;
     color: #fff;
@@ -424,3 +504,62 @@ body {
 .address p {
     width: 30%;
 }
+
+.scrollable-place {
+    height: 1000px;
+}
+
+h1 {
+    color: pink;
+}
+
+.disable-scrolling {
+    height: 100%;
+    overflow: hidden;
+}
+.totop{
+    position: absolute;
+    bottom: 135px;
+    right: 9%;
+    width: 50px;
+    height: 40px;
+    border-radius: 50%;
+}
+.totop a{
+ text-decoration: none;
+
+ width: 100%;
+ height: 100%;
+}
+.totop i{
+    color: #fff;
+}
+
+/* .sticky{
+    background-image: url('img/rectangle.png');
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    width: 80%;
+    padding-bottom: 20px;
+    padding-right: 240px;
+    position: fixed;
+    margin-top: 0;
+    height: 150px;
+    z-index: 4;
+} */
+.sticky {
+    position: fixed;
+    margin-top: 0;
+    height: 60px;
+    padding-top: 10px;
+    /* padding: 0 176px; */
+    padding-left: 175px;
+    width: 100%;
+    align-items: center;
+    background-color: #000;
+    margin-left: 0%;
+    padding-right: 500px;
+    /* margin-right: 66%;
+    /* padding-right: 317px; */
+}
+

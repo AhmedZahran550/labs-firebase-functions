@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+    <link rel="stylesheet" href="news.css">
+    <link href="https://fonts.cdnfonts.com/css/neuropolitical" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/savoye-let" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,900;1,100;1,300;1,400&display=swap"
+        rel="stylesheet">
+    <title>SIMINDS</title>
+
+</head>
+
+<body>
+    <div class="home-div">
+        <div id="navbar" class="nav-div container">
+            <div class="logo-div">
+                <a href="index.html"><img id="logo" class="logo" src="img/logo.png"></a>
+            </div>
+            <a class="cut" href="index.html">Home</a>
+            <a class="cut" href="about.html">About Us</a>
+            <a class="cut" href="sector.html">Sectors</a>
+            <a class="cut" href="index.html#product">Products</a>
+            <a class="cut select" href="#">News</a>
+            <a class=" " href="contact.html">Contact Us</a>
+        </div>
+
+        <div id="edu" class="reach">
+            <span>Coming Soon ..</span>
+        </div>
+
+    </div>
+
+    <div class="contact-div">
+        <div class="contact-head">
+            <p>Contact Us</p>
+        </div>
+        <p class="london">100 BishopsGate London EC2 4AG - UK</p>
+        <div class="address">
+            <p>Tel : + 44-20-7864-1655 </p>
+            <p><a href="mailto:info@siminds.com">E-mail : info@siminds.com</a> </p>
+            <p><a href="mailto:sales@siminds.com">E-mail : sales@siminds.com</a> </p>
+        </div>
+    </div>
+
+    <script>
+        // When the user scrolls the page, execute myFunction
+        window.onscroll = function () { myFunction() };
+
+        // Get the navbar
+        var navbar = document.getElementById("navbar");
+        var logo = document.getElementById("logo");
+        // Get the offset position of the navbar
+        var sticky = navbar.offsetTop;
+
+
+        // Add the sticky class to the navbar when you reach its scroll position. Remove "sticky" when you leave the scroll position
+        function myFunction() {
+            if (window.pageYOffset >= sticky) {
+                navbar.classList.add("sticky")
+                navbar.classList.remove("container")
+                logo.style.height = '80px'
+                logo.style.width = '80px'
+            } else {
+                navbar.classList.remove("sticky");
+                navbar.classList.add("container")
+                logo.style.height = '100%'
+                logo.style.width = '100%'
+            }
+        }
+    </script>
+
+</body>
+
+</html>
