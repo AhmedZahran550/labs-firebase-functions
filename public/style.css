@@ -530,7 +530,7 @@ body {
     display: none;
     position: absolute;
     top: 90px;
-    left: 11%;
+    left: 7%;
     width: 2em;
     height: 45px;
     z-index: 5;
@@ -539,7 +539,7 @@ body {
 .hamburger div {
     position: relative;
     width: 2m;
-    height: 5px;
+    height: 4px;
     border-radius: 3px;
     background-color: #fff;
     margin-top: 8px;
@@ -585,7 +585,7 @@ Nav Styles
     position: relative;
     text-decoration: none;
     color: #fff;
-    font-size: 0.7em;
+    font-size: 0.85em;
     display: inline-block;
     transition: color 0.2s ease-in-out;
     border-bottom: #979797 1px solid;

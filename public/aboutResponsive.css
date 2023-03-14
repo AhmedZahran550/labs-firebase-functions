@@ -131,13 +131,13 @@
     }
 
     .res-logo {
-        display: inline;
-        position: absolute;
-        z-index: 1;
-        width: 13%;
-        height: 5%;
-        top: 40px;
-        right: 43%;
+    display: inline;
+    position: absolute;
+    z-index: 1;
+    width: 100px;
+    height: 100px;
+    top: 50px;
+    right: 43%;
     }
 
     .nav-div {
@@ -188,7 +188,9 @@
 
 @media only screen and (max-width: 600px) {
     .res-logo {
-        height: 4.5%;
+        height: 80px;
+        width: 80px;
+        top: 60px;
 
     }
 }
@@ -204,9 +206,9 @@
 @media only screen and (max-width: 500px) {
 
     .res-logo {
-        height: 4%;
-        top: 55px;
-        width: 15%;
+        height: 70px;
+       top: 35px;
+        width: 70px;
     }
 
     .reach {
@@ -228,21 +230,17 @@
         top: 60px;
     }
 
-    .res-logo {
-        top: 20px;
 
-        right: 40%;
-        width: 20%;
-
-    }
 
 }
+
 
 @media only screen and (max-width: 280px) {
 
     .res-logo {
-        height: 3%;
-        top: 35px;
+        height: 60px;
+        width: 60px;;
+        top: 40px;
     }
 
     .reach {

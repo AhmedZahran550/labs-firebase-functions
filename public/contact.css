@@ -255,7 +255,7 @@ body {
 .hamburger div {
     position: relative;
     width: 2m;
-    height: 5px;
+    height: 4px;
     border-radius: 3px;
     background-color: #fff;
     margin-top: 8px;
@@ -475,8 +475,8 @@ Animations
         display: inline;
         position: absolute;
         z-index: 1;
-        width: 12%;
-        height: 5%;
+        width: 100px;
+        height: 100px;
         top: 39px;
         right: 43%;
     }
@@ -578,6 +578,11 @@ Animations
         justify-content: space-evenly;
         justify-self: center;
     }
+    .res-logo{
+        width: 80px;
+        height: 80px;
+        top: 60px;
+    }
 
     .img-div {
         width: 50%;
@@ -603,10 +608,7 @@ Animations
         width: 1.6em;
     }
 
-    .res-logo {
-        right: 42%;
-        width: 20%;
-    }
+
 }
 
 @media only screen and (max-width: 700px) {
@@ -637,15 +639,18 @@ Animations
     }
 
     .res-logo {
-        height: 4%;
+        height: 70px;
         top: 30px;
+        width: 70px;
     }
 
 }
 
 @media only screen and (max-width: 400px) {
     .res-logo {
-        width: 15%;
+        width: 60px;
+        height: 60px;
+        top: 40px;
     }
 }
 
@@ -654,9 +659,6 @@ Animations
         font-size: 15px;
     }
 
-    .res-logo {
-        width: 16%;
-    }
 
 
 

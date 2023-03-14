@@ -128,13 +128,13 @@
     }
 
     .res-logo {
-        display: inline;
-        position: absolute;
-        z-index: 1;
-        width: 12%;
-        height: 2.7%;
-        top: 41px;
-        right: 43%;
+    display: inline;
+    position: absolute;
+    z-index: 1;
+    width: 100px;
+    height: 100px;
+    top: 41px;
+    right: 43%;
     }
 
     .wedont {
@@ -328,6 +328,9 @@
         top: 50%;
         position: absolute;
     }
+    .card img{
+        max-width: 300px;
+    }
 }
 
 @media only screen and (max-width: 700px) {
@@ -383,8 +386,8 @@
         display: inline;
         position: absolute;
         z-index: 1;
-        width: 13%;
-        height: 2%;
+        width: 80px;
+        height: 80px;
         top: 59px;
         right: 43%;
     }
@@ -431,7 +434,8 @@
         top: 40px;
 
         right: 40%;
-        width: 20%;
+        width: 70px;
+        height: 70px;
 
     }
 
@@ -531,6 +535,8 @@
 
     .res-logo {
         top: 20px;
+        width: 60px;
+        height: 60px;
     }
 
     .hamburger {

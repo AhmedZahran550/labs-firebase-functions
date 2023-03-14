@@ -134,9 +134,9 @@
         display: inline;
         position: absolute;
         z-index: 1;
-        width: 12%;
-        height: 3%;
-        top: 30px;
+        width: 100px;
+        height: 100px;
+        top: 50px;
         right: 43%;
     }
 
@@ -196,7 +196,8 @@
 
 
     .res-logo {
-        height: 2.2%;
+        height: 80px;
+        width: 80px;
         top: 65px;
     }
 
@@ -216,10 +217,6 @@
         width: 1.6em;
     }
 
-    .res-logo {
-        right: 42%;
-        width: 20%;
-    }
 }
 
 @media only screen and (max-width: 500px) {
@@ -236,9 +233,9 @@
     }
 
     .res-logo {
-        height: 2%;
+        height: 70px;
         top: 30px;
-        width: 15%;
+        width: 70px;
     }
 
     .spector {
@@ -248,15 +245,18 @@
     }
 }
 
+
+
 @media only screen and (max-width: 280px) {
     body {
         font-size: 15px;
     }
 
-    .res-logo {
-        height: 2%;
-        width: 15%;
-        top: 40px;
-    }
+
+    .res-logo{
+    height: 60px;
+    width: 60px;
+    top: 40px;
+}
 
 }
