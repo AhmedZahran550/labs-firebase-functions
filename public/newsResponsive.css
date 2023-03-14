@@ -1,0 +1,234 @@
+@media only screen and (min-width: 1540px) {
+    .sticky {
+        padding-right: 600px;
+    }
+}
+
+@media only screen and (max-width: 1340px) {
+    body {
+        font-size: 33px;
+    }
+
+    .nav-div {
+        margin-top: 60px;
+        width: 55%;
+    }
+
+    .sticky {
+        margin-top: 0px;
+
+    }
+
+}
+
+@media only screen and (max-width: 1280px) {
+    body {
+        font-size: 30px;
+    }
+
+    .nav-div {
+        width: 55%
+    }
+
+    .sticky {
+        margin-top: 0px;
+
+    }
+}
+
+@media only screen and (max-width: 1100px) {
+    .logo-div {
+        width: 12%;
+    }
+
+    .nav-div {
+        padding-bottom: 0;
+    }
+
+    .sticky {
+        margin-top: 0px;
+
+    }
+}
+
+@media only screen and (max-width: 1050px) {
+    body {
+        font-size: 30px;
+    }
+
+    .nav-div {
+        margin-top: 65px;
+        padding-left: 30px;
+    }
+
+    .sticky {
+        margin-top: 0px;
+        padding-left: 120px;
+    }
+}
+
+@media only screen and (max-width: 990px) {
+    body {
+        font-size: 27px;
+    }
+
+    .nav-div {
+        margin-top: 84px;
+        padding-left: 30px;
+        width: 55%;
+
+    }
+
+    .sticky {
+        margin-top: 0px;
+        padding-left: 120px;
+    }
+}
+
+@media only screen and (max-width: 900px) {
+    body {
+        font-size: 26px;
+    }
+
+    .nav-div {
+        margin-top: 84px;
+        padding-left: 30px;
+        width: 55%;
+
+    }
+
+    .sticky {
+        margin-top: 0px;
+        padding-left: 120px;
+    }
+}
+
+@media only screen and (max-width: 821px) {
+    body {
+        font-size: 25px;
+    }
+
+    .in-element {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: space-evenly;
+        justify-self: center;
+    }
+
+    .img-div {
+        width: 50%;
+    }
+
+    .all-text {
+        width: 100%;
+    }
+
+    .res-logo {
+        display: inline;
+        position: absolute;
+        z-index: 1;
+        width: 12%;
+        height: 85px;
+        top: 68px;
+        right: 43%;
+    }
+
+    .nav-div {
+        display: none;
+
+    }
+
+    .hamburger {
+        display: block;
+
+        top: 100px;
+        left: 13%;
+
+    }
+
+    .contact-div {
+        margin-top: 100px;
+        width: 100%;
+        height: 300px;
+        background-image: url(img/resposivecontact.png);
+        background-size: 100% 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .contact-head {
+        padding: 0;
+    }
+
+    .address {
+        display: flex;
+        flex-direction: column;
+        font-family: 'Roboto', sans-serif;
+        font-size: 0.4em;
+        font-weight: 900;
+        width: 100%;
+        color: #fff;
+        align-items: center;
+    }
+
+    .address p {
+        width: 100%;
+        font-size: 1.3em;
+    }
+}
+
+@media only screen and (max-width: 550px) {
+
+    .hamburger div {
+        position: relative;
+        width: 1.6em;
+    }
+
+    .res-logo {
+        right: 37%;
+        width: 20%;
+    }
+}
+
+@media only screen and (max-width: 500px) {
+    .home-div {
+        height: 400px;
+    }
+
+    .hamburger {
+        top: 60px;
+    }
+
+    .res-logo {
+        top: 20px;
+
+        right: 40%;
+        width: 20%;
+
+    }
+
+    .reach {
+        top: 220px;
+    }
+}
+
+@media only screen and (max-width: 280px) {
+
+    .res-logo {
+        height: 70px;
+        top: 35px;
+    }
+
+    .reach {
+        width: 45%;
+        height: 206px;
+        position: absolute;
+        top: 200px;
+        left: 10%;
+
+        font-size: 0.9em;
+        color: #fff;
+    }
+}

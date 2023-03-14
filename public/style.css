@@ -19,13 +19,16 @@ body {
     background-size: 100% 80%;
 }
 
-.logo-div{
-    width: 15%;
-}
-.logoo{
+
+.logo {
     width: 100%;
 }
-.container {
+
+.logo-div {
+    width: 15%;
+}
+
+.containero {
     width: 80%;
     margin-left: 10%;
     margin-right: 10%;
@@ -36,20 +39,16 @@ body {
 
 
 .nav-div {
-    
     text-decoration: none;
     font-family: 'Neuropolitical', sans-serif;
-    width: 53%;
-    margin-top: 30px;
-    padding-top: 5px;
-    padding-left: 40px;
+    width: 54%;
+    margin-top: 28px;
+    padding-left: 35px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: flex-end;
     position: absolute;
-    overflow: hidden;
-    z-index: 4;
 }
 
 .nav-div a {
@@ -57,12 +56,14 @@ body {
     font-size: 0.3em;
     text-decoration: none;
 }
-.c{
+
+.c {
     padding-left: 1%;
 }
-.cut{
+
+.cut {
     border-right: #fff 1px solid;
-    padding: 0 3% ;
+    padding: 0 3%;
 }
 
 .selected {
@@ -141,7 +142,7 @@ body {
     margin-top: 100px;
     display: flex;
     justify-content: space-around;
-    
+
 }
 
 .head {
@@ -160,7 +161,7 @@ body {
     font-weight: 900;
     font-size: 0.5em;
     color: #121e10;
- 
+
 }
 
 .text {
@@ -168,7 +169,7 @@ body {
     font-family: 'Roboto', sans-serif;
     font-size: 0.5em;
     color: #121e10;
-       margin-top: 40px;
+    margin-top: 40px;
 }
 
 .vr-div {
@@ -233,7 +234,7 @@ body {
     font-size: 0.5em;
     color: #fff;
     width: 68%;
-    
+
     /* margin-top: 190px; */
     /* margin-left: 19%; */
 }
@@ -398,13 +399,14 @@ body {
 }
 
 
-.news-div{
+.news-div {
     background-image: url('img/news.png');
     background-size: 100% 100%;
     height: 250px;
     margin-top: 100px;
 }
-.news-container{
+
+.news-container {
     display: flex;
     flex-direction: row;
     padding: 14px;
@@ -412,6 +414,7 @@ body {
 
 
 }
+
 .news-text {
     width: 60%;
     padding: 0 31px;
@@ -423,33 +426,40 @@ body {
     margin-top: 10px;
 }
 
-.news-date{
+.news-date {
     width: 100%;
     text-align: right;
-  font-family: 'Roboto', sans-serif;
-  font-size: 0.5em;
-  font-weight: bold;
-  color: #121e10;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.5em;
+    font-weight: bold;
+    color: #121e10;
 }
-.news-title{
+
+.news-title {
     width: 100%;
     text-align: left;
-  font-family: 'Roboto', sans-serif;
-  font-size: 0.8em;
-  font-weight: 900;
-  color: #000;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.8em;
+    font-weight: 900;
+    color: #000;
 }
-.news-subtitle{
+
+.news-subtitle {
     width: 100%;
     text-align: left;
     font-family: 'Roboto', sans-serif;
     font-size: 0.5em;
     color: #184a21;
 }
+
 .carousel-control-next,
-.carousel-control-prev /*, .carousel-indicators */ {
+.carousel-control-prev
+
+/*, .carousel-indicators */
+    {
     filter: invert(100%);
 }
+
 .contact-div {
     margin-top: 100px;
     width: 100%;
@@ -460,6 +470,7 @@ body {
     justify-content: center;
     flex-direction: column;
 }
+
 .carousel-control-prev {
     left: 10%;
     top: 190PX;
@@ -475,7 +486,8 @@ body {
     font-family: 'Neuropolitical', sans-serif;
     font-size: 0.9em;
     color: #fff;
-    padding-top: 3%;
+    padding-top: 5%;
+    padding-bottom: 2%;
 }
 
 .london {
@@ -505,61 +517,140 @@ body {
     width: 30%;
 }
 
-.scrollable-place {
-    height: 1000px;
+
+
+#toggle {
+    display: none;
 }
 
-h1 {
-    color: pink;
-}
-
-.disable-scrolling {
-    height: 100%;
-    overflow: hidden;
-}
-.totop{
+/**
+  Hamburger
+**/
+.hamburger {
+    display: none;
     position: absolute;
-    bottom: 135px;
-    right: 9%;
-    width: 50px;
-    height: 40px;
-    border-radius: 50%;
+    top: 90px;
+    left: 11%;
+    width: 2em;
+    height: 45px;
+    z-index: 5;
 }
-.totop a{
- text-decoration: none;
 
- width: 100%;
- height: 100%;
+.hamburger div {
+    position: relative;
+    width: 2m;
+    height: 5px;
+    border-radius: 3px;
+    background-color: #fff;
+    margin-top: 8px;
+    transition: all 0.3s ease-in-out;
 }
-.totop i{
+
+/**
+Nav Styles
+**/
+.navo1 {
+    position: absolute;
+    width: 100%;
+    height: 90vh;
+    top: -100%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+    background-image: linear-gradient(to bottom, rgb(0, 0, 0) 70%, rgba(0, 0, 0, 0.981), rgba(0, 0, 0, 0.203), rgba(0, 0, 0, 0.044));
+    padding-top: 150px;
+    transition: all 0.3s ease-in-out;
+    transform: scale(0);
+}
+
+.navo2-wrapper {
+    position: relative;
+    overflow: hidden;
+    overflow-y: auto;
+    height: 70%;
+    text-align: center;
+}
+
+.navo2 {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+.navo2 a {
+    font-family: 'Neuropolitical', sans-serif;
+    position: relative;
+    text-decoration: none;
     color: #fff;
+    font-size: 0.7em;
+    display: inline-block;
+    transition: color 0.2s ease-in-out;
+    border-bottom: #979797 1px solid;
+    width: 50%;
+    padding: 20px;
+    box-sizing: unset;
+
 }
 
-/* .sticky{
-    background-image: url('img/rectangle.png');
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-    width: 80%;
-    padding-bottom: 20px;
-    padding-right: 240px;
-    position: fixed;
-    margin-top: 0;
-    height: 150px;
+*,
+::after,
+::before {
+    box-sizing: unset;
+}
+
+.res-logo {
+    display: none;
+}
+
+.navo2 a:hover {
+    color: #01e461;
+}
+
+.navo2 a:hover:before {
+    height: 100%;
+}
+
+/**
+Animations
+**/
+#toggle:checked+.hamburger .top-bun {
+    transform: rotate(-45deg);
+    margin-top: 25px;
+}
+
+#toggle:checked+.hamburger .bottom-bun {
+    opacity: 0;
+    transform: rotate(45deg);
+}
+
+#toggle:checked+.hamburger .meat {
+    transform: rotate(45deg);
+    margin-top: -7px;
+}
+
+#toggle:checked+.hamburger+.navo1 {
+    top: 0;
+    transform: scale(1);
     z-index: 4;
-} */
+}
+
+
 .sticky {
     position: fixed;
     margin-top: 0;
-    height: 60px;
-    padding-top: 10px;
+    height: 42px;
+    padding-top: 15px;
     /* padding: 0 176px; */
-    padding-left: 175px;
-    width: 100%;
+    padding-left: 174px;
+    width: 55%;
     align-items: center;
     background-color: #000;
     margin-left: 0%;
-    padding-right: 500px;
-    /* margin-right: 66%;
-    /* padding-right: 317px; */
-}
+    padding-right: 510px;
+    overflow: hidden;
+    z-index: 4;
 
+}

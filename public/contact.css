@@ -9,6 +9,10 @@ body {
     position: relative;
 }
 
+.res-logo {
+    display: none;
+}
+
 .logo-div {
     width: 15%;
 }
@@ -142,7 +146,8 @@ body {
     border-radius: 2px;
     font-size: 50%;
 }
-.send-div{
+
+.send-div {
     width: 100%;
     text-align: right;
 }
@@ -228,39 +233,114 @@ body {
     bottom: 0;
 }
 
-.totop {
-    position: absolute;
-    bottom: 135px;
-    right: 9%;
-    width: 50px;
-    height: 40px;
-    border-radius: 50%;
+
+
+#toggle {
+    display: none;
 }
 
-.totop a {
-    text-decoration: none;
-    color: #000000;
+/**
+  Hamburger
+**/
+.hamburger {
+    display: none;
+    position: absolute;
+    top: 90px;
+    left: 11%;
+    width: 2em;
+    height: 45px;
+    z-index: 5;
+}
+
+.hamburger div {
+    position: relative;
+    width: 2m;
+    height: 5px;
+    border-radius: 3px;
+    background-color: #fff;
+    margin-top: 8px;
+    transition: all 0.3s ease-in-out;
+}
+
+/**
+Nav Styles
+**/
+.nav {
+    position: absolute;
     width: 100%;
+    height: 90vh;
+    top: -100%;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    overflow: hidden;
+    background-image: linear-gradient(to bottom, rgb(0, 0, 0) 70%, rgba(0, 0, 0, 0.981), rgba(0, 0, 0, 0.203), rgba(0, 0, 0, 0.044));
+    padding-top: 150px;
+    transition: all 0.3s ease-in-out;
+    transform: scale(0);
+}
+
+.nav-wrapper {
+    position: relative;
+    overflow: hidden;
+    overflow-y: auto;
+    height: 70%;
+    text-align: center;
+}
+
+nav {
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+}
+
+nav a {
+    font-family: 'Neuropolitical', sans-serif;
+    position: relative;
+    text-decoration: none;
+    color: #fff;
+    font-size: 0.7em;
+    display: inline-block;
+    transition: color 0.2s ease-in-out;
+    border-bottom: #979797 1px solid;
+    width: 50%;
+    padding: 20px;
+
+}
+
+nav a:hover {
+    color: #01e461;
+}
+
+nav a:hover:before {
     height: 100%;
 }
 
-.totop i {
-    color: #fff;
+/**
+Animations
+**/
+#toggle:checked+.hamburger .top-bun {
+    transform: rotate(-45deg);
+    margin-top: 25px;
 }
 
-/* .sticky{
-    background-image: url(img/rectangle.png);
-    background-size: 100% 100%;
-    background-repeat: no-repeat;
-    width: 60%;
-    padding-bottom: 30px;
-    padding-right: 280px;
-    position: fixed;
-    margin-top: 0;
-    height: 130px;
-    /* margin-right: 93%; */
-/* z-index: 4;
-} */
+#toggle:checked+.hamburger .bottom-bun {
+    opacity: 0;
+    transform: rotate(45deg);
+}
+
+#toggle:checked+.hamburger .meat {
+    transform: rotate(45deg);
+    margin-top: -7px;
+}
+
+#toggle:checked+.hamburger+.nav {
+    top: 0;
+    transform: scale(1);
+    z-index: 4;
+}
 
 
 .sticky {
@@ -280,23 +360,27 @@ body {
 
 }
 
+@media only screen and (min-width: 1540px) {
+    .sticky {
+        padding-right: 600px;
+    }
+}
+
 @media only screen and (max-width: 1340px) {
     body {
         font-size: 33px;
     }
 
-    .reach {
-        left: 6%;
-    }
-
     .nav-div {
-        margin-top: 55px;
+        margin-top: 60px;
+        width: 55%;
     }
 
     .sticky {
         margin-top: 0px;
 
     }
+
 }
 
 @media only screen and (max-width: 1280px) {
@@ -305,7 +389,7 @@ body {
     }
 
     .nav-div {
-        width: 60%;
+        width: 55%
     }
 
     .sticky {
@@ -315,8 +399,8 @@ body {
 }
 
 @media only screen and (max-width: 1100px) {
-    body {
-        font-size: 30px;
+    .logo-div {
+        width: 12%;
     }
 
     .nav-div {
@@ -329,14 +413,32 @@ body {
     }
 }
 
-@media only screen and (max-width: 1000px) {
+@media only screen and (max-width: 1050px) {
     body {
-        font-size: 27px;
+        font-size: 30px;
     }
 
     .nav-div {
         margin-top: 65px;
         padding-left: 30px;
+    }
+
+    .sticky {
+        margin-top: 0px;
+        padding-left: 120px;
+    }
+}
+
+@media only screen and (max-width: 990px) {
+    body {
+        font-size: 27px;
+    }
+
+    .nav-div {
+        margin-top: 84px;
+        padding-left: 30px;
+        width: 55%;
+
     }
 
     .sticky {
@@ -357,25 +459,133 @@ body {
 
     }
 
-    .reach {
-        left: 8%;
-    }
-
     .sticky {
         margin-top: 0px;
         padding-left: 120px;
     }
 }
 
-@media only screen and (max-width: 800px) {
+
+@media only screen and (max-width: 821px) {
     body {
         font-size: 25px;
     }
 
+    .res-logo {
+        display: inline;
+        position: absolute;
+        z-index: 1;
+        width: 12%;
+        height: 5%;
+        top: 39px;
+        right: 43%;
+    }
+
+    .home-div {
+        background-image: url('img/responsivecontactbackground.png');
+    }
+
+    .reach {
+        top: 240px;
+    }
+
+    .high {
+        height: 10%;
+    }
+
+    .low {
+        height: 5%;
+    }
+
+    .form-container {
+        padding: 0 1%;
+
+    }
+
+    .nav-div {
+        display: none;
+
+    }
+
+    .hamburger {
+        display: block;
+
+        top: 100px;
+        left: 8%;
+
+    }
+
+    .contact-div {
+        margin-top: 100px;
+        width: 100%;
+        height: 300px;
+        background-image: url(img/resposivecontact.png);
+        background-size: 100% 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .contact-head {
+        padding: 0;
+    }
+
+    .address {
+        display: flex;
+        flex-direction: column;
+        font-family: 'Roboto', sans-serif;
+        font-size: 0.4em;
+        font-weight: 900;
+        width: 100%;
+        color: #fff;
+        align-items: center;
+    }
+
+    .text {
+        padding: 0 5%;
+    }
+
+    .input {
+        height: 45px;
+    }
+
+    .address p {
+        width: 100%;
+        font-size: 1.3em;
+    }
+
+    .send-div {
+        width: 100%;
+        text-align: center;
+    }
+
     .send {
-        bottom: -50px px;
-        right: 0px;
-        width: 120px;
+        width: 170px;
+        height: 60px;
+        font-size: 0.9em;
+
+    }
+}
+
+
+@media only screen and (max-width: 600px) {
+
+
+    .in-element {
+        display: flex;
+        flex-direction: column-reverse;
+        justify-content: space-evenly;
+        justify-self: center;
+    }
+
+    .img-div {
+        width: 50%;
+    }
+
+    .all-text {
+        width: 100%;
+
     }
 
     .nav-div {
@@ -386,132 +596,68 @@ body {
     }
 }
 
-@media only screen and (max-width: 730px) {
-    body {
-        font-size: 22px;
+@media only screen and (max-width: 550px) {
+
+    .hamburger div {
+        position: relative;
+        width: 1.6em;
     }
 
-    .logo {
-        width: 70%;
-    }
-
-    .nav-div {
-        margin-top: 64px;
-        padding-left: 0px;
-        width: 61%;
-
-    }
-
-    .reach {
-        left: 9%;
+    .res-logo {
+        right: 42%;
+        width: 20%;
     }
 }
 
-@media only screen and (max-width: 600px) {
-    body {
-        font-size: 20px;
-    }
-
-    .logo {
-        width: 50%;
-    }
-
-    .nav-div a {
-        font-size: 0.3em;
-
-    }
-
-    .nav-div {
-        margin-top: 114px;
-        padding-left: 0px;
-        width: 55%;
-
-    }
-
+@media only screen and (max-width: 700px) {
     .reach {
-        left: 10%;
-        font-size: 1.2em;
-    }
+        font-size: 1em;
 
-    .send {
-        font-size: 0.8em;
-        width: 100px;
-        height: 40px;
-    }
-}
-
-@media only screen and (max-width: 400px) {
-    body {
-        font-size: 15px;
-    }
-
-    .nav-div {
-        width: 50%;
-        margin-top: 120px;
-        padding-left: 10px;
-    }
-
-    .logo {
-        width: 90%;
-    }
-
-    .input {
-        height: 30px;
-        margin-top: 0px;
-    }
-
-    .text-area {
-        margin-top: 0;
-    }
-
-    .iti__selected-flag {
-        height: 44%;
-        top: 2px;
-    }
-
-    .reach {
-        left: 11%;
-        font-size: 1.1em;
     }
 }
 
 @media only screen and (max-width: 500px) {
+
     body {
-        font-size: 15.5px;
+        font-size: 23px;
     }
 
-    .nav-div {
-        width: 50%;
-        margin-top: 110px;
-        padding-left: 10px;
+    .home-div {
+        height: 350px;
     }
 
-    .logo {
-        width: 100%;
+    .hamburger {
+        top: 60px;
     }
 
     .reach {
+        top: 160px;
         left: 10%;
+
+    }
+
+    .res-logo {
+        height: 4%;
+        top: 30px;
     }
 
 }
 
-.totop {
-    position: absolute;
-    bottom: 135px;
-    right: 9%;
-    width: 50px;
-    height: 40px;
-    border-radius: 50%;
+@media only screen and (max-width: 400px) {
+    .res-logo {
+        width: 15%;
+    }
 }
 
-.totop a {
-    text-decoration: none;
-    color: #000000;
-    width: 100%;
-    height: 100%;
-}
+@media only screen and (max-width: 280px) {
+    body {
+        font-size: 15px;
+    }
 
-.totop i {
-    color: #fff;
+    .res-logo {
+        width: 16%;
+    }
+
+
+
 }

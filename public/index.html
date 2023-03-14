@@ -25,12 +25,33 @@
 </head>
 
 <body>
+    <a href="#"><img class="res-logo" src="img/logo.png" alt=""></a>
+    <input id="toggle" type="checkbox"></input>
+
+    <label for="toggle" class="hamburger">
+        <div class="top-bun"></div>
+        <div class="meat"></div>
+        <div class="bottom-bun"></div>
+    </label>
+    <div class="navo1">
+        <div class="navo2-wrapper">
+            <nav class="navo2">
+                <a class="selected " href="#">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="sector.html">Sectors</a>
+                <a href="#product">Products</a>
+                <a href="news.html">News</a>
+                <a href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </div>
+
     <div class="home-div">
-        <div id="navbar" class="nav-div container ">
+        <div id="navobar" class="nav-div containero ">
             <div class="logo-div">
-                <a href=""><img id="logo" class="logoo" src="img/logo.png"></a>
+                <a href="#"><img id="logo" class="logo" src="img/logo.png"></a>
             </div>
-            <a class="selected cut h" href="#">Home</a>
+            <a class="selected cut" href="#">Home</a>
             <a class="cut" href="about.html">About Us</a>
             <a class="cut" href="sector.html">Sectors</a>
             <a class="cut" href="#product">Products</a>
@@ -46,7 +67,7 @@
         <img class="robot" src="img/Asset 1@4x-min.png">
     </div>
     <div class="line"></div>
-    <div id="info" class="info container">
+    <div id="info" class="info containero">
         <div>
             <span class="head">The future is in our own hands</span>
         </div>
@@ -71,7 +92,7 @@
             </p>
         </div>
     </div>
-    <div class="forward-thinking container">
+    <div class="forward-thinking containero">
         <span class="sector-head ">Forward Thinking</span>
         <p class="mt">Here at SiMinds, we aim to take the future into our own hands.</p>
         <p id="product">Our revolutionary technologies and methods combined with a clear vision ensures that our
@@ -104,7 +125,7 @@
             advanced simulation software.</p>
 
 
-        <div class="container">
+        <div class="containero">
             <div class="slider owl-carousel">
                 <div class="card">
                     <img src="img/education.png">
@@ -118,7 +139,7 @@
                     <span class="card-label">Medical</span>
                     <p class="card-text">Medicine has come a long way since the days of medieval “cures” and modern
                         research has revolutionized the field. As medicine continues to become...</p>
-                    <div class="card-readmore"><a href="sector.html#mid">Read More</a> </div>
+                    <div class="card-readmore"><a href="sector.html#Medical">Read More</a> </div>
                 </div>
                 <div class="card">
                     <img src="img/oil.png">
@@ -149,7 +170,7 @@
 
     </div>
 
-    <!-- <div class="news-div container">
+    <!-- <div class="news-div containero">
         <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
             <div class="carousel-inner">
                 <div class="carousel-item active">
@@ -167,7 +188,7 @@
                     </div>
                 </div>
                 <div class="carousel-item ">
-                    <div class="news-container">
+                    <div class="news-containero">
                         <div class="news-text">
                             <div class="news-date"> <span>12 Dec 2022</span></div>
                             <div class="news-title"> <span>News Title here</span></div>
@@ -218,7 +239,7 @@
         window.onscroll = function () { myFunction() };
 
         // Get the navbar
-        var navbar = document.getElementById("navbar");
+        var navbar = document.getElementById("navobar");
         var logo = document.getElementById("logo");
         // Get the offset position of the navbar
         var sticky = navbar.offsetTop;
@@ -228,12 +249,12 @@
         function myFunction() {
             if (window.pageYOffset >= sticky) {
                 navbar.classList.add("sticky")
-                navbar.classList.remove("container")
+                navbar.classList.remove("containero")
                 logo.style.height = '80px'
                 logo.style.width = '80px'
             } else {
                 navbar.classList.remove("sticky");
-                navbar.classList.add("container")
+                navbar.classList.add("containero")
                 logo.style.height = '100%'
                 logo.style.width = '100%'
             }
@@ -261,43 +282,38 @@
             autoplayTimeout: 2500, //2000ms = 2s;
             autoplayHoverPause: true,
 
-
-        }).on("translated.owl.carousel", function (event) {
-            document.body.classList.remove("disable-scrolling");
-        });
-
-
-
-
-
-        var owl = $('.owl-carousel');
-        owl.owlCarousel({
-            loop: false,
-            nav: true,
-            margin: 10,
             responsive: {
                 0: {
-                    items: 1
+                    items: 1,
+                    nav: true
                 },
-                600: {
-                    items: 3
+                821: {
+                    items: 3,
+                    nav: true
                 },
-                960: {
-                    items: 5
-                },
-                1200: {
-                    items: 6
-                }
+
             }
+
         });
-        owl.on('mousewheel', '.owl-stage', function (e) {
-            if (e.deltaY > 0) {
-                owl.trigger('next.owl');
-            } else {
-                owl.trigger('prev.owl');
-            }
-            e.preventDefault();
-        });
+
+
+
+
+
+        // var owl = $('.owl-carousel');
+        // owl.owlCarousel({
+        //     loop: false,
+        //     nav: true,
+        //     margin: 10,
+        // });
+        // owl.on('mousewheel', '.owl-stage', function (e) {
+        //     if (e.deltaY > 0) {
+        //         owl.trigger('next.owl');
+        //     } else {
+        //         owl.trigger('prev.owl');
+        //     }
+        //     e.preventDefault();
+        // });
 
     </script>
 </body>

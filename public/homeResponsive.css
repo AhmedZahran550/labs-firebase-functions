@@ -1,44 +1,74 @@
+@media only screen and (min-width: 1540px) {
+    .sticky {
+        padding-right: 600px;
+    }
+}
+
+
+
+@media only screen and (min-width: 1340px) and (max-width: 1417px) {
+    .nav-div a {
+        font-size: 0.28em;
+    }
+}
+
+
+
 @media only screen and (max-width: 1340px) {
     body {
         font-size: 33px;
     }
-    .nav-div{
-        margin-top: 55px;
+
+    .nav-div {
+        margin-top: 60px;
     }
-        .sticky{
-       padding-right: 440px;
-       margin-top: 0;
+
+    .sticky {
+        margin-top: 0px;
+
     }
+
+
 }
+
 @media only screen and (max-width: 1280px) {
     body {
         font-size: 30px;
     }
-            .nav-div{
-        width: 60%;
+
+    .nav-div {
+        width: 55%;
     }
-            .sticky{
+
+    .sticky {
         margin-top: 0px;
-        padding-right: 350px;
-        width: 100%;
-        
     }
 }
 
-@media only screen and (max-width: 1050px) {
+
+
+@media only screen and (max-width: 1110px) {
     body {
         font-size: 30px;
     }
-        .nav-div{
-        margin-top: 65px;
-        padding-left: 0;
+
+    .logo-div {
+        width: 12%;
     }
-            .sticky{
-        margin-top: 0px;
-        padding-right: 250px;
+
+    .nav-div {
+        top: 22px;
+        padding-left: 29px;
+        width: 56%;
+    }
+
+    .sticky {
+        top: 0px;
+
         padding-left: 120px;
-        width: 100%;
-        
+
+
+
     }
 }
 
@@ -47,26 +77,35 @@
         font-size: 27px;
     }
 
-            .sticky{
-        margin-top: 0px;
-        padding-right: 250px;
-        padding-left: 120px;
-        width: 100%;
-        
+    .nav-div {
+        margin-top: 85px;
+        padding-left: 29px;
+        width: 55%;
     }
+
+    .sticky {
+        margin-top: 0;
+        padding-left: 100px;
+    }
+
 }
+
 
 @media only screen and (max-width: 900px) {
     body {
+
         font-size: 24px;
     }
-            .sticky{
+
+    .sticky {
         margin-top: 0px;
-        padding-right: 250px;
-        padding-left: 120px;
-        width: 100%;
-        
+
+        padding-left: 100px;
+
+
     }
+
+
 }
 
 @media only screen and (max-width: 800px) {
@@ -74,134 +113,507 @@
         font-size: 22px;
     }
 
-    .labs-for-home {
-        height: 30px;
+
+
+    .nav-div {
+        margin-top: 8%;
+
+
+    }
+}
+
+@media only screen and (max-width: 821px) {
+    body {
+        font-size: 25px;
+    }
+
+    .res-logo {
+        display: inline;
+        position: absolute;
+        z-index: 1;
+        width: 12%;
+        height: 2.7%;
+        top: 41px;
+        right: 43%;
+    }
+
+    .wedont {
+
+        margin-top: 60px;
     }
 
     .nav-div {
-        width: 35%;
-        left: 20%;
+        display: none;
+    }
+
+    .nav-div {
+        display: none;
+    }
+
+    .logo {
+        width: 90px;
+    }
+
+    .home-div {
+
+        background-image: url('img/responsive-back.png');
+    }
+
+    .owl-carousel .owl-stage-outer {
+        margin-left: 20px;
+    }
+
+    .siminds-provides {
+        font-weight: 600;
+        width: 65%;
+        padding-top: 40px;
+        font-family: 'Roboto', sans-serif;
+        font-size: 0.6em;
+        color: #121e10;
+        margin-left: 18%;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .robot {
+        width: 52%;
+        height: 46%;
+        margin-top: 189px;
+        margin-left: 48%;
+    }
+
+    .paragraph-div {
+        position: absolute;
+        text-align: left;
+        height: 100px;
+        margin-top: 205px;
+        width: 45%;
+        /* margin-left: 15%; */
+        left: -5%;
+    }
+
+    .sub-paragraph {
+        font-size: 1.4em;
+    }
+
+    .head-paragraph {
+        font-size: 1.8em;
+    }
+
+    .readmore {
+        position: absolute;
+        font-family: 'Neuropolitical', sans-serif;
+        font-size: 0.7em;
+        left: -31%;
+
+    }
+
+    .green-div {
+
+        background-image: url(img/green\ -\ Copy.png);
+        width: 100%;
+        margin: 80px 0;
+        padding: 40px 0;
+
+    }
+
+    .good {
+        width: 50%;
+        font-size: 2em;
+        line-height: 0.83;
+        text-align: left;
+        color: #fff;
+
+    }
+
+    .oursolutions {
+        width: 50%;
+        /* height: 20%; */
+        font-family: 'Roboto', sans-serif;
+        font-size: 1em;
+        line-height: 1.2;
+        text-align: left;
+        color: #fff;
+
+    }
+
+    .contact-div {
+        margin-top: 100px;
+        width: 100%;
+        height: 300px;
+        background-image: url(img/resposivecontact.png);
+        background-size: 100% 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+    }
+
+    .contact-head {
+        padding: 0;
+    }
+
+    .address {
+        display: flex;
+        flex-direction: column;
+        font-family: 'Roboto', sans-serif;
+        font-size: 0.4em;
+        font-weight: 900;
+        width: 100%;
+        color: #fff;
+        align-items: center;
+    }
+
+    .address p {
+        width: 100%;
+        font-size: 1.3em;
+    }
+
+    .owl-item {
+        width: 100%;
+    }
+
+    .vr-div {
+        text-align: center;
+        width: 100%;
+        margin: 80px 0;
+        background-image: url(img/resbitmap.png);
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        height: 620px;
+        padding-bottom: 8%;
+    }
+
+    .labs-home {
+        font-size: 2em;
+    }
+
+    .for {
+        font-size: 1.5em;
+    }
+
+    .notjust {
+        margin-left: -5%;
+        font-size: 1.7em;
+    }
+
+    .bringlab {
+        margin-top: -7%;
+        font-size: 1.1em;
+        margin-left: 32%;
+    }
+
+    .wedont {
+        font-size: 1em;
+    }
+
+    .readmore-two {
+        font-size: 1em;
+
+    }
+
+
+    .forward-thinking p {
+        font-size: 1em;
+    }
+
+    .sector-head {
+        font-size: 1.8em;
+    }
+
+    .owl-carousel .owl-nav button.owl-next {
+        right: 20px;
+        top: 50%;
+        position: absolute;
     }
 }
 
 @media only screen and (max-width: 700px) {
     body {
-        font-size: 20px;
+        font-size: 25px;
     }
 
-    .logo-div {
-        height: 22%;
-        width: 22%;
-        top: 39px;
-        justify-content: center;
-        left: 11%;
+    .head-paragraph {
+        font-size: 1.6em;
     }
 
-    .logo {
-        width: 70%;
+    .sub-paragraph {
+        font-size: 1.2em;
     }
 
+    .oursolutions {
+        width: 50%;
+        /* height: 20%; */
+        font-family: 'Roboto', sans-serif;
+        font-size: 0.8em;
+        line-height: 1;
+        text-align: left;
+        color: #fff;
+    }
+
+    .notjust {
+        margin-left: -5%;
+        font-size: 1.4em;
+
+    }
+
+    .bringlab {
+        margin-top: -10%;
+        font-size: 1em;
+        margin-left: 21%;
+    }
 }
 
 @media only screen and (max-width: 600px) {
     body {
-        font-size: 18px;
+        font-size: 25px;
     }
 
-    .logo-div {
-        top: 54px;
+    .head-paragraph {
+        font-size: 1.4em;
     }
 
-    .contact-div {
-        height: 150px;
+    .sub-paragraph {
+        font-size: 1.1em;
     }
 
-    .labs-for-home {
-        width: 34%;
+    .res-logo {
+        display: inline;
+        position: absolute;
+        z-index: 1;
+        width: 13%;
+        height: 2%;
+        top: 59px;
+        right: 43%;
     }
 
-    .nav-div {
-        width: 35%;
-        left: 22%;
+
+    .good {
+        width: 50%;
+        font-size: 1.8em;
+        line-height: 1;
+        text-align: left;
+        color: #fff;
     }
 
-    .nav-div a {
+    .oursolutions {
+        width: 50%;
+        /* height: 20%; */
+        font-family: 'Roboto', sans-serif;
         font-size: 0.8em;
+        line-height: 1;
+        text-align: left;
+        color: #fff;
     }
+
+    .notjust {
+        margin-left: -5%;
+        font-size: 1.4em;
+
+    }
+
+    .bringlab {
+        margin-top: -20%;
+        font-size: 1em;
+        margin-left: 21%;
+    }
+
 }
 
 @media only screen and (max-width: 500px) {
     body {
-        font-size: 15.5px;
+        font-size: 23px;
     }
 
-    .logo-div {
-        top: 64px;
+    .res-logo {
+        top: 40px;
+
+        right: 40%;
+        width: 20%;
+
     }
 
-    .nav-div {
-        width: 33%;
-        left: 25%
+    nav a {
+        font-size: 0.9em;
     }
 
-    .contact-div {
-        height: 150px;
+    .home-div {
+        height: 700px;
     }
 
-    .green-div {
-        height: 400px;
+    .hamburger {
+        top: 60px;
     }
+
+    .robot {
+        width: 50%;
+        height: 45%;
+        margin-top: 148px;
+        margin-left: 50%;
+    }
+
+    .paragraph-div {
+        margin-top: 170px;
+    }
+
+    .head-paragraph {
+        font-size: 1.2em;
+    }
+
+    .sub-paragraph {
+        font-size: 1em;
+    }
+
+    .sector-head {
+        font-size: 1.5em;
+    }
+
+    .labs-home {
+        font-size: 1.6em;
+    }
+
+    .good {
+        width: 50%;
+        font-size: 1.8em;
+        line-height: 1;
+        text-align: left;
+        color: #fff;
+    }
+
+    .oursolutions {
+        width: 50%;
+        /* height: 20%; */
+        font-family: 'Roboto', sans-serif;
+        font-size: 0.8em;
+        line-height: 1;
+        text-align: left;
+        color: #fff;
+    }
+
+    .notjust {
+        margin-left: -5%;
+        font-size: 1.4em;
+
+    }
+
+    .wedont {
+        font-size: 0.8em;
+    }
+
+    .bringlab {
+        margin-top: -10%;
+        font-size: 1em;
+        margin-left: 21%;
+    }
+
+
+
+}
+
+@media only screen and (max-width: 470px) {
+    body {
+        font-size: 20px;
+    }
+
+
+
+
+
 
 }
 
 @media only screen and (max-width: 400px) {
     body {
+        font-size: 18px;
+    }
+
+    .res-logo {
+        top: 20px;
+    }
+
+    .hamburger {
+        top: 30px;
+    }
+
+
+    .paragraph-div {
+
+        width: 51%;
+    }
+
+
+
+    .home-div {
+        height: 500px;
+    }
+
+    .info {
+        margin-top: 200px;
+    }
+
+    .paragraph-div {
+
+        margin-top: 110px;
+    }
+
+    .robot {
+        width: 47%;
+        height: 42%;
+        margin-top: 135px;
+        margin-left: 52%;
+    }
+
+    .green-div {
+        HEIGHT: 350px;
+    }
+
+    .vr-div {
+        height: 450px;
+    }
+
+
+}
+
+@media only screen and (max-width: 400px) {
+    body {
+        font-size: 18px;
+    }
+
+    .contact-div {
+        font-size: 1.3em;
+    }
+
+    .robot {
+
+        margin-top: 115px;
+
+    }
+
+    .res-logo {
+        top: 15px;
+    }
+
+
+}
+
+@media only screen and (max-width: 380px) {
+    body {
+        font-size: 18px;
+    }
+
+    .robot {
+
+        margin-top: 115px;
+
+    }
+
+
+}
+
+@media only screen and (max-width: 280px) {
+    body {
         font-size: 15px;
-    }
-
-    .logo-div {
-        top: 98px;
-        left: 34px;
-    }
-
-    .contact-div {
-        height: 130px;
-    }
-
-    .nav-div {
-        width: 39%;
-        left: 20%;
-        top: 152px;
-
-    }
-      .green-div {
-        height: 300px;
-    }
-
-}
-
-
-
-@media only screen and (max-width:415px) {
-    .logo-div {
-        top: 98px;
-        left: 34px;
-    }
-
-    .contact-div {
-        height: 130px;
-    }
-
-    .nav-div {
-        width: 39%;
-        left: 20%;
-        top: 152px;
-
-    }
-}
-
-@media only screen and (max-width:361px) {
-    .logo-div {
-        top: 101px;
     }
 }
