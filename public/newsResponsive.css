@@ -66,6 +66,11 @@
         padding-left: 120px;
     }
 }
+@media only screen and (max-width: 1000px) {
+.home-div{
+     background-size: 100% 84%;
+}
+}
 
 @media only screen and (max-width: 990px) {
     body {
@@ -129,7 +134,7 @@
         z-index: 1;
         width: 100px;
         height: 100px;
-        top: 50px;
+        top: 45px;
         right: 43%;
     }
 
@@ -178,67 +183,67 @@
         font-size: 1.3em;
     }
 }
+@media only screen and (max-width: 700px) {
+    .reach {
+font-size: 1em;
+
+    }
+}
 @media only screen and (max-width: 600px) {
-        .res-logo {
-        right: 37%;
-        width: 80px;
-        height: 80px;
+    .res-logo {
+        height: 70px;
+        top: 10px;
+        width: 70px;
     }
 
-}
-@media only screen and (max-width: 550px) {
-
-    .hamburger div {
-        position: relative;
-        width: 1.6em;
+    .reach {
+    width: 50%;
+    height: 206px;
+    position: absolute;
+    top: 145px;
+    left: 7%;
+    font-family: 'Neuropolitical', sans-serif;
+    font-size: 0.9em;
+    color: #fff;
     }
 
-
-}
-
-@media only screen and (max-width: 500px) {
     .home-div {
-        height: 400px;
+        height: 340px;
     }
 
     .hamburger {
-        top: 60px;
+        top: 40px;
     }
 
-    .res-logo {
-        top: 20px;
-
-        right: 40%;
-        width: 70px;
-        height: 70px;
-
+    .hamburger div {
+        width: 1.3em;
     }
 
-    .reach {
-        top: 220px;
-    }
+}
+
+
+@media only screen and (max-width: 500px) {
+ .reach{
+    font-size: 0.8em;
+    left: 9%;
+ }
 }
 @media only screen and (max-width: 400px) {
-.res-logo{
-    top: 30px;
-}
+ .reach{
+      font-size: 0.7em;
+    left: 13%;
+ }
 }
 @media only screen and (max-width: 280px) {
 
-    .res-logo {
-        height: 60px;
-        top: 35px;
-        width: 60px;
+    .hamburger div {
+        width: 1.3em;
     }
 
-    .reach {
-        width: 45%;
-        height: 206px;
-        position: absolute;
-        top: 200px;
-        left: 10%;
 
-        font-size: 0.9em;
-        color: #fff;
+    .res-logo {
+        height: 60px;
+        width: 60px;
+        top: 20px;
     }
 }

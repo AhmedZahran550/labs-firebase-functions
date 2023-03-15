@@ -26,11 +26,7 @@
         font-size: 30px;
     }
 
-    .home-div {
 
-        height: 505px;
-
-    }
 
     .nav-div {
         width: 55%;
@@ -70,6 +66,17 @@
     .sticky {
         margin-top: 0px;
         padding-left: 120px;
+    }
+}
+
+@media only screen and (max-width: 1000px) {
+    .home-div {
+        height: 420px;
+    }
+
+    .spector {
+        margin-top: 235px;
+        font-size: 1.1em;
     }
 }
 
@@ -136,7 +143,7 @@
         z-index: 1;
         width: 100px;
         height: 100px;
-        top: 50px;
+        top: 45px;
         right: 43%;
     }
 
@@ -186,77 +193,72 @@
     }
 }
 
-
-
-
-@media only screen and (max-width: 600px) {
-
-
-
-
-
-    .res-logo {
-        height: 80px;
-        width: 80px;
-        top: 65px;
-    }
-
-}
-
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 700px) {
     .spector {
-        font-size: 1.1em;
-
-    }
-}
-
-@media only screen and (max-width: 550px) {
-
-    .hamburger div {
-        position: relative;
-        width: 1.6em;
+        font-size: 1em;
     }
 
 }
 
-@media only screen and (max-width: 500px) {
-    body {
-        font-size: 23px;
-    }
 
-    .home-div {
-        height: 350px;
-    }
+@media only screen and (max-width: 600px) {
 
-    .hamburger {
-        top: 60px;
-    }
+
+
 
     .res-logo {
         height: 70px;
-        top: 30px;
+        top: 10px;
         width: 70px;
     }
 
     .spector {
-        margin-top: 160px;
-        margin-left: 10%;
-        width: 45%;
+        width: 50%;
+        height: 206px;
+        position: absolute;
+        margin-top: 140px;
+        left: 5%;
+        font-family: 'Neuropolitical', sans-serif;
+        font-size: 0.9em;
+        color: #fff;
+    }
+
+    .home-div {
+        height: 260px;
+    }
+
+    .hamburger {
+        top: 40px;
+    }
+
+    .hamburger div {
+        width: 1.3em;
+    }
+
+}
+
+
+
+@media only screen and (max-width: 500px) {
+
+
+    .spector {
+        font-size: 0.8em;
     }
 }
 
 
 
 @media only screen and (max-width: 280px) {
-    body {
-        font-size: 15px;
+    .hamburger div {
+        width: 1.3em;
     }
 
 
-    .res-logo{
-    height: 60px;
-    width: 60px;
-    top: 40px;
-}
+    .res-logo {
+        height: 60px;
+        width: 60px;
+        top: 20px;
+    }
 
 }

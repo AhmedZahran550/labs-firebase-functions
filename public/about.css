@@ -19,9 +19,9 @@ body {
 
 .home-div {
     width: 100%;
-    height: 520px;
+    height: 475px;
     position: relative;
-    background-image: url('img/backk.png');
+    background-image: url('img/backtwo.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-size: 100% 100%;
@@ -70,11 +70,21 @@ body {
     width: 40%;
     height: 206px;
     position: absolute;
-    top: 280px;
+    top: 250px;
     left: 13%;
     font-family: 'Neuropolitical', sans-serif;
     font-size: 1.1em;
     color: #fff;
+}
+.about-info{
+    width: 80%;
+    font-weight: 600;
+    padding-top: 50px;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.5em;
+    color: #121e10;
+    margin: 0px 10% 100px 10%;
+
 }
 
 .contact-div {

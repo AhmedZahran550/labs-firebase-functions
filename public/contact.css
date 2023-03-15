@@ -428,6 +428,15 @@ Animations
         padding-left: 120px;
     }
 }
+@media only screen and (max-width: 1000px) {
+ .home-div{
+    height: 405px;
+   }
+          .reach{
+            top: 235px;
+            font-size: 1.1em;
+    }
+}
 
 @media only screen and (max-width: 990px) {
     body {
@@ -477,12 +486,12 @@ Animations
         z-index: 1;
         width: 100px;
         height: 100px;
-        top: 39px;
+        top: 30px;
         right: 43%;
     }
 
     .home-div {
-        background-image: url('img/responsivecontactbackground.png');
+        background-image: url('img/responsivecontactback.png');
     }
 
     .reach {
@@ -510,8 +519,8 @@ Animations
     .hamburger {
         display: block;
 
-        top: 100px;
-        left: 8%;
+    top: 85px;
+    left: 7.5%;
 
     }
 
@@ -578,10 +587,33 @@ Animations
         justify-content: space-evenly;
         justify-self: center;
     }
-    .res-logo{
-        width: 80px;
-        height: 80px;
-        top: 60px;
+    .res-logo {
+        height: 70px;
+        top: 10px;
+        width: 70px;
+    }
+
+    .reach {
+        width: 50%;
+        height: 206px;
+        position: absolute;
+        top: 140px;
+        left: 10%;
+        font-family: 'Neuropolitical', sans-serif;
+        font-size: 0.8em;
+        color: #fff;
+    }
+
+    .home-div {
+        height: 260px;
+    }
+
+    .hamburger {
+        top: 40px;
+    }
+
+    .hamburger div {
+        width: 1.3em;
     }
 
     .img-div {
@@ -601,62 +633,44 @@ Animations
     }
 }
 
-@media only screen and (max-width: 550px) {
-
-    .hamburger div {
-        position: relative;
-        width: 1.6em;
-    }
 
 
-}
-
-@media only screen and (max-width: 700px) {
-    .reach {
-        font-size: 1em;
-
-    }
-}
 
 @media only screen and (max-width: 500px) {
 
-    body {
-        font-size: 23px;
-    }
+ 
 
-    .home-div {
-        height: 350px;
-    }
 
-    .hamburger {
-        top: 60px;
-    }
 
     .reach {
-        top: 160px;
-        left: 10%;
+        top: 120px;
+        font-size: 0.7em;
 
     }
 
-    .res-logo {
-        height: 70px;
-        top: 30px;
-        width: 70px;
-    }
+
 
 }
 
 @media only screen and (max-width: 400px) {
-    .res-logo {
-        width: 60px;
-        height: 60px;
-        top: 40px;
+    .reach {
+     
+        left:15%;
+        font-size: 0.6em;
+
     }
 }
 
 @media only screen and (max-width: 280px) {
-    body {
-        font-size: 15px;
+    .hamburger div {
+        width: 1.3em;
+    }
+
+
+    .res-logo {
+        height: 60px;
+        width: 60px;
+        top: 20px;
     }
 
 

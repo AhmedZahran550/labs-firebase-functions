@@ -156,7 +156,7 @@
 
     .home-div {
 
-        background-image: url('img/responsive-back.png');
+        background-image: url('img/backa.png');
     }
 
     .owl-carousel .owl-stage-outer {
@@ -175,12 +175,15 @@
 
     .hamburger {
         display: block;
+        
+    top: 102px;
+
     }
 
     .robot {
         width: 52%;
         height: 46%;
-        margin-top: 189px;
+        margin-top: 185px;
         margin-left: 48%;
     }
 
@@ -373,23 +376,59 @@
     body {
         font-size: 25px;
     }
-
+    .info {
+        margin-top: 200px;
+    }
     .head-paragraph {
-        font-size: 1.4em;
+        font-size: 0.9em;
     }
 
     .sub-paragraph {
-        font-size: 1.1em;
+        font-size: 0.9em;
+    }
+    .robot{
+            width: 44%;
+    height: 46%;
+    margin-top: 108px;
+    margin-left: 52%;
+    }
+        .paragraph-div {
+        position: absolute;
+        text-align: left;
+        height: 100px;
+        margin-top: 135px;
+        width: 45%;
+        /* margin-left: 15%; */
+        left: -5%;
     }
 
     .res-logo {
-        display: inline;
+        height: 70px;
+        top: 10px;
+        width: 70px;
+    }
+
+    .spector {
+        width: 50%;
+        height: 206px;
         position: absolute;
-        z-index: 1;
-        width: 80px;
-        height: 80px;
-        top: 59px;
-        right: 43%;
+        margin-top: 140px;
+        left: 5%;
+        font-family: 'Neuropolitical', sans-serif;
+        font-size: 0.9em;
+        color: #fff;
+    }
+
+    .home-div {
+        height: 540px;
+    }
+
+    .hamburger {
+        top: 40px;
+    }
+
+    .hamburger div {
+        width: 1.6em;
     }
 
 
@@ -430,44 +469,15 @@
         font-size: 23px;
     }
 
-    .res-logo {
-        top: 40px;
-
-        right: 40%;
-        width: 70px;
-        height: 70px;
-
-    }
+.head-paragraph{
+    font-size: 0.8em;
+ }
+ .sub-paragraph{
+    font-size: 0.8em;
+ }
 
     nav a {
         font-size: 0.9em;
-    }
-
-    .home-div {
-        height: 700px;
-    }
-
-    .hamburger {
-        top: 60px;
-    }
-
-    .robot {
-        width: 50%;
-        height: 45%;
-        margin-top: 148px;
-        margin-left: 50%;
-    }
-
-    .paragraph-div {
-        margin-top: 170px;
-    }
-
-    .head-paragraph {
-        font-size: 1.2em;
-    }
-
-    .sub-paragraph {
-        font-size: 1em;
     }
 
     .sector-head {
@@ -516,60 +526,21 @@
 
 }
 
-@media only screen and (max-width: 470px) {
+
+
+@media only screen and (max-width: 400px) {
     body {
         font-size: 20px;
     }
 
-
-
-
-
-
+.paragraph-div{
+    width: 54%;
 }
 
-@media only screen and (max-width: 400px) {
-    body {
-        font-size: 18px;
-    }
-
-    .res-logo {
-        top: 20px;
-        width: 60px;
-        height: 60px;
-    }
-
-    .hamburger {
-        top: 30px;
-    }
-
-
-    .paragraph-div {
-
-        width: 51%;
-    }
 
 
 
-    .home-div {
-        height: 500px;
-    }
 
-    .info {
-        margin-top: 200px;
-    }
-
-    .paragraph-div {
-
-        margin-top: 110px;
-    }
-
-    .robot {
-        width: 47%;
-        height: 42%;
-        margin-top: 135px;
-        margin-left: 52%;
-    }
 
     .green-div {
         HEIGHT: 350px;
@@ -578,48 +549,26 @@
     .vr-div {
         height: 450px;
     }
-
-
-}
-
-@media only screen and (max-width: 400px) {
-    body {
-        font-size: 18px;
-    }
-
-    .contact-div {
+        .contact-div {
         font-size: 1.3em;
     }
 
-    .robot {
-
-        margin-top: 115px;
-
-    }
-
-    .res-logo {
-        top: 15px;
-    }
-
 
 }
 
-@media only screen and (max-width: 380px) {
-    body {
-        font-size: 18px;
-    }
-
-    .robot {
-
-        margin-top: 115px;
-
-    }
 
 
-}
+
 
 @media only screen and (max-width: 280px) {
-    body {
-        font-size: 15px;
+    .hamburger div {
+        width: 1.3em;
+    }
+
+
+    .res-logo {
+        height: 60px;
+        width: 60px;
+        top: 20px;
     }
 }
