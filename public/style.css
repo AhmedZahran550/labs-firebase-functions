@@ -78,7 +78,7 @@ body {
     position: absolute;
     text-align: left;
     height: 100px;
-    margin-top: 256px;
+    margin-top: 286px;
     width: 45%;
     margin-left: 15%;
 }
@@ -88,6 +88,7 @@ body {
     font-size: 0.7em;
     font-weight: 100;
     letter-spacing: 2.1px;
+    line-height: 0.85;
     color: #fff;
 }
 

@@ -191,7 +191,7 @@
         position: absolute;
         text-align: left;
         height: 100px;
-        margin-top: 205px;
+        margin-top: 265px;
         width: 45%;
         /* margin-left: 15%; */
         left: -5%;
@@ -396,10 +396,10 @@
         position: absolute;
         text-align: left;
         height: 100px;
-        margin-top: 135px;
-        width: 45%;
+        margin-top: 165px;
+        width: 55%;
         /* margin-left: 15%; */
-        left: -5%;
+        left: -7%;
     }
 
     .res-logo {
@@ -470,10 +470,13 @@
     }
 
 .head-paragraph{
-    font-size: 0.8em;
+    font-size: 1em;
  }
  .sub-paragraph{
     font-size: 0.8em;
+ }
+ .paragraph-div{
+    width: 47%;
  }
 
     nav a {
@@ -521,6 +524,12 @@
     font-size: 0.8em;
     margin-left: 15%;
 }
+    .robot{
+            width: 56%;
+    height: 44%;
+    margin-top: 125px;
+    margin-left: 43%;
+    }
     }
 
 
@@ -533,9 +542,19 @@
     body {
         font-size: 20px;
     }
+    .home-div{
+        background-size: 100% 75%;
+    }
+    .robot{
+    width: 56%;
+    height: 40%;
+    margin-top: 118px;
+    margin-left: 44%;
+    }
+
 
 .paragraph-div{
-    width: 54%;
+    width: 50%;
 }
 .vr-div{
     height: 510px;
@@ -583,6 +602,15 @@
     .hamburger div {
         width: 1.3em;
     }
+    .paragraph-div{
+            margin-top: 164px;
+    }
+    .head-paragraph {
+    font-size: 0.8em;
+}
+.sub-paragraph {
+    font-size: 0.6em;
+}
     .labs-home {
     font-size: 1.1em;
 }
