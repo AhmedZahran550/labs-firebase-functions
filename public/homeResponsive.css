@@ -508,7 +508,7 @@
 
     .notjust {
         margin-left: -5%;
-        font-size: 1.4em;
+        font-size: 1.2em;
 
     }
 
@@ -517,14 +517,15 @@
     }
 
     .bringlab {
-        margin-top: -10%;
-        font-size: 1em;
-        margin-left: 21%;
+    margin-top: -19%;
+    font-size: 0.8em;
+    margin-left: 15%;
+}
     }
 
 
 
-}
+
 
 
 
@@ -536,8 +537,28 @@
 .paragraph-div{
     width: 54%;
 }
+.vr-div{
+    height: 510px;
+}
+    .notjust {
+        margin-left: -3%;
+        margin-top: 5%;
+        font-size: 1.1em;
 
+    }
 
+    .wedont {
+        font-size: 0.8em;
+    }
+
+    .bringlab {
+    margin-top: -19%;
+    font-size: 0.8em;
+    margin-left: 15%;
+}
+.readmore-two a {
+    font-size: 0.5em;
+}
 
 
 
@@ -546,9 +567,7 @@
         HEIGHT: 350px;
     }
 
-    .vr-div {
-        height: 450px;
-    }
+
         .contact-div {
         font-size: 1.3em;
     }
@@ -560,15 +579,31 @@
 
 
 
-@media only screen and (max-width: 280px) {
+@media only screen and (max-width: 300px) {
     .hamburger div {
         width: 1.3em;
     }
-
-
+    .labs-home {
+    font-size: 1.1em;
+}
+.notjust{
+    font-size: 0.8em;
+}
+.bringlab{
+   margin-top: -25%;
+    font-size: 0.5em;
+}
+.readmore-two a {
+    font-size: 0.5em;
+}
+.wedont{
+    font-size: 0.6EM;
+}
     .res-logo {
         height: 60px;
         width: 60px;
         top: 20px;
     }
 }
+
+
