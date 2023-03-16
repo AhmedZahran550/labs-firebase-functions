@@ -76,7 +76,8 @@ body {
     font-size: 1.1em;
     color: #fff;
 }
-.about-info{
+
+.about-info {
     width: 80%;
     font-weight: 600;
     padding-top: 50px;
@@ -144,7 +145,7 @@ body {
     position: absolute;
     border-right: solid 6px #000;
     width: 1px;
-    left: 0;
+    left: -1PX;
     height: 7%;
     bottom: 0;
 }

@@ -30,12 +30,12 @@
         width: 55%
     }
 
-   .home-div{
-    height: 420px;
-   }
-    .reach{
+
+
+    .reach {
         top: 210px;
     }
+
     .sticky {
         margin-top: 0px;
 
@@ -131,13 +131,13 @@
     }
 
     .res-logo {
-    display: inline;
-    position: absolute;
-    z-index: 1;
-    width: 100px;
-    height: 100px;
-    top: 45px;
-    right: 43%;
+        display: inline;
+        position: absolute;
+        z-index: 1;
+        width: 100px;
+        height: 100px;
+        top: 45px;
+        right: 43%;
     }
 
     .nav-div {
@@ -188,7 +188,7 @@
 
 @media only screen and (max-width: 700px) {
     .reach {
-font-size: 1em;
+        font-size: 1em;
 
     }
 }
@@ -196,7 +196,7 @@ font-size: 1em;
 @media only screen and (max-width: 600px) {
     .res-logo {
         height: 70px;
-       top: 10px;
+        top: 10px;
         width: 70px;
     }
 
@@ -218,8 +218,9 @@ font-size: 1em;
     .hamburger {
         top: 40px;
     }
-            .hamburger div {
-            width: 1.3em;
+
+    .hamburger div {
+        width: 1.3em;
     }
 }
 
@@ -227,9 +228,9 @@ font-size: 1em;
 
 
 @media only screen and (max-width: 500px) {
-    .reach{
+    .reach {
         font-size: 0.5em;
-           left: 10%;
+        left: 10%;
     }
 
 }
@@ -239,11 +240,13 @@ font-size: 1em;
 
     .res-logo {
         height: 60px;
-        width: 60px;;
+        width: 60px;
+        ;
         top: 20px;
     }
+
     .hamburger div {
-            width: 1.3em;
+        width: 1.3em;
     }
 
 

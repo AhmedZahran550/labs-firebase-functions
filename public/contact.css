@@ -228,7 +228,7 @@ body {
     position: absolute;
     border-right: solid 6px #000;
     width: 1px;
-    left: 0;
+    left: -1px;
     height: 22%;
     bottom: 0;
 }
@@ -428,13 +428,15 @@ Animations
         padding-left: 120px;
     }
 }
+
 @media only screen and (max-width: 1000px) {
- .home-div{
-    height: 405px;
-   }
-          .reach{
-            top: 235px;
-            font-size: 1.1em;
+    .home-div {
+        height: 405px;
+    }
+
+    .reach {
+        top: 235px;
+        font-size: 1.1em;
     }
 }
 
@@ -519,8 +521,8 @@ Animations
     .hamburger {
         display: block;
 
-    top: 85px;
-    left: 7.5%;
+        top: 85px;
+        left: 7.5%;
 
     }
 
@@ -587,6 +589,7 @@ Animations
         justify-content: space-evenly;
         justify-self: center;
     }
+
     .res-logo {
         height: 70px;
         top: 10px;
@@ -638,7 +641,7 @@ Animations
 
 @media only screen and (max-width: 500px) {
 
- 
+
 
 
 
@@ -654,8 +657,8 @@ Animations
 
 @media only screen and (max-width: 400px) {
     .reach {
-     
-        left:15%;
+
+        left: 15%;
         font-size: 0.6em;
 
     }

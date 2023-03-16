@@ -128,13 +128,13 @@
     }
 
     .res-logo {
-    display: inline;
-    position: absolute;
-    z-index: 1;
-    width: 100px;
-    height: 100px;
-    top: 41px;
-    right: 43%;
+        display: inline;
+        position: absolute;
+        z-index: 1;
+        width: 100px;
+        height: 100px;
+        top: 41px;
+        right: 43%;
     }
 
     .wedont {
@@ -175,8 +175,8 @@
 
     .hamburger {
         display: block;
-        
-    top: 102px;
+
+        top: 102px;
 
     }
 
@@ -331,7 +331,8 @@
         top: 50%;
         position: absolute;
     }
-    .card img{
+
+    .card img {
         max-width: 300px;
     }
 }
@@ -376,9 +377,11 @@
     body {
         font-size: 25px;
     }
+
     .info {
         margin-top: 200px;
     }
+
     .head-paragraph {
         font-size: 0.9em;
     }
@@ -386,13 +389,15 @@
     .sub-paragraph {
         font-size: 0.9em;
     }
-    .robot{
-            width: 44%;
-    height: 46%;
-    margin-top: 108px;
-    margin-left: 52%;
+
+    .robot {
+        width: 44%;
+        height: 46%;
+        margin-top: 108px;
+        margin-left: 52%;
     }
-        .paragraph-div {
+
+    .paragraph-div {
         position: absolute;
         text-align: left;
         height: 100px;
@@ -469,15 +474,17 @@
         font-size: 23px;
     }
 
-.head-paragraph{
-    font-size: 1em;
- }
- .sub-paragraph{
-    font-size: 0.8em;
- }
- .paragraph-div{
-    width: 47%;
- }
+    .head-paragraph {
+        font-size: 1em;
+    }
+
+    .sub-paragraph {
+        font-size: 0.8em;
+    }
+
+    .paragraph-div {
+        width: 47%;
+    }
 
     nav a {
         font-size: 0.9em;
@@ -520,17 +527,18 @@
     }
 
     .bringlab {
-    margin-top: -19%;
-    font-size: 0.8em;
-    margin-left: 15%;
+        margin-top: -19%;
+        font-size: 0.8em;
+        margin-left: 15%;
+    }
+
+    .robot {
+        width: 56%;
+        height: 44%;
+        margin-top: 125px;
+        margin-left: 43%;
+    }
 }
-    .robot{
-            width: 56%;
-    height: 44%;
-    margin-top: 125px;
-    margin-left: 43%;
-    }
-    }
 
 
 
@@ -542,23 +550,27 @@
     body {
         font-size: 20px;
     }
-    .home-div{
+
+    .home-div {
         background-size: 100% 75%;
     }
-    .robot{
-    width: 56%;
-    height: 40%;
-    margin-top: 118px;
-    margin-left: 44%;
+
+    .robot {
+        width: 56%;
+        height: 40%;
+        margin-top: 118px;
+        margin-left: 44%;
     }
 
 
-.paragraph-div{
-    width: 50%;
-}
-.vr-div{
-    height: 510px;
-}
+    .paragraph-div {
+        width: 50%;
+    }
+
+    .vr-div {
+        height: 510px;
+    }
+
     .notjust {
         margin-left: -3%;
         margin-top: 5%;
@@ -571,13 +583,14 @@
     }
 
     .bringlab {
-    margin-top: -19%;
-    font-size: 0.8em;
-    margin-left: 15%;
-}
-.readmore-two a {
-    font-size: 0.5em;
-}
+        margin-top: -19%;
+        font-size: 0.8em;
+        margin-left: 15%;
+    }
+
+    .readmore-two a {
+        font-size: 0.5em;
+    }
 
 
 
@@ -587,7 +600,7 @@
     }
 
 
-        .contact-div {
+    .contact-div {
         font-size: 1.3em;
     }
 
@@ -602,36 +615,43 @@
     .hamburger div {
         width: 1.3em;
     }
-    .paragraph-div{
-            margin-top: 164px;
+
+    .paragraph-div {
+        margin-top: 164px;
     }
+
     .head-paragraph {
-    font-size: 0.8em;
-}
-.sub-paragraph {
-    font-size: 0.6em;
-}
+        font-size: 0.8em;
+    }
+
+    .sub-paragraph {
+        font-size: 0.6em;
+    }
+
     .labs-home {
-    font-size: 1.1em;
-}
-.notjust{
-    font-size: 0.8em;
-}
-.bringlab{
-   margin-top: -25%;
-    font-size: 0.5em;
-}
-.readmore-two a {
-    font-size: 0.5em;
-}
-.wedont{
-    font-size: 0.6EM;
-}
+        font-size: 1.1em;
+    }
+
+    .notjust {
+        font-size: 0.8em;
+    }
+
+    .bringlab {
+        margin-top: -25%;
+        font-size: 0.5em;
+    }
+
+    .readmore-two a {
+        font-size: 0.5em;
+    }
+
+    .wedont {
+        font-size: 0.6EM;
+    }
+
     .res-logo {
         height: 60px;
         width: 60px;
         top: 20px;
     }
 }
-
-
