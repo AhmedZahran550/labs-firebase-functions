@@ -128,6 +128,12 @@
         justify-self: center;
         margin-top: 20px;
     }
+    .high{
+        height: 4%;
+    }
+.low{
+    height: 2%;
+}
 
     .img-div {
         width: 70%;
@@ -164,7 +170,7 @@
         margin-top: 100px;
         width: 100%;
         height: 300px;
-        background-image: url(img/resposivecontact.png);
+        background-image: url(../img/resposivecontact.png);
         background-size: 100% 100%;
         display: flex;
         align-items: center;
@@ -245,6 +251,19 @@
     .spector {
         font-size: 0.8em;
     }
+    .data{
+        border-bottom: solid 4px #000;
+     }
+     .high {
+        border-right: solid 4px #000;
+        height: 3%;
+       
+      }
+      .low {
+        border-right: solid 4px #000;
+        height: 1.5%;
+       
+      }
 }
 
 

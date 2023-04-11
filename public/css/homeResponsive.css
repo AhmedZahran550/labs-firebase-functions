@@ -156,7 +156,7 @@
 
     .home-div {
 
-        background-image: url('img/backa.png');
+        background-image: url('../img/backa.png');
     }
 
     .owl-carousel .owl-stage-outer {
@@ -215,7 +215,7 @@
 
     .green-div {
 
-        background-image: url(img/green\ -\ Copy.png);
+        background-image: url(../img/green\ -\ Copy.png);
         width: 100%;
         margin: 80px 0;
         padding: 40px 0;
@@ -246,7 +246,7 @@
         margin-top: 100px;
         width: 100%;
         height: 300px;
-        background-image: url(img/resposivecontact.png);
+        background-image: url(../img/resposivecontact.png);
         background-size: 100% 100%;
         display: flex;
         align-items: center;
@@ -282,7 +282,7 @@
         text-align: center;
         width: 100%;
         margin: 80px 0;
-        background-image: url(img/resbitmap.png);
+        background-image: url(../img/resbitmap.png);
         background-repeat: no-repeat;
         background-size: 100% 100%;
         height: 620px;
@@ -466,12 +466,37 @@
         font-size: 1em;
         margin-left: 21%;
     }
+    .news-subtitle{
+        font-size: 0.4em;
+    }
+    .news-div{
+     
+        margin-left: 5%;
+        width: 90%;
+    }
+   
+
 
 }
 
 @media only screen and (max-width: 500px) {
     body {
         font-size: 23px;
+    }
+    .news-div {
+        height: 150px;
+    }
+    .news-container {
+        height: 150px;
+    }
+    .carousel-control-prev {
+ 
+        top: 110PX;
+    }
+    
+    .carousel-control-next {
+ 
+        top: 110PX;
     }
 
     .head-paragraph {
@@ -603,6 +628,8 @@
     .contact-div {
         font-size: 1.3em;
     }
+
+    
 
 
 }

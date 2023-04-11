@@ -1,3 +1,4 @@
+
 html {
   scroll-behavior: smooth;
 }
@@ -21,7 +22,7 @@ body {
   width: 100%;
   height: 550px;
   position: relative;
-  background-image: url('img/newsback.png');
+  background-image: url('../img/newsback.png');
   background-repeat: no-repeat;
   background-size: cover;
   background-size: 100% 95%;
@@ -67,14 +68,114 @@ body {
 }
 
 .reach {
-  width: 55%;
-  height: 206px;
+  width: 50%;
+  height: 20%;
   position: absolute;
   top: 280px;
-  left: 6%;
+  left: 10%;
   font-family: 'Neuropolitical', sans-serif;
-  font-size: 1.3em;
+  font-size: 1.1em;
   color: #fff;
+}
+
+
+.news-div {
+ border: solid 4px #1bab00 ;
+ background-color: 
+ #f1f1f1;
+ border-radius: 40px;
+  background-size: 100% 100%;
+  height: 200px;
+  margin-top: 100px;
+  overflow: hidden;
+}
+
+.news-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  /* padding: 14px; */
+  height: 100%;
+
+
+}
+
+.news-text {
+  width: 60%;
+  padding: 0 31px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  height: 85%;
+  /* border-right: solid 1px #373737; */
+  margin-top: 15px;
+}
+
+.news-date {
+  width: 100%;
+  text-align: right;
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.4em;
+  font-weight: bold;
+  color: #121e10;
+}
+.news-read{
+  width: 100%;
+  text-align: right;
+  font-family: 'Neuropolitical', sans-serif;
+  font-size: 0.3em;
+  font-weight: bold;
+  color: #121e10;
+}
+.news-title {
+  width: 100%;
+  text-align: left;
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.4em;
+  font-weight: 900;
+  color: #000;
+}
+
+.news-subtitle {
+  width: 100%;
+  text-align: left;
+  font-family: 'Roboto', sans-serif;
+  font-size: 0.3em;
+  color: #184a21;
+}
+
+.news-imgdiv {
+  height: 100%;
+  width: 40%;
+
+}
+
+.news-imgdiv img{
+  height: 100%;
+  width: 100%;
+  vertical-align: middle;
+  border-radius: 4px;
+}
+.contain{
+  border-bottom: 5px solid #000;
+  position: relative;
+}
+.high {
+  border-right: solid 6px #000;
+  width: 1px;
+  height: 120px;
+  right: 0;
+  position: absolute;
+  bottom: 0px;
+}
+
+.low {
+  position: absolute;
+  border-right: solid 6px #000;
+  width: 1px;
+  left: -1PX;
+  height: 60px;
+  bottom: 0;
 }
 
 
@@ -82,7 +183,7 @@ body {
 .contact-div {
   margin-top: 100px;
   width: 100%;
-  background-image: url(img/contact.png);
+  background-image: url(../img/contact.png);
   background-size: 100% 100%;
   display: flex;
   align-items: center;
@@ -249,4 +350,47 @@ Animations
 
 .res-logo {
   display: none;
+}
+
+.hidden {
+  display: none;
+}
+
+.pagination-container {
+  /* width: calc(100% - 2rem); */
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  /* position: absolute; */
+  /* bottom: 0; */
+  padding: 1rem 0;
+  justify-content: center;
+  font-family: 'Roboto', sans-serif;  
+}
+
+.pagination-number,
+.pagination-button{
+  font-size: 1.1rem;
+  background-color: transparent;
+  border: none;
+  margin: 0.25rem 0.25rem;
+  cursor: pointer;
+  height: 2.5rem;
+  /* width: 2.5rem; */
+  border-radius: .2rem;
+  font-size: 0.4em;
+}
+
+
+.pagination-number:hover,
+.pagination-button:not(.disabled):hover {
+  background: #01e461;
+}
+
+.pagination-number.active {
+  color: #fff;
+  background: #01e461;
+}
+.news-list{
+  list-style: none;
 }

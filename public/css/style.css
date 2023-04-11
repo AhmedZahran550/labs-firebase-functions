@@ -13,7 +13,7 @@ body {
     width: 100%;
     height: 900px;
     position: relative;
-    background-image: url('img/back.png');
+    background-image: url('../img/back.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-size: 100% 80%;
@@ -177,7 +177,7 @@ body {
     text-align: center;
     width: 90%;
     margin: 80px 5% 80px 5%;
-    background-image: url(img/bitmap-min.png);
+    background-image: url(../img/bitmap-min.png);
     background-repeat: no-repeat;
     background-size: 100% 100%;
     height: 500px;
@@ -352,7 +352,7 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: flex-start;
-    background-image: url(img/green.png);
+    background-image: url(../img/green.png);
     background-size: 100% 100%;
     background-repeat: no-repeat;
     height: 550px;
@@ -399,60 +399,83 @@ body {
     color: #121e10;
 }
 
-
 .news-div {
-    background-image: url('img/news.png');
-    background-size: 100% 100%;
-    height: 250px;
-    margin-top: 100px;
-}
-
-.news-container {
-    display: flex;
-    flex-direction: row;
-    padding: 14px;
-    height: 80%;
-
-
-}
-
-.news-text {
-    width: 60%;
-    padding: 0 31px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    height: 85%;
-    border-right: solid 1px #373737;
-    margin-top: 10px;
-}
-
-.news-date {
-    width: 100%;
-    text-align: right;
-    font-family: 'Roboto', sans-serif;
-    font-size: 0.5em;
-    font-weight: bold;
-    color: #121e10;
-}
-
-.news-title {
-    width: 100%;
-    text-align: left;
-    font-family: 'Roboto', sans-serif;
-    font-size: 0.8em;
-    font-weight: 900;
-    color: #000;
-}
-
-.news-subtitle {
-    width: 100%;
-    text-align: left;
-    font-family: 'Roboto', sans-serif;
-    font-size: 0.5em;
-    color: #184a21;
-}
-
+    border: solid 4px #1bab00 ;
+    background-color: 
+    #f1f1f1;
+    border-radius: 40px;
+     
+     height: 200px;
+     margin-top: 100px;
+     overflow: hidden;
+   }
+   
+   .news-container {
+     display: flex;
+     flex-direction: row;
+     justify-content: space-between;
+     /* padding: 14px; */
+     height: 200px;
+   
+   
+   }
+   
+   .news-text {
+     width: 60%;
+     padding: 0 31px;
+     display: flex;
+     flex-direction: column;
+     justify-content: space-evenly;
+     height: 60%;
+     /* border-right: solid 1px #373737; */
+     margin-top: 15px;
+   }
+   
+   .news-date {
+     width: 100%;
+     text-align: right;
+     font-family: 'Roboto', sans-serif;
+     font-size: 0.4em;
+     font-weight: bold;
+     color: #121e10;
+   }
+   .news-read{
+     width: 100%;
+     text-align: right;
+     font-family: 'Neuropolitical', sans-serif;
+     font-size: 0.3em;
+     font-weight: bold;
+     color: #121e10;
+   }
+   .news-title {
+     width: 100%;
+     text-align: left;
+     font-family: 'Roboto', sans-serif;
+     font-size: 0.4em;
+     font-weight: 900;
+     color: #000;
+   }
+   
+   .news-subtitle {
+     width: 100%;
+     text-align: left;
+     font-family: 'Roboto', sans-serif;
+     font-size: 0.3em;
+     color: #184a21;
+   }
+   
+   .news-imgdiv {
+     height: 100%;
+     width: 40%;
+   
+   }
+   
+   .news-imgdiv img{
+     height: 100%;
+     width: 100%;
+     vertical-align: middle;
+     border-radius: 4px;
+   }
 .carousel-control-next,
 .carousel-control-prev
 
@@ -464,7 +487,7 @@ body {
 .contact-div {
     margin-top: 100px;
     width: 100%;
-    background-image: url(img/contact.png);
+    background-image: url(../img/contact.png);
     background-size: 100% 100%;
     display: flex;
     align-items: center;
@@ -473,15 +496,21 @@ body {
 }
 
 .carousel-control-prev {
-    left: 10%;
-    top: 190PX;
+    left: 0%;
+    top: 150PX;
+    opacity: 1;
 }
 
 .carousel-control-next {
-    left: 40%;
-    top: 190PX;
+    left: 50%;
+    top: 150PX;
+    opacity: 1;
 }
-
+.carousel-control-next-icon, .carousel-control-prev-icon {
+    height: 0.5em;
+    width: 0.5em;
+    opacity: 1;
+}
 
 .contact-head {
     font-family: 'Neuropolitical', sans-serif;

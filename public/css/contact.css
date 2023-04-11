@@ -25,7 +25,7 @@ body {
     width: 100%;
     height: 475px;
     position: relative;
-    background-image: url('img/group-8.png');
+    background-image: url('../img/group-8.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-size: 100% 100%;
@@ -174,7 +174,7 @@ body {
 .contact-div {
     margin-top: 100px;
     width: 100%;
-    background-image: url(img/contact.png);
+    background-image: url(../img/contact.png);
     background-size: 100% 100%;
     display: flex;
     align-items: center;
@@ -218,7 +218,7 @@ body {
 .high {
     border-right: solid 6px #000;
     width: 1px;
-    height: 50%;
+    height: 120px;
     right: 0;
     position: absolute;
     bottom: 0px;
@@ -229,7 +229,7 @@ body {
     border-right: solid 6px #000;
     width: 1px;
     left: -1px;
-    height: 22%;
+    height: 60px;
     bottom: 0;
 }
 
@@ -493,7 +493,7 @@ Animations
     }
 
     .home-div {
-        background-image: url('img/responsivecontactback.png');
+        background-image: url('../img/responsivecontactback.png');
     }
 
     .reach {
@@ -530,7 +530,7 @@ Animations
         margin-top: 100px;
         width: 100%;
         height: 300px;
-        background-image: url(img/resposivecontact.png);
+        background-image: url(../img/resposivecontact.png);
         background-size: 100% 100%;
         display: flex;
         align-items: center;
@@ -650,6 +650,17 @@ Animations
         font-size: 0.7em;
 
     }
+    .theform{
+        border-bottom: solid 4px #000;
+     }
+     .high {
+        border-right: solid 4px #000;
+       
+      }
+      .low {
+        border-right: solid 4px #000;
+       
+      }
 
 
 

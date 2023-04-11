@@ -6,8 +6,8 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="icon" type="image/x-icon" href="img/fav.ico">
-    <link rel="stylesheet" href="news.css">
-    <link rel="stylesheet" href="newsResponsive.css">
+    <link rel="stylesheet" href="css/news.css">
+    <link rel="stylesheet" href="css/newsResponsive.css">
     <link href="https://fonts.cdnfonts.com/css/neuropolitical" rel="stylesheet">
     <link href="https://fonts.cdnfonts.com/css/savoye-let" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,9 +54,102 @@
         </div>
 
         <div id="edu" class="reach">
-            <span>Coming Soon ...</span>
+            <span>Explore a new world created by SiMinds</span>
         </div>
 
+    </div>
+    <div class="contain container">
+        <ul class="news-list" id="paginated-list" data-current-page="1" aria-live="polite">
+            <li>
+                <a href="bett.html" style="text-decoration: none;">
+                    <div class="news-div container ">
+                        <div class="news-container ">
+                            <div class="news-text">
+                                <div class="news-date"> <span>29 Mar 2023</span></div>
+                                <div class="news-title"> <span>LabsForHome Takes Science Education to the Next Level at
+                                        BETT Show 2023</span></div>
+                                <div class="news-subtitle"> <span>Get ready to experience a whole new way of learning
+                                        about science! SiMinds and CerebroX came together to introduce their innovative
+                                        solution, LabsForHome...</span></div>
+                                <div class="news-read">Read more</div>
+                            </div>
+                            <div class="news-imgdiv">
+                                <img src="img/bet.jpg">
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </li>
+            <li>
+                <a href="gitex.html" style="text-decoration: none;">
+                    <div class="news-div container ">
+                        <div class="news-container ">
+                            <div class="news-text">
+                                <div class="news-date"> <span>10 Oct 2022</span></div>
+                                <div class="news-title"> <span>SiMinds Unleashes the LabsForHome Beta at GITEX 2023 -
+                                        Get Ready to Be Wowed!</span></div>
+                                <div class="news-subtitle"> <span> We couldn't be more excited to be a part of the
+                                        biggest tech exhibition in the Gulf - GITEX 2023, where we unveiled our
+                                        game-changing solution, LabsForHome...</span></div>
+                                <div class="news-read">Read more</div>
+                            </div>
+                            <div class="news-imgdiv">
+                                <img src="img/Blog thumbnail 1.jpg">
+                            </div>
+                        </div>
+                    </div>
+                </a>
+            </li>
+            <!-- <li>
+                <div class="news-div container ">
+                    <div class="news-container ">
+                        <div class="news-text">
+                            <div class="news-date"> <span>13 Dec 2022</span></div>
+                            <div class="news-title"> <span>News Title here</span></div>
+                            <div class="news-subtitle"> <span>Healthcare is a complex and high-risk industry, healthcare
+                                    education
+                                    professionals have adopted more and more elements</span></div>
+                        </div>
+                        <div class="news-imgdiv">
+
+                        </div>
+                    </div>
+                </div>
+            </li>
+            <li>
+                <div class="news-div container ">
+                    <div class="news-container ">
+                        <div class="news-text">
+                            <div class="news-date"> <span>13 Dec 2022</span></div>
+                            <div class="news-title"> <span>News Title here</span></div>
+                            <div class="news-subtitle"> <span>Healthcare is a complex and high-risk industry, healthcare
+                                    education
+                                    professionals have adopted more and more elements</span></div>
+                        </div>
+                        <div class="news-imgdiv">
+
+                        </div>
+                    </div>
+                </div>
+            </li> -->
+
+
+        </ul>
+        <nav class="pagination-container">
+            <button class="pagination-button" id="prev-button" aria-label="Previous page" title="Previous page">
+                Previous
+            </button>
+
+            <div id="pagination-numbers">
+
+            </div>
+
+            <button class="pagination-button" id="next-button" aria-label="Next page" title="Next page">
+                Next
+            </button>
+        </nav>
+        <div class="high"></div>
+        <div class="low"></div>
     </div>
 
     <div class="contact-div">
@@ -96,6 +189,109 @@
                 logo.style.width = '100%'
             }
         }
+
+        //Pagination
+
+        const paginationNumbers = document.getElementById("pagination-numbers");
+        const paginatedList = document.getElementById("paginated-list");
+        const listItems = paginatedList.querySelectorAll("li");
+        const nextButton = document.getElementById("next-button");
+        const prevButton = document.getElementById("prev-button");
+
+        const paginationLimit = 2;
+        const pageCount = Math.ceil(listItems.length / paginationLimit);
+        let currentPage = 1;
+
+        const disableButton = (button) => {
+            button.classList.add("disabled");
+            button.setAttribute("disabled", true);
+        };
+
+        const enableButton = (button) => {
+            button.classList.remove("disabled");
+            button.removeAttribute("disabled");
+        };
+
+        const handlePageButtonsStatus = () => {
+            if (currentPage === 1) {
+                disableButton(prevButton);
+            } else {
+                enableButton(prevButton);
+            }
+
+            if (pageCount === currentPage) {
+                disableButton(nextButton);
+            } else {
+                enableButton(nextButton);
+            }
+        };
+
+        const handleActivePageNumber = () => {
+            document.querySelectorAll(".pagination-number").forEach((button) => {
+                button.classList.remove("active");
+                const pageIndex = Number(button.getAttribute("page-index"));
+                if (pageIndex == currentPage) {
+                    button.classList.add("active");
+                }
+            });
+        };
+
+        const appendPageNumber = (index) => {
+            const pageNumber = document.createElement("button");
+            pageNumber.className = "pagination-number";
+            pageNumber.innerHTML = index;
+            pageNumber.setAttribute("page-index", index);
+            pageNumber.setAttribute("aria-label", "Page " + index);
+
+            paginationNumbers.appendChild(pageNumber);
+        };
+
+        const getPaginationNumbers = () => {
+            for (let i = 1; i <= pageCount; i++) {
+                appendPageNumber(i);
+            }
+        };
+
+        const setCurrentPage = (pageNum) => {
+            currentPage = pageNum;
+
+            handleActivePageNumber();
+            handlePageButtonsStatus();
+
+            const prevRange = (pageNum - 1) * paginationLimit;
+            const currRange = pageNum * paginationLimit;
+
+            listItems.forEach((item, index) => {
+                item.classList.add("hidden");
+                if (index >= prevRange && index < currRange) {
+                    item.classList.remove("hidden");
+                }
+            });
+        };
+
+        window.addEventListener("load", () => {
+            getPaginationNumbers();
+            setCurrentPage(1);
+
+            prevButton.addEventListener("click", () => {
+                setCurrentPage(currentPage - 1);
+            });
+
+            nextButton.addEventListener("click", () => {
+                setCurrentPage(currentPage + 1);
+            });
+
+            document.querySelectorAll(".pagination-number").forEach((button) => {
+                const pageIndex = Number(button.getAttribute("page-index"));
+
+                if (pageIndex) {
+                    button.addEventListener("click", () => {
+                        setCurrentPage(pageIndex);
+                    });
+                }
+            });
+        });
+
     </script>
 
 </body>

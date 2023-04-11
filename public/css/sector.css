@@ -9,10 +9,6 @@ body {
     position: relative;
 }
 
-.logo-div {
-    width: 15%;
-}
-
 .logo {
     width: 100%;
 }
@@ -21,7 +17,7 @@ body {
     width: 100%;
     height: 475px;
     position: relative;
-    background-image: url('img/backtwo.png');
+    background-image: url('../img/backtwo.png');
     background-repeat: no-repeat;
     background-size: cover;
     background-size: 100% 100%;
@@ -47,8 +43,16 @@ body {
     position: absolute;
 }
 
-.select {
+.nav-div a:hover {
+    color: #01e461
+}
+
+.spec {
     color: #01e461 !important;
+}
+
+.logo-div {
+    width: 15%;
 }
 
 .nav-div a {
@@ -57,85 +61,37 @@ body {
     text-decoration: none;
 }
 
-.nav-div a:hover {
-    color: #01e461
-}
-
 .cut {
     border-right: #fff 1px solid;
     padding-right: 3%;
 }
 
-.reach {
-    width: 40%;
+.spector {
+    width: 55%;
     height: 206px;
     position: absolute;
-    top: 250px;
-    left: 13%;
+    margin-top: 265px;
+    margin-left: 6%;
     font-family: 'Neuropolitical', sans-serif;
-    font-size: 1.1em;
+    font-size: 1.3em;
+    line-height: 0.85;
     color: #fff;
 }
 
-.about-info {
-    width: 80%;
-    font-weight: 600;
-    padding-top: 50px;
-    font-family: 'Roboto', sans-serif;
-    font-size: 0.5em;
-    color: #121e10;
-    margin: 0px 10% 100px 10%;
-
-}
-
-.contact-div {
-    margin-top: 100px;
-    width: 100%;
-    background-image: url(img/contact.png);
-    background-size: 100% 100%;
+.data {
     display: flex;
-    align-items: center;
-    justify-content: center;
     flex-direction: column;
-}
-
-.contact-head {
-    font-family: 'Neuropolitical', sans-serif;
-    font-size: 0.9em;
-    color: #fff;
-    padding-top: 3%;
-}
-
-.london {
-    font-family: 'Roboto', sans-serif;
-    font-size: 0.5em;
-    color: #fff;
-}
-
-.address {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-around;
-    font-family: 'Roboto', sans-serif;
-    font-size: 0.4em;
-    font-weight: 900;
-    width: 80%;
-    color: #fff;
-}
-
-.address a {
-    text-decoration: none;
-    color: #fff;
-}
-
-.address p {
-    width: 30%;
+    justify-content: center;
+    
+    font-size: 1em;
+    border-bottom: 5px solid #000;
+    position: relative;
 }
 
 .high {
     border-right: solid 6px #000;
     width: 1px;
-    height: 13%;
+    height: 120px;
     right: 0;
     position: absolute;
     bottom: 0px;
@@ -146,19 +102,10 @@ body {
     border-right: solid 6px #000;
     width: 1px;
     left: -1PX;
-    height: 7%;
+    height: 60px;
     bottom: 0;
 }
 
-.data {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    width: 100%;
-    font-size: 1em;
-    border-bottom: 5px solid #000;
-    position: relative;
-}
 
 .element {
     text-align: center;
@@ -209,6 +156,52 @@ body {
     font-size: 1.5em;
     color: #121e10;
 }
+
+.contact-div {
+    margin-top: 100px;
+    width: 100%;
+    background-image: url(../img/contact.png);
+    background-size: 100% 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.contact-head {
+    font-family: 'Neuropolitical', sans-serif;
+    font-size: 0.9em;
+    color: #fff;
+    padding-top: 3%;
+}
+
+.london {
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.5em;
+    color: #fff;
+}
+
+.address {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    font-family: 'Roboto', sans-serif;
+    font-size: 0.4em;
+    font-weight: 900;
+    width: 80%;
+    color: #fff;
+}
+
+.address a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.address p {
+    width: 30%;
+}
+
+
 
 #toggle {
     display: none;
