@@ -342,6 +342,12 @@
         font-size: 25px;
     }
 
+    .desc{
+        display: none;
+    }
+    .phone{
+        display: block;
+    }
     .head-paragraph {
         font-size: 1.6em;
     }
@@ -377,6 +383,7 @@
     body {
         font-size: 25px;
     }
+
 
     .info {
         margin-top: 200px;

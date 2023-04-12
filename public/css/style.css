@@ -684,3 +684,7 @@ Animations
     z-index: 4;
 
 }
+
+.phone{
+    display: none;
+}

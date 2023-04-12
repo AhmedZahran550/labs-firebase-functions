@@ -394,3 +394,6 @@ Animations
 .news-list{
   list-style: none;
 }
+.phone{
+  display: none;
+}

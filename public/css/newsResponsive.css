@@ -156,6 +156,7 @@
         left: 13%;
 
     }
+    
 
     .contact-div {
         margin-top: 100px;
@@ -194,12 +195,21 @@
         width: 100%;
         font-size: 1.3em;
     }
+    .contain{
+        margin-top: -100px;
+    }
 }
 
 @media only screen and (max-width: 700px) {
     .reach {
         font-size: 1em;
 
+    }
+    .desc{
+        display: none;
+    }
+    .phone{
+        display: block;
     }
 }
 
@@ -209,6 +219,8 @@
         top: 10px;
         width: 70px;
     }
+
+
 
     .reach {
         width: 50%;
