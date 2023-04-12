@@ -188,7 +188,7 @@
         }
 
 
-        // slider 
+        // slider
         let slideIndex = 1;
         showSlides(slideIndex);
 
@@ -199,7 +199,6 @@
         function currentSlide(n) {
             showSlides(slideIndex = n);
         }
-
 
         function showSlides(n) {
             let i;
@@ -215,12 +214,24 @@
             }
             slides[slideIndex - 1].style.display = "block";
             dots[slideIndex - 1].className += " active";
-
         }
         let slideInterval = 3000; // 3000 milliseconds (3 seconds)
-        setInterval(() => {
+
+        let sliderIntervalId = setInterval(() => {
             plusSlides(1);
         }, slideInterval);
+
+        let sliderContainer = document.querySelector('.slideshow-container'); // Replace '.slider-container' with the correct selector for your slider container
+
+        sliderContainer.addEventListener('mouseenter', () => {
+            clearInterval(sliderIntervalId);
+        });
+
+        sliderContainer.addEventListener('mouseleave', () => {
+            sliderIntervalId = setInterval(() => {
+                plusSlides(1);
+            }, slideInterval);
+        });
     </script>
 
 </body>
