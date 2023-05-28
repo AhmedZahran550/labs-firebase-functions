@@ -14,6 +14,8 @@ export interface Experiment {
     };
     steps: Step[];
     componentsKeys: Component[];
+
+    programming: Question[];
   
     resistors?: Resistor[];
   
@@ -55,11 +57,13 @@ export interface Experiment {
     };
     preQuiz: {
       preQuizQuestions: Question[];
+      questions?: Question[];
     };
     postQuiz: {
       graph: PostGraph;
       observation: PostQuiz;
       conclusion: PostQuiz;
+
     };
     modes: {
       viewOnlyMode: {
@@ -91,6 +95,10 @@ export interface Experiment {
   export interface PostGraph {
     questionEn: string;
     questionAr: string;
+    text: {
+      en: string;
+      ar: string;
+    },
     graphAnswers: {
       points: Point[];
       correct: boolean;
@@ -114,10 +122,15 @@ export interface Experiment {
     correct: boolean;
   }
   
+  export interface LocaleContent {
+    en: string;
+    ar: string;
+  }
   export interface PostQuiz {
     questionAr: string;
     questionEn: string;
     answers: PostAnswer[];
+    text: LocaleContent;
   }
   export interface PostAnswer {
     en: string;
@@ -168,4 +181,5 @@ export interface Experiment {
   export interface InfoGraph {
     textEn: string;
     textAr: string;
+    text: LocaleContent;
   }

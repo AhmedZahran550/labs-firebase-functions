@@ -10,6 +10,10 @@ class ExperimentService extends DBService<Experiment> {
     super(EXPERIMENTS);
   }
 
+  async getSteps(experimentId: string) {
+    return this.getSubCollection<Step>(experimentId, 'steps').get();
+  }
+
   async createStepAudio(experimentId: string, step: Step) {
     this.createAudio(step.id, step.summaryAr, "ar");
     this.createAudio(step.id, step.summaryEn, "en");
