@@ -6,8 +6,10 @@ import experimentService from "../services/experimentService";
 async function main() {
   const expId = "ch_1";
   const expDoc = await experimentService.getById(expId);
+
   const stepsDocs = await experimentService.getSteps(expId);
   const exp = expDoc.data();
+  exp.id = expDoc.id;
   const steps = stepsDocs.docs.map((step) => ({
     ...step.data(),
     id: step.id,
@@ -23,8 +25,7 @@ async function main() {
     preQuiz,
   };
 
-  if (exp?.infograph) {
-    // ok
+  if (exp?.infograph) { // ok
     const infograph = updateinfograph(exp?.infograph);
     newExp.infograph = infograph;
   }
@@ -34,16 +35,11 @@ async function main() {
     newExp.programming = programming;
   }
 
-  console.log(JSON.stringify(exp?.programming));
-  console.log();
+  await experimentService.update(exp.id, newExp);
 
-  console.log(JSON.stringify(newExp.programming));
-
-  //update exp
-  // update steps for each exp
-  // exps.docs.forEach(doc => {
-  //   console.log(doc.data())
-  // })
+  for (const step of newSteps) {
+    await experimentService.updateStep(exp.id, step);
+  }
 }
 //////////////////////////////////////////////////////////////////////
 function updatePostQuiz(postQuiz: Experiment["postQuiz"]) {
