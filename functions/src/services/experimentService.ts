@@ -14,6 +14,13 @@ class ExperimentService extends DBService<Experiment> {
     return this.getSubCollection<Step>(experimentId, 'steps').get();
   }
 
+  async updateStep(experimentId: string, step: Step) {
+    if(!step?.id) {
+      throw Error('invalid step');
+    }
+    return this.getSubCollection<Step>(experimentId, 'steps').doc(step.id).update(step);
+  }
+
   async createStepAudio(experimentId: string, step: Step) {
     this.createAudio(step.id, step.summaryAr, "ar");
     this.createAudio(step.id, step.summaryEn, "en");
