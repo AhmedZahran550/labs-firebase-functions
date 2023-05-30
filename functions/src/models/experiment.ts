@@ -15,7 +15,9 @@ export interface Experiment {
     steps: Step[];
     componentsKeys: Component[];
 
-    programming: Question[];
+    programming: {
+      questions: Question[];
+    };
   
     resistors?: Resistor[];
   

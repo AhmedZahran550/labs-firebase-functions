@@ -70,4 +70,6 @@ node_modules/
 
 .DS_Store
 
-src/admin/data
+src/admin/data/**
+
+*.json
