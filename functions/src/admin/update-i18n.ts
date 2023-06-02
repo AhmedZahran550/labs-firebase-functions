@@ -1,5 +1,5 @@
+// @ts-nocheck
 
-/* eslint-disable */
 import { Experiment } from "../models/experiment";
 import experimentService from "../services/experimentService";
 
@@ -177,7 +177,7 @@ function updatesteps(steps: Experiment["steps"]) {
           ar: detail.ar,
         },
       }));
-      return {
+      const newStep = {
         ...step,
         summary: {
           text: {
@@ -187,6 +187,19 @@ function updatesteps(steps: Experiment["steps"]) {
         },
         details,
       };
+      if (newStep.modes?.test && step.modes?.test?.summaryEn) {
+        newStep.modes = {
+            ...step.modes,
+            test: {
+              ...step.modes?.test,
+              text: {
+                en: step.modes?.test?.summaryEn,
+                ar: step.modes?.test?.summaryAr,
+              },
+            },
+          }
+      }
+      return newStep;
     });
     newsteps = questions;
   }
@@ -215,10 +228,9 @@ async function main() {
   for (const doc of snapshot.docs) {
     const exp = doc.data();
     exp.id = doc.id;
-    if(exp.id.length > 5) {
-      continue;
+    if(exp.id === 'ch_ad_4' || exp.id === 'ch_ad_5' || exp.id === 'ch_ad_8' ) {
+       await updateExp(exp);
     }
-    await updateExp(exp);
   }
 }
 

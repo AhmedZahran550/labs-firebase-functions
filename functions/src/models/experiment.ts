@@ -178,6 +178,10 @@ export interface Experiment {
     summaryEn: string;
     summaryAr: string;
     narration: Step['narration'];
+    text?: {
+      en: string;
+      ar: string;
+    }
   }
   
   export interface InfoGraph {
