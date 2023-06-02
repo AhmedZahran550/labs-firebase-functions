@@ -4,7 +4,6 @@ import { Experiment } from "../models/experiment";
 import experimentService from "../services/experimentService";
 
 async function updateExp(exp: Experiment) {
-
   const stepsDocs = await experimentService.getSteps(exp.id);
 
   const steps = stepsDocs.docs.map((step) => ({
@@ -13,26 +12,28 @@ async function updateExp(exp: Experiment) {
   }));
   let newExp: Partial<Experiment> = {};
 
-  const postQuiz = updatePostQuiz(exp?.postQuiz!); // ok
-  const preQuiz = updatePreQuiz(exp?.preQuiz!); // ok
+  // const postQuiz = updatePostQuiz(exp?.postQuiz!); // ok
+  // const preQuiz = updatePreQuiz(exp?.preQuiz!); // ok
   const newSteps = updatesteps(steps); // ok
 
-  newExp = {
-    postQuiz,
-    preQuiz,
-  };
+  // newExp = {
+  //   postQuiz,
+  //   preQuiz,
+  // };
 
-  if (exp?.infograph) { // ok
-    const infograph = updateinfograph(exp?.infograph);
-    newExp.infograph = infograph;
-  }
+  // if (exp?.infograph) {
+  //   // ok
+  //   const infograph = updateinfograph(exp?.infograph);
+  //   newExp.infograph = infograph;
+  // }
 
-  if (exp?.programming) { // ok
-    const programming = updateprogramming(exp?.programming);
-    newExp.programming = programming;
-  }
+  // if (exp?.programming) {
+  //   // ok
+  //   const programming = updateprogramming(exp?.programming);
+  //   newExp.programming = programming;
+  // }
 
-  await experimentService.update(exp.id, newExp);
+  // await experimentService.update(exp.id, newExp);
 
   for (const step of newSteps) {
     await experimentService.updateStep(exp.id, step);
@@ -189,15 +190,17 @@ function updatesteps(steps: Experiment["steps"]) {
       };
       if (newStep.modes?.test && step.modes?.test?.summaryEn) {
         newStep.modes = {
-            ...step.modes,
-            test: {
-              ...step.modes?.test,
+          ...step.modes,
+          test: {
+            ...step.modes?.test,
+            Summary: {
               text: {
                 en: step.modes?.test?.summaryEn,
                 ar: step.modes?.test?.summaryAr,
               },
             },
-          }
+          },
+        };
       }
       return newStep;
     });
@@ -228,12 +231,8 @@ async function main() {
   for (const doc of snapshot.docs) {
     const exp = doc.data();
     exp.id = doc.id;
-    if(exp.id === 'ch_ad_4' || exp.id === 'ch_ad_5' || exp.id === 'ch_ad_8' ) {
-       await updateExp(exp);
-    }
+    await updateExp(exp);
   }
 }
 
 main();
-
-
