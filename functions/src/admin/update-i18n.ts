@@ -193,7 +193,7 @@ function updatesteps(steps: Experiment["steps"]) {
           ...step.modes,
           test: {
             ...step.modes?.test,
-            Summary: {
+            summary: {
               text: {
                 en: step.modes?.test?.summaryEn,
                 ar: step.modes?.test?.summaryAr,
