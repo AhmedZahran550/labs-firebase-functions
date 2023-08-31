@@ -5,6 +5,7 @@ export interface Customer {
   name: string;
   usersIds?: string[];
   labsIds?: string[];
+  test?: string;
 }
 
 class CustomersService extends DBService<Customer> {

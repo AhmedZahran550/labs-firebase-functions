@@ -8,6 +8,7 @@ export interface User {
   customer: {
     id: string;
   }
+  test?: string;
 }
 
 class UsersService extends DBService<User> {

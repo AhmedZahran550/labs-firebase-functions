@@ -23,6 +23,7 @@ export class DBService<T> {
   }
 
   getAll() {
+    // return this.collection.where('key', '==', 'ch_1').get();
     return this.collection.get();
   }
 

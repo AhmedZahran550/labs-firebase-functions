@@ -14,13 +14,14 @@
   },
   "main": "lib/index.js",
   "dependencies": {
-    "@google-cloud/text-to-speech": "^4.1.0",
-    "axios": "^1.2.1",
-    "firebase-admin": "^11.4.1",
-    "firebase-functions": "^4.1.1"
+    "@google-cloud/text-to-speech": "^5.0.0",
+    "axios": "^1.5.0",
+    "exceljs": "^4.3.0",
+    "firebase-admin": "^11.10.1",
+    "firebase-functions": "^4.4.1"
   },
   "devDependencies": {
-    "typescript": "^4.9.4"
+    "typescript": "^5.2.2"
   },
   "private": true
 }

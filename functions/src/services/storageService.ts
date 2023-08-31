@@ -12,7 +12,8 @@ class StorageService {
         contentType: "audio/mpeg",
       },
     });
-    return `/${filePath}`;
+    // console.log(file.)
+    return file;
   }
   async delete(filePath: string) {
     const file = bucket.file(filePath);
