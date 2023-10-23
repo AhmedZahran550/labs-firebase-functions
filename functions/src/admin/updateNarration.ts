@@ -1,14 +1,12 @@
 import experimentService from "../services/experimentService";
 
 async function main() {
-  const expId: string = "bi_103";
+  const expId: string = process.argv[2];
+  if(!expId || expId.trim() === "") {
+    throw new Error('Expirement IDs required');
+  }
   const steps = await experimentService.getSteps(expId);
-//   console.log('steps', steps);
   steps.forEach(async (doc) => {
-    const step = {
-      ...doc.data(),
-      id: doc.id,
-    };
     await experimentService.createStepAudio(doc);
   });
 }

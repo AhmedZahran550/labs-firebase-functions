@@ -1,9 +1,18 @@
 /* eslint-disable @typescript-eslint/explicit-module-boundary-types */
 /* eslint-disable require-jsdoc */
-import { UpdateData } from "firebase-admin/firestore";
+import { CollectionReference, DocumentData, Timestamp, UpdateData } from "firebase-admin/firestore";
 import {admin, firestore} from "../firebase";
 
 export type DataCollection<T> = FirebaseFirestore.CollectionReference<T>;
+
+export interface Filter {
+  field: string;
+  value: any;
+  operation?: admin.firestore.WhereFilterOp;
+}
+export interface QueryOptions {
+  filters: Filter[];
+}
 export class DBService<T> {
   collection: DataCollection<T>;
 
@@ -22,9 +31,9 @@ export class DBService<T> {
     return this.collection.doc(id).get();
   }
 
-  getAll() {
-    // return this.collection.where('key', '==', 'ch_1').get();
-    return this.collection.get();
+  getAll(options?: QueryOptions) {
+    const coll = this.buildCollection(options) ?? this.collection;
+    return coll.get();
   }
 
   update(id: string, doc: Partial<T>) {
@@ -45,7 +54,7 @@ export class DBService<T> {
     await this.create(newDoc);
   }
   set(id: string, doc: T) {
-    return this.collection.doc(id).create(doc);
+    return this.collection.doc(id).set(doc);
   }
   delete(id: string) {
     return this.collection.doc(id).delete();
@@ -89,5 +98,28 @@ export class DBService<T> {
     process.nextTick(() => {
       this.deleteQueryBatch(query, resolve);
     });
+  }
+
+  toTimestamp(date: Date) {
+    return Timestamp.fromDate(date);
+  }
+
+  fromMillisToTimestamp(milliseconds: number) {
+    return Timestamp.fromMillis(milliseconds);
+  }
+
+  private buildCollection(options?: QueryOptions) {
+    if (!options || !options.filters || options.filters.length === 0)
+      return this.collection;
+    let coll;
+    for (let index = 0; index < options.filters.length; index++) {
+      const filter = options.filters[index];
+      coll = this.collection.where(
+        filter.field,
+        filter.operation ?? '==',
+        filter.value,
+      );
+    }
+    return coll;
   }
 }

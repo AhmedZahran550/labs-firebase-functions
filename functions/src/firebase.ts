@@ -7,7 +7,7 @@ const app = admin.initializeApp({
 export {admin};
 
 export const functions = baseFunctions.region('europe-west1');
-export const config = baseFunctions.config();
+// export const config = baseFunctions.config();
 export const firestore = admin.firestore(app);
 export const storage = admin.storage(app);
 export const logger = baseFunctions.logger;

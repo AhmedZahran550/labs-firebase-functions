@@ -6,6 +6,7 @@ export interface Customer {
   usersIds?: string[];
   labsIds?: string[];
   test?: string;
+  maxConcurrentUsers?: number;
 }
 
 class CustomersService extends DBService<Customer> {
