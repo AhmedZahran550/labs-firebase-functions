@@ -4,7 +4,7 @@ import { DBService } from "./db-service";
 
 export interface Session {
   id: string;
-  agent: string;
+  userAgent: string;
   timestamp: Timestamp;
   expiry: Timestamp;
   signInIp: string;

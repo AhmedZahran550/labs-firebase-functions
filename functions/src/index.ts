@@ -1,12 +1,10 @@
 import {
-  // beforeUserCreated,
   beforeUserSignedIn,
   BlockingOptions,
   HttpsError,
   AuthUserRecord,
   AuthBlockingEvent,
 } from "firebase-functions/v2/identity";
-import { functions, logger } from "./firebase";
 import sessionsService from "./services/sessions-service";
 import customersService from "./services/customers-service";
 import { Timestamp } from "firebase-admin/firestore";
@@ -22,13 +20,11 @@ const opts: BlockingOptions = {
   region: "europe-west4",
 };
 export const beforeSignedin = beforeUserSignedIn(opts, async (event) => {
-  //   if (event.data.email === "maly.egp@gmail.com") {
-  //     await postLogin(event);
-  //   }
   await postLogin(event);
   return {
     sessionClaims: {
-      signInIpAddress: event.ipAddress,
+      signInIp: event.ipAddress,
+      userAgent: event.userAgent,
     },
   };
 });
@@ -55,6 +51,21 @@ async function postLogin(event: AuthBlockingEvent) {
     customersService.getById(custId),
   ]);
   const customer = customerDoc.data();
+  if (customerSessions && customerSessions.docs.length > 0) {
+    const userSession = customerSessions.docs.find(
+      (doc) => doc.id === user.uid
+    );
+    if (
+      userSession?.exists &&
+      event.ipAddress !== userSession.data().signInIp
+    ) {
+      throw new HttpsError(
+        "permission-denied",
+        "Simultaneous logins are not allowed.",
+        "Simultaneous logins are not allowed."
+      );
+    }
+  }
   if (
     customer &&
     customer.maxConcurrentUsers &&
@@ -62,13 +73,17 @@ async function postLogin(event: AuthBlockingEvent) {
     customerSessions &&
     customerSessions.docs.length > customer.maxConcurrentUsers
   ) {
-    throw new HttpsError("permission-denied", "Rate limit exceeded.");
+    throw new HttpsError(
+      "permission-denied",
+      "Max number of concurrent users has been reached, please contact your administrator.",
+      "Max number of concurrent users has been reached, please contact your administrator."
+    );
   }
   const expiry = sessionsService.fromMillisToTimestamp(sixtyMinutesAfter);
   await sessionsService.set(user.uid, {
     id: user.uid,
     signInIp: event.ipAddress,
-    agent: event.userAgent,
+    userAgent: event.userAgent,
     expiry,
     customer: {
       id: custId,
