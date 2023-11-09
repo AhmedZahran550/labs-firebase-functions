@@ -6,7 +6,9 @@ async function main() {
     // change structure for each course and update
     const coursesSnapshot = await coursesService.getAll();
     coursesSnapshot.docs.forEach(async (doc) => {
-        console.log(doc.data().name);
+        doc.ref.update({
+            //todo add updated sctructure
+        })
     })
 }
 
