@@ -51,7 +51,7 @@ async function postLogin(event: AuthBlockingEvent) {
     customersService.getById(custId),
   ]);
   const customer = customerDoc.data();
-  if (customerSessions && customerSessions.docs.length > 0) {
+  if (customerSessions && customerSessions.docs.length > 0 && !customer?.allowConcurrentLogin) {
     const userSession = customerSessions.docs.find(
       (doc) => doc.id === user.uid
     );
